@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:38:22.616487+00:00",
+ "updated": "2026-12-02T09:40:03.348669+00:00",
  "news": [
   {
    "title": "Victoria Carl nervös inför världscupcomebacken: ”Alla blickar riktas mot mig”",
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 236,
+   "checked": 231,
    "failed": [],
    "items": [
     {
@@ -125,15 +125,6 @@
      "off": 55
     },
     {
-     "name": "Tenson Teton Shell Jacket 25/26, skid- och snowboardjacka, dame",
-     "brand": "Tenson",
-     "price": 1049.0,
-     "regular": 1749.0,
-     "link": "https://www.xxl.se/tenson-teton-shell-jacket-25-26-skid-och-snowboardjacka-dame-vit/p/1242271_1_Style",
-     "store": "XXL",
-     "off": 40
-    },
-    {
      "name": "Helly Hansen Swift Team Jacket, skidjacka, herr",
      "brand": "Helly Hansen",
      "price": 1139.0,
@@ -150,6 +141,15 @@
      "link": "https://www.xxl.se/oakley-range-rc-jacket-2-0-25-26-skid-och-snowboardjacka-herr-gron/p/1241672_1_Style",
      "store": "XXL",
      "off": 30
+    },
+    {
+     "name": "Tenson Teton Ski Jacket 25/26, skidjacka, herr",
+     "brand": "Tenson",
+     "price": 1349.0,
+     "regular": 1889.0,
+     "link": "https://www.xxl.se/tenson-teton-ski-jacket-25-26-skidjacka-herr-gra/p/1242256_1_Style",
+     "store": "XXL",
+     "off": 29
     }
    ]
   }
