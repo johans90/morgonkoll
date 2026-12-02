@@ -30,6 +30,7 @@ button:focus-visible{outline:2px solid var(--sun);outline-offset:2px}
 .hours div{background:#ffffff0d;border-radius:10px;padding:8px 2px;font-size:14px}
 .hours b{display:block;font-size:16px}
 .hours .p{color:#7fb8ff;font-size:12px}
+.pm{margin-top:12px;padding:10px 12px;border-radius:10px;background:#ffffff0d;font-size:15px}.pm b{font-size:16px}.pm.wet{background:#7fb8ff26}
 .tip{margin-top:12px;font-size:15px;border-left:3px solid var(--sun);padding-left:10px}
 .status{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px}
 .dot{width:12px;height:12px;border-radius:50%;flex:none;background:var(--green)}
@@ -108,8 +109,31 @@ function tip(cur,hrs){
   return t.join(' ')||'Inget särskilt att tänka på.';
 }
 
+const SNOW=[71,73,75,77,85,86],RAIN=[51,53,55,56,57,61,63,65,66,67,80,81,82,95,96,99];
+function afternoon(d,nowH){
+  if(nowH>=18)return '';
+  const day=d.hourly.time[0].slice(0,10),H=d.hourly;
+  const hrs=H.time.map((t,i)=>({h:+t.slice(11,13),day:t.slice(0,10),p:H.precipitation_probability[i]??0,mm:H.precipitation[i]??0,sn:H.snowfall[i]??0,rn:(H.rain[i]??0)+(H.showers[i]??0),c:H.weather_code[i]}))
+    .filter(x=>x.day===day&&x.h>=12&&x.h<18);
+  if(!hrs.length)return '';
+  const wet=hrs.filter(x=>x.p>=50||x.mm>=0.2);
+  const maxP=Math.max(...hrs.map(x=>x.p));
+  const kind=list=>{const s=list.some(x=>x.sn>0||SNOW.includes(x.c)),r=list.some(x=>x.rn>0||(!x.sn&&RAIN.includes(x.c)));
+    return s&&r?['Snöblandat regn','🌨']:s?['Snö','🌨']:['Regn','🌧'];};
+  let txt,cls='';
+  if(wet.length){
+    const [k,ic]=kind(wet),mm=hrs.reduce((a,x)=>a+x.mm,0);
+    const end=wet[wet.length-1].h+1;
+    cls='wet';txt=`${ic} <b>${k} väntas</b> ca ${String(wet[0].h).padStart(2,'0')}–${String(end).padStart(2,'0')} (upp till ${maxP} %${mm>=0.5?', ~'+mm.toFixed(1).replace('.',',')+' mm':''})`;
+  }else if(maxP>=25){
+    const [k]=kind(hrs.filter(x=>x.p>=25));
+    txt=`🌂 <b>Liten risk för ${k.toLowerCase()}</b> (max ${maxP} %)`;
+  }else txt='✓ <b>Uppehåll väntas</b>';
+  return `<div class="pm ${cls}">Eftermiddag 12–18: ${txt}</div>`;
+}
+
 async function weather(){
-  const u=`https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m&hourly=temperature_2m,precipitation_probability,weather_code&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset,daylight_duration&wind_speed_unit=ms&timezone=Europe%2FStockholm&forecast_days=2`;
+  const u=`https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m&hourly=temperature_2m,precipitation_probability,precipitation,rain,showers,snowfall,weather_code&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset,daylight_duration&wind_speed_unit=ms&timezone=Europe%2FStockholm&forecast_days=2`;
   try{
     const r=await fetch(u);if(!r.ok)throw 0;const d=await r.json();
     const c=d.current,[txt,ic]=wmo(c.weather_code);
@@ -125,6 +149,7 @@ async function weather(){
       <div class="sub">Känns som ${Math.round(c.apparent_temperature)}° · vind ${Math.round(c.wind_speed_10m)} m/s</div>
       <div class="sub">Idag ${Math.round(d.daily.temperature_2m_min[0])}° till ${Math.round(d.daily.temperature_2m_max[0])}°</div></div></div>
       <div class="hours">${picks.map(x=>`<div><span>${String(x.h).padStart(2,'0')}</span><b>${wmo(x.c)[1]} ${Math.round(x.t)}°</b><span class="p">${x.p}%</span></div>`).join('')}</div>
+      ${afternoon(d,nowH)}
       <div class="tip">${esc(tip(c,rest.length?rest:picks))}</div>`;
     sun(d);
   }catch(e){$('weather').innerHTML='<p class="lbl">Väder</p><div class="err">Kunde inte hämta vädret just nu.</div>';}
@@ -151,6 +176,9 @@ async function siteId(name){
   return s.id;
 }
 
+const norm=s=>String(s||'').toLowerCase().replace(/\s+/g,' ').trim();
+// Stations actually on the trip: green 17 Hammarbyhöjden–T-Centralen, red 13 T-Centralen–Ropsten
+const ROUTE=['Hammarbyhöjden','Skärmarbrink','Gullmarsplan','Skanstull','Medborgarplatsen','Slussen','Gamla stan','T-Centralen','Östermalmstorg','Karlaplan','Gärdet','Ropsten'].map(norm);
 async function metro(){
   const box=$('metro');let devs=[],deps=null,err=false;
   try{
@@ -167,6 +195,8 @@ async function metro(){
   const items=(devs||[]).map(x=>{
     const v=(x.message_variants||[]).find(m=>m.language==='sv')||(x.message_variants||[])[0]||{};
     const lines=[...new Set((x.scope?.lines||[]).map(l=>l.id).filter(id=>id===17||id===13))];
+    const stops=(x.scope?.stop_areas||[]).map(s=>norm(s.name));
+    if(stops.length&&!stops.some(s=>ROUTE.includes(s)))return {};
     return {h:v.header,d:v.details,lines,imp:x.priority?.importance_level??0};
   }).filter(x=>x.h&&x.lines.length&&!/hiss|rulltrapp|elevator|escalator/i.test(x.h+' '+(x.d||''))).sort((a,b)=>b.imp-a.imp);
   let cls='',msg='Inga kända störningar';
