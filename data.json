@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-02T09:26:43.634617+00:00",
+ "updated": "2026-12-02T09:35:05.679297+00:00",
  "news": [
+  {
+   "title": "Victoria Carl nervös inför världscupcomebacken: ”Alla blickar riktas mot mig”",
+   "link": "https://www.svt.se/sport/vintersport/victoria-carl-nervos-infor-varldscupcomebacken-alla-blickar-riktas-mot-mig"
+  },
   {
    "title": "Det såldes meteoriten som hittades utanför Enköping för",
    "link": "https://www.svt.se/nyheter/lokalt/uppsala/det-saldes-meteoriten-for"
@@ -28,10 +32,6 @@
   {
    "title": "Trafikverket om Strömsundsbron – ser ut att öppna enligt plan",
    "link": "https://www.svt.se/nyheter/lokalt/jamtland/trafikverket-om-stromsundsbron-ser-ut-att-oppna-enligt-plan"
-  },
-  {
-   "title": "Oklar djurskyddslag vid kris – då riskerar du att bryta mot lagen",
-   "link": "https://www.svt.se/nyheter/lokalt/smaland/oklar-djurskyddslag-vid-kris-da-riskerar-du-att-domas-for-brott"
   }
  ],
  "tech": {
@@ -75,9 +75,9 @@
  "deals": [
   {
    "name": "Skidjacka herr",
-   "store": "Outnorth",
    "maxPrice": 2500,
-   "checked": 203,
+   "checked": 208,
+   "failed": [],
    "items": [
     {
      "name": "Craft Men's Adv Nordic Training Insulate Jacket Royal",
@@ -85,6 +85,7 @@
      "price": 390.0,
      "regular": 1300.0,
      "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/craft-adv-nordic-training-insulate-jacket-m-royal-FS562568",
+     "store": "Outnorth",
      "off": 70
     },
     {
@@ -93,6 +94,7 @@
      "price": 1320.0,
      "regular": 4399.0,
      "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/unisex-stranda-v2-insulated-anorak-102437-FS376218",
+     "store": "Outnorth",
      "off": 70
     },
     {
@@ -101,6 +103,7 @@
      "price": 980.0,
      "regular": 2799.0,
      "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/men-s-primative-10k-10k-jacket-159304-FS648072",
+     "store": "Outnorth",
      "off": 65
     },
     {
@@ -109,6 +112,7 @@
      "price": 810.0,
      "regular": 1800.0,
      "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/craft-men-s-adv-pursuit-thermal-jacket-black-FS562689",
+     "store": "Outnorth",
      "off": 55
     },
     {
@@ -117,6 +121,7 @@
      "price": 1260.0,
      "regular": 2799.0,
      "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/men-s-primative-10k-10k-jacket-159304-FS485975",
+     "store": "Outnorth",
      "off": 55
     },
     {
@@ -125,7 +130,26 @@
      "price": 2250.0,
      "regular": 4999.0,
      "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/bergans-men-s-oppdal-3l-shell-jacket-sandstone-black-FS615546",
+     "store": "Outnorth",
      "off": 55
+    },
+    {
+     "name": "J.Lindeberg Men's Sky Pro Shell Jacket Black",
+     "brand": "J.Lindeberg",
+     "price": 2250.0,
+     "regular": 5000.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/j-lindeberg-men-s-sky-pro-shell-jacket-black-FS643005",
+     "store": "Outnorth",
+     "off": 55
+    },
+    {
+     "name": "Oakley Men's Tnp Tbt Insulated Anorak Double Toadstool",
+     "brand": "Oakley",
+     "price": 1525.0,
+     "regular": 3049.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/oakley-men-s-tnp-tbt-insulated-anorak-double-toadstool-FS604602",
+     "store": "Outnorth",
+     "off": 50
     }
    ]
   }
