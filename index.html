@@ -70,7 +70,7 @@ details summary::after{content:"▾";color:var(--mute)}details[open] summary::af
 
 <section class="card" id="weather"><p class="lbl">Väder · Hammarbyhöjden</p><div class="sub">Hämtar väder…</div></section>
 
-<section class="card" id="metro"><p class="lbl">Tunnelbana · Hammarbyhöjden → Ropsten</p><div class="sub">Hämtar trafikläge…</div></section>
+<section class="card" id="metro"><p class="lbl">Tunnelbana</p><div class="sub">Hämtar trafikläge…</div></section>
 
 <section class="card" id="sun"><p class="lbl">Dagsljus</p><div class="sub">…</div></section>
 
@@ -179,17 +179,24 @@ async function siteId(name){
 const norm=s=>String(s||'').toLowerCase().replace(/\s+/g,' ').trim();
 // Stations actually on the trip: green 17 Hammarbyhöjden–T-Centralen, red 13 T-Centralen–Ropsten
 const ROUTE=['Hammarbyhöjden','Skärmarbrink','Gullmarsplan','Skanstull','Medborgarplatsen','Slussen','Gamla stan','T-Centralen','Östermalmstorg','Karlaplan','Gärdet','Ropsten'].map(norm);
+// Before 10: morning trip from Hammarbyhöjden. From 10: trip home from Gärdet.
+const TRIPS={
+  out:{site:'Hammarbyhöjden',line:17,skip:/skarpnäck/i,title:'Hammarbyhöjden → Ropsten',
+       route:'Gröna 17 mot stan → byt vid T-Centralen till röda 13 mot Ropsten.'},
+  home:{site:'Gärdet',line:13,skip:/ropsten/i,title:'Gärdet → Hammarbyhöjden',
+       route:'Röda 13 mot stan → byt vid T-Centralen till gröna 17 mot Skarpnäck.'}};
 async function metro(){
+  const trip=new Date().getHours()>=10?TRIPS.home:TRIPS.out;
   const box=$('metro');let devs=[],deps=null,err=false;
   try{
     const r=await fetch('https://deviations.integration.sl.se/v1/messages?future=false&line=17&line=13&transport_mode=METRO');
     if(!r.ok)throw 0;devs=await r.json();
   }catch(e){err=true}
   try{
-    const id=await siteId('Hammarbyhöjden');
+    const id=await siteId(trip.site);
     const r=await fetch(`https://transport.integration.sl.se/v1/sites/${id}/departures?transport=METRO&forecast=45`);
     if(!r.ok)throw 0;const d=await r.json();
-    deps=(d.departures||[]).filter(x=>x.line&&x.line.id===17&&!/skarpnäck/i.test(x.destination)).slice(0,3);
+    deps=(d.departures||[]).filter(x=>x.line&&x.line.id===trip.line&&!trip.skip.test(x.destination)).slice(0,3);
   }catch(e){}
   const now=Date.now();
   const items=(devs||[]).map(x=>{
@@ -204,11 +211,11 @@ async function metro(){
   else if(items.some(x=>x.imp>=7)){cls='bad';msg='Störningar på din resa'}
   else if(items.length){cls='warn';msg='Viss påverkan på din resa'}
   const lineTag=id=>`<span class="line l${id}">${id}</span>`;
-  box.innerHTML=`<p class="lbl">Tunnelbana · Hammarbyhöjden → Ropsten</p>
+  box.innerHTML=`<p class="lbl">Tunnelbana · ${trip.title}</p>
     <div class="status"><span class="dot ${cls}"></span>${esc(msg)}</div>
     ${items.slice(0,3).map(x=>`<div class="dev"><b>${x.lines.map(lineTag).join('')}${esc(x.h)}</b>${esc((x.d||'').slice(0,220))}${(x.d||'').length>220?'…':''}</div>`).join('')}
-    ${deps===null?'<div class="err" style="margin-top:10px">Avgångar kunde inte hämtas.</div>':deps.length?`<ul class="deps">${deps.map(x=>`<li><span>${lineTag(17)}${esc(x.destination)}</span><span class="t">${esc(x.display)}</span></li>`).join('')}</ul>`:'<div class="sub" style="margin-top:10px">Inga avgångar mot stan närmaste tiden.</div>'}
-    <div class="route">Gröna 17 mot stan → byt vid T-Centralen till röda 13 mot Ropsten. <a href="https://sl.se/trafiklaget" target="_blank" rel="noopener">SL trafikläget</a></div>`;
+    ${deps===null?'<div class="err" style="margin-top:10px">Avgångar kunde inte hämtas.</div>':deps.length?`<ul class="deps">${deps.map(x=>`<li><span>${lineTag(trip.line)}${esc(x.destination)}</span><span class="t">${esc(x.display)}</span></li>`).join('')}</ul>`:'<div class="sub" style="margin-top:10px">Inga avgångar mot stan närmaste tiden.</div>'}
+    <div class="route">${trip.route} Avgångar från ${trip.site}. <a href="https://sl.se/trafiklaget" target="_blank" rel="noopener">SL trafikläget</a></div>`;
 }
 
 const ND=["Nyårsdagen","Svea","Alfred, Alfrida","Rut","Hanna, Hannele","Kasper, Melker, Baltsar","August, Augusta","Erland","Gunnar, Gunder","Sigurd, Sigbritt","Jan, Jannike","Frideborg, Fridolf","Knut","Felix, Felicia","Laura, Lorentz","Hjalmar, Helmer","Anton, Tony","Hilda, Hildur","Henrik","Fabian, Sebastian","Agnes, Agneta","Vincent, Viktor","Frej, Freja","Erika","Paul, Pål","Bodil, Boel","Göte, Göta","Karl, Karla","Diana","Gunilla, Gunhild","Ivar, Joar","Max, Maximilian","Kyndelsmässodagen","Disa, Hjördis","Ansgar, Anselm","Agata, Agda","Dorotea, Doris","Rikard, Dick","Berta, Bert","Fanny, Franciska","Iris","Yngve, Inge","Evelina, Evy","Agne, Ove","Valentin","Sigfrid","Julia, Julius","Alexandra, Sandra","Frida, Fritiof","Gabriella, Ella","Vivianne","Hilding","Pia","Torsten, Torun","Mattias, Mats","Sigvard, Sivert","Torgny, Torkel","Lage","Maria","Skottdagen","Albin, Elvira","Ernst, Erna","Gunborg, Gunvor","Adrian, Adriana","Tora, Tove","Ebba, Ebbe","Camilla","Siv","Torbjörn, Torleif","Edla, Ada","Edvin, Egon","Viktoria","Greger","Matilda, Maud","Kristoffer, Christel","Herbert, Gilbert","Gertrud","Edvard, Edmund","Josef, Josefina","Joakim, Kim","Bengt","Kennet, Kent","Gerda, Gerd","Gabriel, Rafael","Marie bebådelsedag","Emanuel","Rudolf, Ralf","Malkolm, Morgan","Jonas, Jens","Holger, Holmfrid","Ester","Harald, Hervor","Gudmund, Ingemund","Ferdinand, Nanna","Marianne, Marlene","Irene, Irja","Vilhelm, William","Irma, Irmelin","Nadja, Tanja","Otto, Ottilia","Ingvar, Ingvor","Ulf, Ylva","Liv","Artur, Douglas","Tiburtius","Olivia, Oliver","Patrik, Patricia","Elias, Elis","Valdemar, Volmar","Olaus, Ola","Amalia, Amelie","Anneli, Annika","Allan, Glenn","Georg, Göran","Vega","Markus","Teresia, Terese","Engelbrekt","Ture, Tyra","Tyko","Mariana","Valborg","Filip, Filippa","John, Jane","Monika, Mona","Gotthard, Erhard","Marit, Rita","Carina, Carita","Åke","Reidar, Reidun","Esbjörn, Styrbjörn","Märta, Märit","Charlotta, Lotta","Linnea, Linn","Halvard, Halvar","Sofia, Sonja","Ronald, Ronny","Rebecka, Ruben","Erik","Maj, Majken","Karolina, Carola","Konstantin, Conny","Hemming, Henning","Desideria, Desirée","Ivan, Vanja","Urban","Vilhelmina, Vilma","Beda, Blenda","Ingeborg, Borghild","Yvonne, Jeanette","Vera, Veronika","Petronella, Pernilla","Gun, Gunnel","Rutger, Roger","Ingemar, Gudmar","Solbritt, Solveig","Bo","Gustav, Gösta","Robert, Robin","Eivor, Majvor","Börje, Birger","Svante, Boris","Bertil, Berthold","Eskil","Aina, Aino","Håkan, Hakon","Margit, Margot","Axel, Axelina","Torborg, Torvald","Björn, Bjarne","Germund, Görel","Linda","Alf, Alvar","Paulina, Paula","Adolf, Alice","Johannes Döparens dag","David, Salomon","Rakel, Lea","Selma, Fingal","Leo","Peter, Petra","Elof, Leif","Aron, Mirjam","Rosa, Rosita","Aurora","Ulrika, Ulla","Laila, Ritva","Esaias, Jessika","Klas","Kjell","Jörgen, Örjan","André, Andrea","Eleonora, Ellinor","Herman, Hermine","Joel, Judit","Folke","Ragnhild, Ragnvald","Reinhold, Reine","Bruno","Fredrik, Fritz","Sara","Margareta, Greta","Johanna","Magdalena, Madeleine","Emma, Emmy","Kristina, Kerstin","Jakob","Jesper, Jasmine","Marta","Botvid, Seved","Olof","Algot","Helena, Elin","Per","Karin, Kajsa","Tage","Arne, Arnold","Ulrik, Alrik","Alfons, Inez","Dennis, Denise","Silvia, Sylvia","Roland","Lars","Susanna","Klara","Kaj","Uno","Stella, Estelle","Brynolf","Verner, Valter","Ellen, Lena","Magnus, Måns","Bernhard, Bernt","Jon, Jonna","Henrietta, Henrika","Signe, Signhild","Bartolomeus","Lovisa, Louise","Östen","Rolf, Raoul","Fatima, Leila","Hans, Hampus","Albert, Albertina","Arvid, Vidar","Sam, Samuel","Justus, Justina","Alfhild, Alva","Gisela","Adela, Heidi","Lilian, Lilly","Kevin, Roy","Alma, Hulda","Anita, Annette","Tord, Turid","Dagny, Helny","Åsa, Åslög","Sture","Ida","Sigrid, Siri","Dag, Daga","Hildegard, Magnhild","Orvar","Fredrika","Elise, Lisa","Matteus","Maurits, Moritz","Tekla, Tea","Gerhard, Gert","Tryggve","Enar, Einar","Dagmar, Rigmor","Lennart, Leonard","Mikael, Mikaela","Helge","Ragnar, Ragna","Ludvig, Love","Evald, Osvald","Frans, Frank","Bror","Jenny, Jennifer","Birgitta, Britta","Nils","Ingrid, Inger","Harry, Harriet","Erling, Jarl","Valfrid, Manfred","Berit, Birgit","Stellan","Hedvig, Hillevi","Finn","Antonia, Toini","Lukas","Tore, Tor","Sibylla","Ursula, Yrsa","Marika, Marita","Severin, Sören","Evert, Eilert","Inga, Ingalill","Amanda, Rasmus","Sabina","Simon, Simone","Viola","Elsa, Isabella","Edit, Edgar","Allhelgonadagen","Tobias","Hubert, Hugo","Sverker","Eugen, Eugenia","Gustav Adolf","Ingegerd, Ingela","Vendela","Teodor, Teodora","Martin, Martina","Mårten","Konrad, Kurt","Kristian, Krister","Emil, Emilia","Leopold","Vibeke, Viveka","Naemi, Naima","Lillemor, Moa","Elisabet, Lisbet","Pontus, Marina","Helga, Olga","Cecilia, Sissela","Klemens","Gudrun, Rune","Katarina, Katja","Linus","Astrid, Asta","Malte","Sune","Andreas, Anders","Oskar, Ossian","Beata, Beatrice","Lydia","Barbara, Barbro","Sven","Nikolaus, Niklas","Angela, Angelika","Virginia","Anna","Malin, Malena","Daniel, Daniela","Alexander, Alexis","Lucia","Sten, Sixten","Gottfrid","Assar","Stig","Abraham","Isak","Israel, Moses","Tomas","Natanael, Jonatan","Adam","Eva","Juldagen","Stefan, Staffan","Johannes, Johan","Benjamin","Natalia, Natalie","Abel, Set","Sylvester"]
