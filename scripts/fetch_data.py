@@ -97,7 +97,7 @@ def outnorth(url, pages=12):
     return items
 
 
-def xxl(query, must=()):
+def xxl(query, any_of=(), exclude=()):
     """XXL's product search runs on Voyado Elevate's public storefront API."""
     key = str(uuid.uuid4())
     items, skip = [], 0
@@ -111,7 +111,9 @@ def xxl(query, must=()):
             break
         for p in prods:
             title = p.get("title") or ""
-            if not p.get("inStock") or not all(m.lower() in title.lower() for m in must):
+            t = title.lower()
+            if not p.get("inStock") or (any_of and not any(m in t for m in any_of)) \
+                    or any(re.search(r"\b" + x + r"\b", t) for x in exclude):
                 continue
             sell = (p.get("sellingPrice") or {}).get("min")
             lst = (p.get("listPrice") or {}).get("max") or sell
@@ -130,7 +132,7 @@ def deals():
         items, failed, checked = [], [], 0
         for src in w.get("sources", []):
             try:
-                got = outnorth(src["url"]) if "url" in src else xxl(src["query"], src.get("mustContain", []))
+                got = outnorth(src["url"]) if "url" in src else xxl(src["query"], [m.lower() for m in src.get("anyOf", [])], [x.lower() for x in src.get("exclude", [])])
                 checked += len(got)
                 items += [{**it, "store": src["store"]} for it in got]
             except Exception as e:
@@ -150,6 +152,12 @@ def deals():
             keys.add(key)
             hits.append({**it, "off": off})
         hits.sort(key=lambda x: (-x["off"], x["price"]))
+        # best 3 from each store first, then fill up with the overall best
+        picked = []
+        for store in dict.fromkeys(h["store"] for h in hits):
+            picked += [h for h in hits if h["store"] == store][:3]
+        picked += [h for h in hits if h not in picked]
+        hits = sorted(picked[:8], key=lambda x: (-x["off"], x["price"]))
         out.append({"name": w["name"], "maxPrice": w.get("maxPrice"), "checked": checked, "failed": failed,
                     "items": hits[:8] if checked or not failed else None})
     return out
