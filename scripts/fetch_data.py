@@ -12,17 +12,39 @@ def get(url):
         return r.read()
 
 
-def news():
-    root = ET.fromstring(get("https://www.svt.se/nyheter/rss.xml"))
+ATOM = "{http://www.w3.org/2005/Atom}"
+
+
+def feed(url, n=8):
+    root = ET.fromstring(get(url))
     out = []
-    for item in root.iter("item"):
-        title = (item.findtext("title") or "").strip()
+    for item in list(root.iter("item")) or list(root.iter(ATOM + "entry")):
+        title = (item.findtext("title") or item.findtext(ATOM + "title") or "").strip()
         link = (item.findtext("link") or "").strip()
+        if not link:
+            el = item.find(ATOM + "link")
+            link = el.get("href", "") if el is not None else ""
         if title and link.startswith("http"):
             out.append({"title": title, "link": link})
-        if len(out) >= 8:
+        if len(out) >= n:
             break
     return out
+
+
+def news():
+    return feed("https://www.svt.se/nyheter/rss.xml")
+
+
+def tech():
+    # Swedish IT press first; fall back to Ars Technica if it fails.
+    for url in ("https://computersweden.se/feed/", "https://feeds.arstechnica.com/arstechnica/index"):
+        try:
+            items = feed(url)
+            if items:
+                return {"source": "Computer Sweden" if "computersweden" in url else "Ars Technica", "items": items}
+        except Exception as e:
+            print(f"tech feed {url} failed: {e}")
+    return None
 
 
 def warnings():
@@ -49,7 +71,7 @@ def warnings():
 
 
 result = {"updated": datetime.now(timezone.utc).isoformat()}
-for key, fn in (("news", news), ("warnings", warnings)):
+for key, fn in (("news", news), ("tech", tech), ("warnings", warnings)):
     try:
         result[key] = fn()
     except Exception as e:  # keep the other part if one source fails

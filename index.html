@@ -74,6 +74,7 @@ details summary::after{content:"▾";color:var(--mute)}details[open] summary::af
 <section class="card" id="sun"><p class="lbl">Dagsljus</p><div class="sub">…</div></section>
 
 <details class="card" id="newsbox"><summary>Nyheter · SVT</summary><ul class="news" id="news"><li class="sub">Hämtar…</li></ul></details>
+<details class="card" id="techbox"><summary id="techsum">Tech &amp; IT</summary><ul class="news" id="tech"><li class="sub">Hämtar…</li></ul></details>
 
 <section class="card nd" id="nd"></section>
 
@@ -199,8 +200,11 @@ async function extra(){
       <b>${esc(x.event||x.what)}</b><div class="sub">${esc(x.area)}${x.start?' · '+esc(fmt(x.start))+(x.end?' – '+esc(fmt(x.end)):''):''}</div>
       ${x.text?`<div class="sub">${esc(x.text.slice(0,200))}${x.text.length>200?'…':''}</div>`:''}</section>`).join('');
     const n=d.news;
-    $('news').innerHTML=n&&n.length?n.map(x=>`<li><a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.title)}</a></li>`).join(''):'<li class="sub">Inga rubriker just nu.</li>';
-  }catch(e){$('news').innerHTML='<li class="sub">Kunde inte hämta nyheter.</li>'}
+    const li=l=>l&&l.length?l.map(x=>`<li><a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.title)}</a></li>`).join(''):'<li class="sub">Inga rubriker just nu.</li>';
+    $('news').innerHTML=li(n);
+    $('tech').innerHTML=li(d.tech&&d.tech.items);
+    if(d.tech&&d.tech.source)$('techsum').textContent='Tech & IT · '+d.tech.source;
+  }catch(e){$('news').innerHTML=$('tech').innerHTML='<li class="sub">Kunde inte hämta nyheter.</li>'}
 }
 
 function date(){
