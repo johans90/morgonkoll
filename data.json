@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-02T08:43:25.030554+00:00",
+ "updated": "2026-12-02T09:26:43.634617+00:00",
  "news": [
   {
-   "title": "Det såldes meteoriten för",
+   "title": "Det såldes meteoriten som hittades utanför Enköping för",
    "link": "https://www.svt.se/nyheter/lokalt/uppsala/det-saldes-meteoriten-for"
   },
   {
@@ -71,5 +71,63 @@
    }
   ]
  },
- "warnings": []
+ "warnings": [],
+ "deals": [
+  {
+   "name": "Skidjacka herr",
+   "store": "Outnorth",
+   "maxPrice": 2500,
+   "checked": 203,
+   "items": [
+    {
+     "name": "Craft Men's Adv Nordic Training Insulate Jacket Royal",
+     "brand": "Craft",
+     "price": 390.0,
+     "regular": 1300.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/craft-adv-nordic-training-insulate-jacket-m-royal-FS562568",
+     "off": 70
+    },
+    {
+     "name": "Bergans Unisex Stranda V2 Insulated Anorak Powder Pink",
+     "brand": "Bergans",
+     "price": 1320.0,
+     "regular": 4399.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/unisex-stranda-v2-insulated-anorak-102437-FS376218",
+     "off": 70
+    },
+    {
+     "name": "Rip Curl Men's Primative 10k/10k Jacket Camo",
+     "brand": "Rip Curl",
+     "price": 980.0,
+     "regular": 2799.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/men-s-primative-10k-10k-jacket-159304-FS648072",
+     "off": 65
+    },
+    {
+     "name": "Craft Men's Adv Pursuit Thermal Jacket Black",
+     "brand": "Craft",
+     "price": 810.0,
+     "regular": 1800.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/craft-men-s-adv-pursuit-thermal-jacket-black-FS562689",
+     "off": 55
+    },
+    {
+     "name": "Rip Curl Men's Primative 10k/10k Jacket Picante",
+     "brand": "Rip Curl",
+     "price": 1260.0,
+     "regular": 2799.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/men-s-primative-10k-10k-jacket-159304-FS485975",
+     "off": 55
+    },
+    {
+     "name": "Bergans Men's Oppdal 3L Shell Jacket Sandstone/black",
+     "brand": "Bergans",
+     "price": 2250.0,
+     "regular": 4999.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/bergans-men-s-oppdal-3l-shell-jacket-sandstone-black-FS615546",
+     "off": 55
+    }
+   ]
+  }
+ ]
 }
