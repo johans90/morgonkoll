@@ -47,6 +47,16 @@ button:focus-visible{outline:2px solid var(--sun);outline-offset:2px}
 a{color:#7fb8ff}
 footer{color:var(--mute);font-size:12px;text-align:center;margin-top:6px}
 .err{color:var(--warn);font-size:14px}
+.wrn{border-left:4px solid var(--warn)}.wrn.ORANGE{border-color:#ff8a3d}.wrn.RED{border-color:var(--red)}.wrn.MESSAGE{border-color:#7fb8ff}
+.wrn b{display:block;font-size:16px}.wrn .sub{margin-top:4px}
+details.card{padding:0}
+details summary{list-style:none;cursor:pointer;padding:16px;min-height:44px;display:flex;justify-content:space-between;font-weight:600}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"▾";color:var(--mute)}details[open] summary::after{content:"▴"}
+.news{list-style:none;margin:0;padding:0 16px 10px}
+.news li{border-top:1px solid #ffffff14;padding:10px 0}
+.news a{color:var(--ink);text-decoration:none;font-size:15px}
+.nd{text-align:center;padding:14px 16px}.nd b{font-size:18px}
 </style>
 </head>
 <body>
@@ -55,13 +65,19 @@ footer{color:var(--mute);font-size:12px;text-align:center;margin-top:6px}
   <button id="refresh" aria-label="Uppdatera">↻ Uppdatera</button>
 </header>
 
+<div id="warn"></div>
+
 <section class="card" id="weather"><p class="lbl">Väder · Hammarbyhöjden</p><div class="sub">Hämtar väder…</div></section>
 
 <section class="card" id="metro"><p class="lbl">Tunnelbana · Hammarbyhöjden → Ropsten</p><div class="sub">Hämtar trafikläge…</div></section>
 
 <section class="card" id="sun"><p class="lbl">Dagsljus</p><div class="sub">…</div></section>
 
-<footer>Data: Open-Meteo · SL (Trafiklab) · <span id="upd"></span></footer>
+<details class="card" id="newsbox"><summary>Nyheter · SVT</summary><ul class="news" id="news"><li class="sub">Hämtar…</li></ul></details>
+
+<section class="card nd" id="nd"></section>
+
+<footer>Data: Open-Meteo · SL (Trafiklab) · SMHI · SVT · <span id="upd"></span></footer>
 
 <script>
 {
@@ -164,6 +180,29 @@ async function metro(){
     <div class="route">Gröna 17 mot stan → byt vid T-Centralen till röda 13 mot Ropsten. <a href="https://sl.se/trafiklaget" target="_blank" rel="noopener">SL trafikläget</a></div>`;
 }
 
+const ND=["Nyårsdagen","Svea","Alfred, Alfrida","Rut","Hanna, Hannele","Kasper, Melker, Baltsar","August, Augusta","Erland","Gunnar, Gunder","Sigurd, Sigbritt","Jan, Jannike","Frideborg, Fridolf","Knut","Felix, Felicia","Laura, Lorentz","Hjalmar, Helmer","Anton, Tony","Hilda, Hildur","Henrik","Fabian, Sebastian","Agnes, Agneta","Vincent, Viktor","Frej, Freja","Erika","Paul, Pål","Bodil, Boel","Göte, Göta","Karl, Karla","Diana","Gunilla, Gunhild","Ivar, Joar","Max, Maximilian","Kyndelsmässodagen","Disa, Hjördis","Ansgar, Anselm","Agata, Agda","Dorotea, Doris","Rikard, Dick","Berta, Bert","Fanny, Franciska","Iris","Yngve, Inge","Evelina, Evy","Agne, Ove","Valentin","Sigfrid","Julia, Julius","Alexandra, Sandra","Frida, Fritiof","Gabriella, Ella","Vivianne","Hilding","Pia","Torsten, Torun","Mattias, Mats","Sigvard, Sivert","Torgny, Torkel","Lage","Maria","Skottdagen","Albin, Elvira","Ernst, Erna","Gunborg, Gunvor","Adrian, Adriana","Tora, Tove","Ebba, Ebbe","Camilla","Siv","Torbjörn, Torleif","Edla, Ada","Edvin, Egon","Viktoria","Greger","Matilda, Maud","Kristoffer, Christel","Herbert, Gilbert","Gertrud","Edvard, Edmund","Josef, Josefina","Joakim, Kim","Bengt","Kennet, Kent","Gerda, Gerd","Gabriel, Rafael","Marie bebådelsedag","Emanuel","Rudolf, Ralf","Malkolm, Morgan","Jonas, Jens","Holger, Holmfrid","Ester","Harald, Hervor","Gudmund, Ingemund","Ferdinand, Nanna","Marianne, Marlene","Irene, Irja","Vilhelm, William","Irma, Irmelin","Nadja, Tanja","Otto, Ottilia","Ingvar, Ingvor","Ulf, Ylva","Liv","Artur, Douglas","Tiburtius","Olivia, Oliver","Patrik, Patricia","Elias, Elis","Valdemar, Volmar","Olaus, Ola","Amalia, Amelie","Anneli, Annika","Allan, Glenn","Georg, Göran","Vega","Markus","Teresia, Terese","Engelbrekt","Ture, Tyra","Tyko","Mariana","Valborg","Filip, Filippa","John, Jane","Monika, Mona","Gotthard, Erhard","Marit, Rita","Carina, Carita","Åke","Reidar, Reidun","Esbjörn, Styrbjörn","Märta, Märit","Charlotta, Lotta","Linnea, Linn","Halvard, Halvar","Sofia, Sonja","Ronald, Ronny","Rebecka, Ruben","Erik","Maj, Majken","Karolina, Carola","Konstantin, Conny","Hemming, Henning","Desideria, Desirée","Ivan, Vanja","Urban","Vilhelmina, Vilma","Beda, Blenda","Ingeborg, Borghild","Yvonne, Jeanette","Vera, Veronika","Petronella, Pernilla","Gun, Gunnel","Rutger, Roger","Ingemar, Gudmar","Solbritt, Solveig","Bo","Gustav, Gösta","Robert, Robin","Eivor, Majvor","Börje, Birger","Svante, Boris","Bertil, Berthold","Eskil","Aina, Aino","Håkan, Hakon","Margit, Margot","Axel, Axelina","Torborg, Torvald","Björn, Bjarne","Germund, Görel","Linda","Alf, Alvar","Paulina, Paula","Adolf, Alice","Johannes Döparens dag","David, Salomon","Rakel, Lea","Selma, Fingal","Leo","Peter, Petra","Elof, Leif","Aron, Mirjam","Rosa, Rosita","Aurora","Ulrika, Ulla","Laila, Ritva","Esaias, Jessika","Klas","Kjell","Jörgen, Örjan","André, Andrea","Eleonora, Ellinor","Herman, Hermine","Joel, Judit","Folke","Ragnhild, Ragnvald","Reinhold, Reine","Bruno","Fredrik, Fritz","Sara","Margareta, Greta","Johanna","Magdalena, Madeleine","Emma, Emmy","Kristina, Kerstin","Jakob","Jesper, Jasmine","Marta","Botvid, Seved","Olof","Algot","Helena, Elin","Per","Karin, Kajsa","Tage","Arne, Arnold","Ulrik, Alrik","Alfons, Inez","Dennis, Denise","Silvia, Sylvia","Roland","Lars","Susanna","Klara","Kaj","Uno","Stella, Estelle","Brynolf","Verner, Valter","Ellen, Lena","Magnus, Måns","Bernhard, Bernt","Jon, Jonna","Henrietta, Henrika","Signe, Signhild","Bartolomeus","Lovisa, Louise","Östen","Rolf, Raoul","Fatima, Leila","Hans, Hampus","Albert, Albertina","Arvid, Vidar","Sam, Samuel","Justus, Justina","Alfhild, Alva","Gisela","Adela, Heidi","Lilian, Lilly","Kevin, Roy","Alma, Hulda","Anita, Annette","Tord, Turid","Dagny, Helny","Åsa, Åslög","Sture","Ida","Sigrid, Siri","Dag, Daga","Hildegard, Magnhild","Orvar","Fredrika","Elise, Lisa","Matteus","Maurits, Moritz","Tekla, Tea","Gerhard, Gert","Tryggve","Enar, Einar","Dagmar, Rigmor","Lennart, Leonard","Mikael, Mikaela","Helge","Ragnar, Ragna","Ludvig, Love","Evald, Osvald","Frans, Frank","Bror","Jenny, Jennifer","Birgitta, Britta","Nils","Ingrid, Inger","Harry, Harriet","Erling, Jarl","Valfrid, Manfred","Berit, Birgit","Stellan","Hedvig, Hillevi","Finn","Antonia, Toini","Lukas","Tore, Tor","Sibylla","Ursula, Yrsa","Marika, Marita","Severin, Sören","Evert, Eilert","Inga, Ingalill","Amanda, Rasmus","Sabina","Simon, Simone","Viola","Elsa, Isabella","Edit, Edgar","Allhelgonadagen","Tobias","Hubert, Hugo","Sverker","Eugen, Eugenia","Gustav Adolf","Ingegerd, Ingela","Vendela","Teodor, Teodora","Martin, Martina","Mårten","Konrad, Kurt","Kristian, Krister","Emil, Emilia","Leopold","Vibeke, Viveka","Naemi, Naima","Lillemor, Moa","Elisabet, Lisbet","Pontus, Marina","Helga, Olga","Cecilia, Sissela","Klemens","Gudrun, Rune","Katarina, Katja","Linus","Astrid, Asta","Malte","Sune","Andreas, Anders","Oskar, Ossian","Beata, Beatrice","Lydia","Barbara, Barbro","Sven","Nikolaus, Niklas","Angela, Angelika","Virginia","Anna","Malin, Malena","Daniel, Daniela","Alexander, Alexis","Lucia","Sten, Sixten","Gottfrid","Assar","Stig","Abraham","Isak","Israel, Moses","Tomas","Natanael, Jonatan","Adam","Eva","Juldagen","Stefan, Staffan","Johannes, Johan","Benjamin","Natalia, Natalie","Abel, Set","Sylvester"]
+;
+function nameday(){
+  const n=new Date(),ml=[31,29,31,30,31,30,31,31,30,31,30,31];
+  let i=n.getDate()-1;for(let k=0;k<n.getMonth();k++)i+=ml[k];
+  const v=ND[i];if(!v){$('nd').hidden=true;return}
+  $('nd').innerHTML=`<p class="lbl" style="margin-bottom:4px">Dagens namn</p><b>${esc(v)}</b>`;
+}
+
+async function extra(){
+  try{
+    const r=await fetch('data.json?t='+Date.now());if(!r.ok)throw 0;const d=await r.json();
+    const now=Date.now();
+    const w=(d.warnings||[]).filter(x=>!x.end||new Date(x.end)>now);
+    const fmt=s=>s?new Date(s).toLocaleString('sv-SE',{weekday:'short',hour:'2-digit',minute:'2-digit'}):'';
+    $('warn').innerHTML=w.map(x=>`<section class="card wrn ${esc(x.level)}"><p class="lbl">SMHI · ${esc(x.levelText||'Varning')}</p>
+      <b>${esc(x.event||x.what)}</b><div class="sub">${esc(x.area)}${x.start?' · '+esc(fmt(x.start))+(x.end?' – '+esc(fmt(x.end)):''):''}</div>
+      ${x.text?`<div class="sub">${esc(x.text.slice(0,200))}${x.text.length>200?'…':''}</div>`:''}</section>`).join('');
+    const n=d.news;
+    $('news').innerHTML=n&&n.length?n.map(x=>`<li><a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.title)}</a></li>`).join(''):'<li class="sub">Inga rubriker just nu.</li>';
+  }catch(e){$('news').innerHTML='<li class="sub">Kunde inte hämta nyheter.</li>'}
+}
+
 function date(){
   const s=new Date().toLocaleDateString('sv-SE',{weekday:'long',day:'numeric',month:'long'});
   const n=new Date(),t=new Date(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()));t.setUTCDate(t.getUTCDate()+4-(t.getUTCDay()||7));
@@ -172,7 +211,7 @@ function date(){
 }
 
 async function all(){
-  date();await Promise.all([weather(),metro()]);
+  date();nameday();await Promise.all([weather(),metro(),extra()]);
   $('upd').textContent='uppdaterad '+hm(new Date());
 }
 $('refresh').addEventListener('click',all);
