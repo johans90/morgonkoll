@@ -42,6 +42,10 @@ button:focus-visible{outline:2px solid var(--sun);outline-offset:2px}
 .deps{list-style:none;padding:0;margin:12px 0 0}
 .deps li{display:flex;justify-content:space-between;padding:8px 0;border-top:1px solid #ffffff14;font-size:15px}
 .deps .t{font-weight:800;white-space:nowrap}
+.trips{display:flex;gap:8px;margin-bottom:12px}
+.trips button{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;background:#ffffff0d;color:var(--mute);font-weight:600}
+.trips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.trips svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .route{font-size:13px;color:var(--mute);margin-top:10px}
 .sun{display:flex;justify-content:space-between;font-size:15px}
 .sun b{font-size:18px}
@@ -183,19 +187,32 @@ async function siteId(name){
 }
 
 const norm=s=>String(s||'').toLowerCase().replace(/\s+/g,' ').trim();
-// Stations actually on the trip: green 17 Hammarbyhöjden–T-Centralen, red 13 T-Centralen–Ropsten
-const ROUTE=['Hammarbyhöjden','Skärmarbrink','Gullmarsplan','Skanstull','Medborgarplatsen','Slussen','Gamla stan','T-Centralen','Östermalmstorg','Karlaplan','Gärdet','Ropsten'].map(norm);
-// Before 10: morning trip from Hammarbyhöjden. From 10: trip home from Gärdet.
-const TRIPS={
-  out:{site:'Hammarbyhöjden',line:17,skip:/skarpnäck/i,title:'Hammarbyhöjden → Ropsten',
-       route:'Gröna 17 mot stan → byt vid T-Centralen till röda 13 mot Ropsten.'},
-  home:{site:'Gärdet',line:13,skip:/ropsten/i,title:'Gärdet → Hammarbyhöjden',
-       route:'Röda 13 mot stan → byt vid T-Centralen till gröna 17 mot Skarpnäck.'}};
+// Destinations shown as buttons. Add more here: departures from `site` on `line`, skipping trains whose
+// destination matches `skip`; disruptions count if they hit `lines` at any of `stops`.
+const GREEN17=['Hammarbyhöjden','Skärmarbrink','Gullmarsplan','Skanstull','Medborgarplatsen','Slussen','Gamla stan','T-Centralen'];
+const RED13=['T-Centralen','Östermalmstorg','Karlaplan','Gärdet','Ropsten'];
+const ICONS={
+  work:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 12h18"/></svg>',
+  home:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg>'};
+const TRIPS=[
+  {id:'work',label:'Jobb',icon:'work',site:'Hammarbyhöjden',line:17,skip:/skarpnäck/i,lines:[17,13],stops:[...GREEN17,...RED13],
+   title:'Hammarbyhöjden → Ropsten',route:'Gröna 17 mot stan → byt vid T-Centralen till röda 13 mot Ropsten.',auto:h=>h<10},
+  {id:'home',label:'Hem',icon:'home',site:'Gärdet',line:13,skip:/ropsten/i,lines:[13,17],stops:[...RED13,...GREEN17],
+   title:'Gärdet → Hammarbyhöjden',route:'Röda 13 mot stan → byt vid T-Centralen till gröna 17 mot Skarpnäck.',auto:h=>h>=10}];
+// A tapped choice is remembered for 3 hours, then the time of day decides again.
+function currentTrip(){
+  try{const p=JSON.parse(localStorage.getItem('mk-trip')||'null');
+    if(p&&Date.now()-p.t<3*3600e3){const t=TRIPS.find(x=>x.id===p.id);if(t)return t}}catch(e){}
+  const h=new Date().getHours();return TRIPS.find(x=>x.auto&&x.auto(h))||TRIPS[0];
+}
+function pickTrip(id){try{localStorage.setItem('mk-trip',JSON.stringify({id,t:Date.now()}))}catch(e){};metro()}
+$('metro').addEventListener('click',e=>{const b=e.target.closest('[data-trip]');if(b)pickTrip(b.dataset.trip)});
+let metroSeq=0;
 async function metro(){
-  const trip=new Date().getHours()>=10?TRIPS.home:TRIPS.out;
+  const seq=++metroSeq,trip=currentTrip(),route=trip.stops.map(norm);
   const box=$('metro');let devs=[],deps=null,err=false;
   try{
-    const r=await fetch('https://deviations.integration.sl.se/v1/messages?future=false&line=17&line=13&transport_mode=METRO');
+    const r=await fetch('https://deviations.integration.sl.se/v1/messages?future=false&transport_mode=METRO&'+trip.lines.map(l=>'line='+l).join('&'));
     if(!r.ok)throw 0;devs=await r.json();
   }catch(e){err=true}
   try{
@@ -204,12 +221,13 @@ async function metro(){
     if(!r.ok)throw 0;const d=await r.json();
     deps=(d.departures||[]).filter(x=>x.line&&x.line.id===trip.line&&!trip.skip.test(x.destination)).slice(0,3);
   }catch(e){}
+  if(seq!==metroSeq)return;
   const now=Date.now();
   const items=(devs||[]).map(x=>{
     const v=(x.message_variants||[]).find(m=>m.language==='sv')||(x.message_variants||[])[0]||{};
-    const lines=[...new Set((x.scope?.lines||[]).map(l=>l.id).filter(id=>id===17||id===13))];
+    const lines=[...new Set((x.scope?.lines||[]).map(l=>l.id).filter(id=>trip.lines.includes(id)))];
     const stops=(x.scope?.stop_areas||[]).map(s=>norm(s.name));
-    if(stops.length&&!stops.some(s=>ROUTE.includes(s)))return {};
+    if(stops.length&&!stops.some(s=>route.includes(s)))return {};
     return {h:v.header,d:v.details,lines,imp:x.priority?.importance_level??0};
   }).filter(x=>x.h&&x.lines.length&&!/hiss|rulltrapp|elevator|escalator/i.test(x.h+' '+(x.d||''))).sort((a,b)=>b.imp-a.imp);
   let cls='',msg='Inga kända störningar';
@@ -217,10 +235,11 @@ async function metro(){
   else if(items.some(x=>x.imp>=7)){cls='bad';msg='Störningar på din resa'}
   else if(items.length){cls='warn';msg='Viss påverkan på din resa'}
   const lineTag=id=>`<span class="line l${id}">${id}</span>`;
-  box.innerHTML=`<p class="lbl">Tunnelbana · ${trip.title}</p>
+  const tabs=`<div class="trips" role="group" aria-label="Välj resa">${TRIPS.map(t=>`<button data-trip="${t.id}" aria-pressed="${t===trip}">${ICONS[t.icon]||''}${esc(t.label)}</button>`).join('')}</div>`;
+  box.innerHTML=`${tabs}<p class="lbl">Tunnelbana · ${esc(trip.title)}</p>
     <div class="status"><span class="dot ${cls}"></span>${esc(msg)}</div>
     ${items.slice(0,3).map(x=>`<div class="dev"><b>${x.lines.map(lineTag).join('')}${esc(x.h)}</b>${esc((x.d||'').slice(0,220))}${(x.d||'').length>220?'…':''}</div>`).join('')}
-    ${deps===null?'<div class="err" style="margin-top:10px">Avgångar kunde inte hämtas.</div>':deps.length?`<ul class="deps">${deps.map(x=>`<li><span>${lineTag(trip.line)}${esc(x.destination)}</span><span class="t">${esc(x.display)}</span></li>`).join('')}</ul>`:'<div class="sub" style="margin-top:10px">Inga avgångar mot stan närmaste tiden.</div>'}
+    ${deps===null?'<div class="err" style="margin-top:10px">Avgångar kunde inte hämtas.</div>':deps.length?`<ul class="deps">${deps.map(x=>`<li><span>${lineTag(trip.line)}${esc(x.destination)}</span><span class="t">${esc(x.display)}</span></li>`).join('')}</ul>`:'<div class="sub" style="margin-top:10px">Inga avgångar närmaste tiden.</div>'}
     <div class="route">${trip.route} Avgångar från ${trip.site}. <a href="https://sl.se/trafiklaget" target="_blank" rel="noopener">SL trafikläget</a></div>`;
 }
 
