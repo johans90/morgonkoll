@@ -1,5 +1,7 @@
 """Fetch SVT headlines and SMHI warnings for Stockholm into data.json."""
 import json
+import urllib.parse
+import uuid
 import re
 import html
 import urllib.request
@@ -95,17 +97,45 @@ def outnorth(url, pages=12):
     return items
 
 
+def xxl(query, must=()):
+    """XXL's product search runs on Voyado Elevate's public storefront API."""
+    key = str(uuid.uuid4())
+    items, skip = [], 0
+    while skip < 600:
+        q = urllib.parse.urlencode({"market": "SE", "locale": "sv-SE", "customerKey": key, "sessionKey": key,
+                                    "touchpoint": "desktop", "q": query, "limit": 100, "skip": skip})
+        data = json.loads(get("https://wae24fd27.elevate-api.cloud/api/storefront/v3/queries/search-page?" + q))
+        groups = (data.get("primaryList") or {}).get("productGroups") or []
+        prods = [p for g in groups for p in g.get("products", [])[:1]]
+        if not prods:
+            break
+        for p in prods:
+            title = p.get("title") or ""
+            if not p.get("inStock") or not all(m.lower() in title.lower() for m in must):
+                continue
+            sell = (p.get("sellingPrice") or {}).get("min")
+            lst = (p.get("listPrice") or {}).get("max") or sell
+            if sell:
+                items.append({"name": f"{p.get('brand', '')} {title}".strip(), "brand": p.get("brand", ""),
+                              "price": float(sell), "regular": float(lst), "link": "https://www.xxl.se" + p.get("link", "")})
+        skip += 100
+    return items
+
+
 def deals():
     with open("wishlist.json", encoding="utf-8") as f:
         wishes = json.load(f)
     out = []
     for w in wishes:
-        try:
-            items = outnorth(w["url"])
-        except Exception as e:
-            print(f"deals {w['name']} failed: {e}")
-            out.append({"name": w["name"], "store": w.get("store", ""), "items": None})
-            continue
+        items, failed, checked = [], [], 0
+        for src in w.get("sources", []):
+            try:
+                got = outnorth(src["url"]) if "url" in src else xxl(src["query"], src.get("mustContain", []))
+                checked += len(got)
+                items += [{**it, "store": src["store"]} for it in got]
+            except Exception as e:
+                print(f"deals {w['name']} / {src.get('store')} failed: {e}")
+                failed.append(src.get("store", "?"))
         hits, keys = [], set()
         for it in items:
             if it["regular"] <= 0:
@@ -113,15 +143,15 @@ def deals():
             off = round(100 * (1 - it["price"] / it["regular"]))
             if it["price"] > w.get("maxPrice", 1e9) or off < w.get("minDiscount", 0):
                 continue
-            # one entry per model: colour variants share name start and price
-            key = (it["brand"], " ".join(it["name"].split()[:5]), it["price"])
+            # one entry per model and store: colour variants share name start and price
+            key = (it["store"], it["brand"], " ".join(it["name"].split()[:5]), it["price"])
             if key in keys:
                 continue
             keys.add(key)
             hits.append({**it, "off": off})
         hits.sort(key=lambda x: (-x["off"], x["price"]))
-        out.append({"name": w["name"], "store": w.get("store", ""), "maxPrice": w.get("maxPrice"),
-                    "checked": len(items), "items": hits[:6]})
+        out.append({"name": w["name"], "maxPrice": w.get("maxPrice"), "checked": checked, "failed": failed,
+                    "items": hits[:8] if checked or not failed else None})
     return out
 
 

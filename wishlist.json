@@ -1,9 +1,11 @@
 [
  {
   "name": "Skidjacka herr",
-  "store": "Outnorth",
-  "url": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr",
   "maxPrice": 2500,
-  "minDiscount": 25
+  "minDiscount": 25,
+  "sources": [
+   {"store": "Outnorth", "url": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr"},
+   {"store": "XXL", "query": "skidjacka herr", "mustContain": ["skidjacka", "herr"]}
+  ]
  }
 ]

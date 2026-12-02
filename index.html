@@ -276,9 +276,10 @@ async function extra(){
     $('deals').innerHTML=ds.length?ds.map(w=>{
       const it=w.items;if(it)hits+=it.length;
       return `<p class="dh">${esc(w.name)}${w.maxPrice?` · under ${esc(kr(w.maxPrice))}`:''}</p>`+
-        (it===null?'<p class="sub">Kunde inte hämta just nu.</p>':it.length?it.map(x=>`<div class="deal"><a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.name)}<br><span class="sub">${esc(w.store)}</span></a>
+        (it===null?'<p class="sub">Kunde inte hämta just nu.</p>':it.length?it.map(x=>`<div class="deal"><a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.name)}<br><span class="sub">${esc(x.store)}</span></a>
           <div class="pr"><b>${esc(kr(x.price))}</b><s>${esc(kr(x.regular))}</s> <span class="off">−${esc(x.off)} %</span></div></div>`).join('')
-          :`<p class="sub">Inga bra rabatter just nu (${esc(w.checked||0)} produkter kollade).</p>`);
+          :`<p class="sub">Inga bra rabatter just nu (${esc(w.checked||0)} produkter kollade).</p>`)+
+        (w.failed&&w.failed.length&&it?`<p class="sub">Kunde inte kolla: ${esc(w.failed.join(', '))}</p>`:'');
     }).join(''):'<p class="sub">Inget på önskelistan.</p>';
     $('dealsum').textContent=hits?`Fynd · ${hits} erbjudanden`:'Fynd';
     if(d.tech&&d.tech.source)$('techsum').textContent='Tech & IT · '+d.tech.source;
