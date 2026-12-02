@@ -57,6 +57,10 @@ details summary::after{content:"▾";color:var(--mute)}details[open] summary::af
 .news{list-style:none;margin:0;padding:0 16px 10px}
 .news li{border-top:1px solid #ffffff14;padding:10px 0}
 .news a{color:var(--ink);text-decoration:none;font-size:15px}
+.deal{display:flex;justify-content:space-between;gap:10px;border-top:1px solid #ffffff14;padding:10px 0}
+.deal a{color:var(--ink);text-decoration:none;font-size:15px}.deal .pr{text-align:right;white-space:nowrap}
+.deal .pr b{display:block;font-size:16px}.deal s{color:var(--mute);font-size:13px}.off{color:var(--green);font-weight:800;font-size:13px}
+.dh{font-weight:600;margin:6px 0 2px}
 .nd{text-align:center;padding:14px 16px}.day{font-size:18px;font-weight:800;color:var(--sun)}.nd b{font-size:18px}
 </style>
 </head>
@@ -76,6 +80,8 @@ details summary::after{content:"▾";color:var(--mute)}details[open] summary::af
 
 <details class="card" id="newsbox"><summary>Nyheter · SVT</summary><ul class="news" id="news"><li class="sub">Hämtar…</li></ul></details>
 <details class="card" id="techbox"><summary id="techsum">Tech &amp; IT</summary><ul class="news" id="tech"><li class="sub">Hämtar…</li></ul></details>
+
+<details class="card" id="dealbox"><summary id="dealsum">Fynd</summary><div id="deals" class="news"><p class="sub">Hämtar…</p></div></details>
 
 <section class="card nd" id="nd"></section>
 
@@ -265,6 +271,16 @@ async function extra(){
     const li=l=>l&&l.length?l.map(x=>`<li><a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.title)}</a></li>`).join(''):'<li class="sub">Inga rubriker just nu.</li>';
     $('news').innerHTML=li(n);
     $('tech').innerHTML=li(d.tech&&d.tech.items);
+    const kr=v=>Math.round(v).toLocaleString('sv-SE')+' kr';
+    const ds=d.deals||[];let hits=0;
+    $('deals').innerHTML=ds.length?ds.map(w=>{
+      const it=w.items;if(it)hits+=it.length;
+      return `<p class="dh">${esc(w.name)}${w.maxPrice?` · under ${esc(kr(w.maxPrice))}`:''}</p>`+
+        (it===null?'<p class="sub">Kunde inte hämta just nu.</p>':it.length?it.map(x=>`<div class="deal"><a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.name)}<br><span class="sub">${esc(w.store)}</span></a>
+          <div class="pr"><b>${esc(kr(x.price))}</b><s>${esc(kr(x.regular))}</s> <span class="off">−${esc(x.off)} %</span></div></div>`).join('')
+          :`<p class="sub">Inga bra rabatter just nu (${esc(w.checked||0)} produkter kollade).</p>`);
+    }).join(''):'<p class="sub">Inget på önskelistan.</p>';
+    $('dealsum').textContent=hits?`Fynd · ${hits} erbjudanden`:'Fynd';
     if(d.tech&&d.tech.source)$('techsum').textContent='Tech & IT · '+d.tech.source;
   }catch(e){$('news').innerHTML=$('tech').innerHTML='<li class="sub">Kunde inte hämta nyheter.</li>'}
 }

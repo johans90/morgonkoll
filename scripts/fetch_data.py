@@ -1,10 +1,13 @@
 """Fetch SVT headlines and SMHI warnings for Stockholm into data.json."""
 import json
+import re
+import html
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
-UA = {"User-Agent": "morgonkoll (github.com/johans90/morgonkoll)"}
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+      "Accept-Language": "sv-SE,sv;q=0.9"}
 
 
 def get(url):
@@ -70,8 +73,60 @@ def warnings():
     return out
 
 
+PRODUCT = re.compile(
+    r'"url":"(/se/[^"]+)","displayName":"((?:[^"\\]|\\.)+)".{0,6000}?'
+    r'"brand":"((?:[^"\\]|\\.)*)".{0,6000}?'
+    r'"price":\{"current":\{"inclVat":([\d.]+).{0,120}?"regular":\{"inclVat":([\d.]+)', re.S)
+
+
+def outnorth(url, pages=12):
+    seen, items = set(), []
+    for page in range(1, pages + 1):
+        body = get(f"{url}?page={page}").decode("utf-8", "replace")
+        found = PRODUCT.findall(body)
+        new = [f for f in found if f[0] not in seen]
+        if not new:
+            break
+        for path, name, brand, cur, reg in new:
+            seen.add(path)
+            name = html.unescape(name.replace("\\'", "'").replace('\\"', '"'))
+            items.append({"name": name, "brand": brand, "price": float(cur), "regular": float(reg),
+                          "link": "https://www.outnorth.com" + path})
+    return items
+
+
+def deals():
+    with open("wishlist.json", encoding="utf-8") as f:
+        wishes = json.load(f)
+    out = []
+    for w in wishes:
+        try:
+            items = outnorth(w["url"])
+        except Exception as e:
+            print(f"deals {w['name']} failed: {e}")
+            out.append({"name": w["name"], "store": w.get("store", ""), "items": None})
+            continue
+        hits, keys = [], set()
+        for it in items:
+            if it["regular"] <= 0:
+                continue
+            off = round(100 * (1 - it["price"] / it["regular"]))
+            if it["price"] > w.get("maxPrice", 1e9) or off < w.get("minDiscount", 0):
+                continue
+            # one entry per model: colour variants share name start and price
+            key = (it["brand"], " ".join(it["name"].split()[:5]), it["price"])
+            if key in keys:
+                continue
+            keys.add(key)
+            hits.append({**it, "off": off})
+        hits.sort(key=lambda x: (-x["off"], x["price"]))
+        out.append({"name": w["name"], "store": w.get("store", ""), "maxPrice": w.get("maxPrice"),
+                    "checked": len(items), "items": hits[:6]})
+    return out
+
+
 result = {"updated": datetime.now(timezone.utc).isoformat()}
-for key, fn in (("news", news), ("tech", tech), ("warnings", warnings)):
+for key, fn in (("news", news), ("tech", tech), ("warnings", warnings), ("deals", deals)):
     try:
         result[key] = fn()
     except Exception as e:  # keep the other part if one source fails

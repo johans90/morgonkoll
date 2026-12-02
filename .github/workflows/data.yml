@@ -4,7 +4,7 @@ on:
     - cron: "7,37 * * * *"
   workflow_dispatch:
   push:
-    paths: ["scripts/fetch_data.py", ".github/workflows/data.yml"]
+    paths: ["scripts/fetch_data.py", ".github/workflows/data.yml", "wishlist.json"]
 permissions:
   contents: write
 concurrency: data
