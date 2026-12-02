@@ -17,6 +17,7 @@
     ],
     "exclude": [
      "dam",
+     "women",
      "barn",
      "junior",
      "kids"

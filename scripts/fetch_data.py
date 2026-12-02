@@ -113,7 +113,7 @@ def xxl(query, any_of=(), exclude=()):
             title = p.get("title") or ""
             t = title.lower()
             if not p.get("inStock") or (any_of and not any(m in t for m in any_of)) \
-                    or any(re.search(r"\b" + x + r"\b", t) for x in exclude):
+                    or any(re.search(r"\b" + x, t) for x in exclude):
                 continue
             sell = (p.get("sellingPrice") or {}).get("min")
             lst = (p.get("listPrice") or {}).get("max") or sell
