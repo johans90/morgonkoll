@@ -151,7 +151,7 @@ async function metro(){
     const v=(x.message_variants||[]).find(m=>m.language==='sv')||(x.message_variants||[])[0]||{};
     const lines=[...new Set((x.scope?.lines||[]).map(l=>l.id).filter(id=>id===17||id===13))];
     return {h:v.header,d:v.details,lines,imp:x.priority?.importance_level??0};
-  }).filter(x=>x.h&&x.lines.length).sort((a,b)=>b.imp-a.imp);
+  }).filter(x=>x.h&&x.lines.length&&!/hiss|rulltrapp|elevator|escalator/i.test(x.h+' '+(x.d||''))).sort((a,b)=>b.imp-a.imp);
   let cls='',msg='Inga kända störningar';
   if(err){cls='unk';msg='Kunde inte hämta störningar'}
   else if(items.some(x=>x.imp>=7)){cls='bad';msg='Störningar på din resa'}
