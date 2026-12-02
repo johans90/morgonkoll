@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-02T08:39:15.359467+00:00",
+ "updated": "2026-12-02T08:43:25.030554+00:00",
  "news": [
+  {
+   "title": "Det såldes meteoriten för",
+   "link": "https://www.svt.se/nyheter/lokalt/uppsala/det-saldes-meteoriten-for"
+  },
   {
    "title": "Tre personer begärs häktade misstänkta för hotellmord i Stockholm",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/tre-personer-begars-haktade-misstankta-for-hotellmord-i-stockholm"
@@ -28,11 +32,44 @@
   {
    "title": "Oklar djurskyddslag vid kris – då riskerar du att bryta mot lagen",
    "link": "https://www.svt.se/nyheter/lokalt/smaland/oklar-djurskyddslag-vid-kris-da-riskerar-du-att-domas-for-brott"
-  },
-  {
-   "title": "21 000 parkeringsböter hittills – här lappas flest bilister i Uppsala",
-   "link": "https://www.svt.se/nyheter/lokalt/uppsala/21-000-parkeringsboter-hittills-har-lappas-flest-bilister-i-uppsala"
   }
  ],
+ "tech": {
+  "source": "Computer Sweden",
+  "items": [
+   {
+    "title": "Fullt kaos väntar på marknaden för AI-agenter",
+    "link": "https://computersweden.se/article/4255030/vem-kommer-att-dominera-marknaden-for-agentbaserad-ai-de-forsta-tecknen-tyder-pa-kaos.html"
+   },
+   {
+    "title": "AI kan knäcka kvantsäker kryptering – men det tar längre tid än universums livslängd",
+    "link": "https://computersweden.se/article/4255197/ai-kan-knacka-kvantsaker-kryptering-men-det-tar-langre-tid-an-universums-livslangd.html"
+   },
+   {
+    "title": "Sverige-ID är här – ny statlig e-legitimation",
+    "link": "https://computersweden.se/article/4255229/sverige-id-ar-har-ny-statlig-e-legitimation.html"
+   },
+   {
+    "title": "Nvidia lanserar ny AI-hårdvara för rymden",
+    "link": "https://computersweden.se/article/4255210/nvidia-lanserar-ny-ai-hardvara-for-rymden.html"
+   },
+   {
+    "title": "Anthropic skjuter upp ny AI-modell till januari",
+    "link": "https://computersweden.se/article/4255094/anthropic-skjuter-upp-ny-ai-modell-till-januari.html"
+   },
+   {
+    "title": "Amazon lanserar ny wifi-lösning för företag",
+    "link": "https://computersweden.se/article/4255117/amazon-lanserar-ny-wifi-losning-for-foretag.html"
+   },
+   {
+    "title": "Nu får Siri AI koll på de senaste nyheterna",
+    "link": "https://computersweden.se/article/4255108/nu-far-siri-ai-koll-pa-de-senaste-nyheterna.html"
+   },
+   {
+    "title": "Agentisk AI följer den gamla vanliga införandecykeln",
+    "link": "https://computersweden.se/article/4254347/agentbaserad-ai-foljer-samma-gamla-inforandecykel-inom-foretagsvarlden.html"
+   }
+  ]
+ },
  "warnings": []
 }
