@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1b2d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="application-name" content="Morgonkoll">
+<title>Morgonkoll</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1b2d'/%3E%3Ccircle cx='32' cy='38' r='13' fill='%23ffb547'/%3E%3Crect x='8' y='40' width='48' height='16' fill='%230f1b2d'/%3E%3Crect x='12' y='42' width='40' height='3' rx='1.5' fill='%234cc38a'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f1b2d;--card:#182740;--ink:#eef2f8;--mute:#9fb0c8;--sun:#ffb547;--green:#4cc38a;--red:#ef5b5b;--warn:#ffcf5c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Schibsted Grotesk",system-ui,sans-serif;
+  padding:max(16px,env(safe-area-inset-top)) 16px max(24px,env(safe-area-inset-bottom));max-width:520px;margin-inline:auto}
+header{display:flex;justify-content:space-between;align-items:baseline;margin:4px 2px 14px}
+h1{font-size:28px;font-weight:800;margin:0;line-height:1.05}
+.date{color:var(--mute);font-size:14px;margin-top:4px}
+button{font:inherit;color:var(--ink);background:var(--card);border:0;border-radius:12px;min-height:44px;padding:0 14px;cursor:pointer}
+button:focus-visible{outline:2px solid var(--sun);outline-offset:2px}
+.card{background:var(--card);border-radius:18px;padding:16px;margin-bottom:12px}
+.lbl{font-size:13px;color:var(--mute);margin:0 0 8px}
+.now{display:flex;align-items:center;gap:14px}
+.temp{font-size:52px;font-weight:800;line-height:1}
+.desc{font-size:17px;font-weight:600}
+.sub{color:var(--mute);font-size:14px}
+.hours{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:14px;text-align:center}
+.hours div{background:#ffffff0d;border-radius:10px;padding:8px 2px;font-size:14px}
+.hours b{display:block;font-size:16px}
+.hours .p{color:#7fb8ff;font-size:12px}
+.tip{margin-top:12px;font-size:15px;border-left:3px solid var(--sun);padding-left:10px}
+.status{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;background:var(--green)}
+.dot.warn{background:var(--warn)}.dot.bad{background:var(--red)}.dot.unk{background:var(--mute)}
+.line{display:inline-block;font-size:13px;font-weight:800;border-radius:6px;padding:1px 7px;margin-right:6px;color:#0f1b2d}
+.l17{background:var(--green)}.l13{background:var(--red);color:#fff}
+.dev{margin-top:10px;font-size:14px;padding:10px;border-radius:10px;background:#ffffff0d}
+.dev b{display:block;font-size:15px;margin-bottom:2px}
+.deps{list-style:none;padding:0;margin:12px 0 0}
+.deps li{display:flex;justify-content:space-between;padding:8px 0;border-top:1px solid #ffffff14;font-size:15px}
+.deps .t{font-weight:800;white-space:nowrap}
+.route{font-size:13px;color:var(--mute);margin-top:10px}
+.sun{display:flex;justify-content:space-between;font-size:15px}
+.sun b{font-size:18px}
+a{color:#7fb8ff}
+footer{color:var(--mute);font-size:12px;text-align:center;margin-top:6px}
+.err{color:var(--warn);font-size:14px}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Morgonkoll</h1><div class="date" id="date"></div></div>
+  <button id="refresh" aria-label="Uppdatera">↻ Uppdatera</button>
+</header>
+
+<section class="card" id="weather"><p class="lbl">Väder · Hammarbyhöjden</p><div class="sub">Hämtar väder…</div></section>
+
+<section class="card" id="metro"><p class="lbl">Tunnelbana · Hammarbyhöjden → Ropsten</p><div class="sub">Hämtar trafikläge…</div></section>
+
+<section class="card" id="sun"><p class="lbl">Dagsljus</p><div class="sub">…</div></section>
+
+<footer>Data: Open-Meteo · SL (Trafiklab) · <span id="upd"></span></footer>
+
+<script>
+{
+const LAT=59.2948, LON=18.1033;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const hm=d=>d.toLocaleTimeString('sv-SE',{hour:'2-digit',minute:'2-digit'});
+
+const WMO={0:['Klart','☀'],1:['Mestadels klart','🌤'],2:['Halvklart','⛅'],3:['Mulet','☁'],45:['Dimma','🌫'],48:['Rimfrost­dimma','🌫'],
+ 51:['Lätt duggregn','🌦'],53:['Duggregn','🌦'],55:['Tätt duggregn','🌧'],56:['Underkylt duggregn','🌧'],57:['Underkylt duggregn','🌧'],
+ 61:['Lätt regn','🌦'],63:['Regn','🌧'],65:['Kraftigt regn','🌧'],66:['Underkylt regn','🌧'],67:['Underkylt regn','🌧'],
+ 71:['Lätt snöfall','🌨'],73:['Snöfall','🌨'],75:['Kraftigt snöfall','❄'],77:['Snökorn','🌨'],80:['Regnskurar','🌦'],81:['Regnskurar','🌧'],
+ 82:['Kraftiga skurar','⛈'],85:['Snöbyar','🌨'],86:['Kraftiga snöbyar','❄'],95:['Åska','⛈'],96:['Åska med hagel','⛈'],99:['Åska med hagel','⛈']};
+const wmo=c=>WMO[c]||['—','·'];
+
+function tip(cur,hrs){
+  const t=[];const feel=cur.apparent_temperature;
+  const rain=hrs.some(h=>h.p>=50);const codes=hrs.map(h=>h.c);
+  const snow=codes.some(c=>[71,73,75,77,85,86].includes(c));
+  const ice=codes.some(c=>[56,57,66,67].includes(c))||(cur.temperature_2m<=1&&cur.temperature_2m>=-3&&hrs.some(h=>h.p>=40));
+  if(feel<=-10)t.push('Riktigt kallt – mössa, vantar och halsduk.');
+  else if(feel<=0)t.push('Kallt – mössa och vantar.');
+  else if(feel<=8)t.push('Kyligt – ta en varm jacka.');
+  if(ice)t.push('Risk för halka.');
+  if(snow)t.push('Snö väntas idag.');
+  else if(rain)t.push('Ta med paraply.');
+  return t.join(' ')||'Inget särskilt att tänka på.';
+}
+
+async function weather(){
+  const u=`https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m&hourly=temperature_2m,precipitation_probability,weather_code&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset,daylight_duration&wind_speed_unit=ms&timezone=Europe%2FStockholm&forecast_days=2`;
+  try{
+    const r=await fetch(u);if(!r.ok)throw 0;const d=await r.json();
+    const c=d.current,[txt,ic]=wmo(c.weather_code);
+    const nowH=new Date().getHours();const today=d.hourly.time[0].slice(0,10);
+    const picks=[7,9,12,15,18].map(h=>{
+      const i=d.hourly.time.findIndex(t=>t.slice(0,10)===today&&+t.slice(11,13)===h);
+      return i<0?null:{h,t:d.hourly.temperature_2m[i],p:d.hourly.precipitation_probability[i]??0,c:d.hourly.weather_code[i]};
+    }).filter(Boolean);
+    const rest=picks.filter(x=>x.h>=nowH-1);
+    $('weather').innerHTML=`<p class="lbl">Väder · Hammarbyhöjden</p>
+      <div class="now"><div class="temp">${Math.round(c.temperature_2m)}°</div>
+      <div><div class="desc">${ic} ${esc(txt)}</div>
+      <div class="sub">Känns som ${Math.round(c.apparent_temperature)}° · vind ${Math.round(c.wind_speed_10m)} m/s</div>
+      <div class="sub">Idag ${Math.round(d.daily.temperature_2m_min[0])}° till ${Math.round(d.daily.temperature_2m_max[0])}°</div></div></div>
+      <div class="hours">${picks.map(x=>`<div><span>${String(x.h).padStart(2,'0')}</span><b>${wmo(x.c)[1]} ${Math.round(x.t)}°</b><span class="p">${x.p}%</span></div>`).join('')}</div>
+      <div class="tip">${esc(tip(c,rest.length?rest:picks))}</div>`;
+    sun(d);
+  }catch(e){$('weather').innerHTML='<p class="lbl">Väder</p><div class="err">Kunde inte hämta vädret just nu.</div>';}
+}
+
+function sun(d){
+  const rise=new Date(d.daily.sunrise[0]),set=new Date(d.daily.sunset[0]);
+  const len=d.daily.daylight_duration[0],len2=d.daily.daylight_duration[1];
+  const h=Math.floor(len/3600),m=Math.round(len%3600/60);
+  const diff=Math.round((len2-len)/60);
+  const trend=diff===0?'ungefär lika lång imorgon':diff>0?`${diff} min längre imorgon`:`${-diff} min kortare imorgon`;
+  $('sun').innerHTML=`<p class="lbl">Dagsljus</p><div class="sun">
+    <div><span class="sub">Upp</span><br><b>${hm(rise)}</b></div>
+    <div style="text-align:center"><span class="sub">Ljust i</span><br><b>${h} h ${m} min</b></div>
+    <div style="text-align:right"><span class="sub">Ner</span><br><b>${hm(set)}</b></div></div>
+    <div class="sub" style="margin-top:8px">Dagen blir ${trend}.</div>`;
+}
+
+async function siteId(name){
+  const k='mk-site-'+name;try{const v=localStorage.getItem(k);if(v)return +v}catch(e){}
+  const r=await fetch('https://transport.integration.sl.se/v1/sites?expand=false');if(!r.ok)throw 0;
+  const s=(await r.json()).find(x=>x.name===name);if(!s)throw 0;
+  try{localStorage.setItem(k,s.id)}catch(e){}
+  return s.id;
+}
+
+async function metro(){
+  const box=$('metro');let devs=[],deps=null,err=false;
+  try{
+    const r=await fetch('https://deviations.integration.sl.se/v1/messages?future=false&line=17&line=13&transport_mode=METRO');
+    if(!r.ok)throw 0;devs=await r.json();
+  }catch(e){err=true}
+  try{
+    const id=await siteId('Hammarbyhöjden');
+    const r=await fetch(`https://transport.integration.sl.se/v1/sites/${id}/departures?transport=METRO&forecast=45`);
+    if(!r.ok)throw 0;const d=await r.json();
+    deps=(d.departures||[]).filter(x=>x.line&&x.line.id===17&&!/skarpnäck/i.test(x.destination)).slice(0,3);
+  }catch(e){}
+  const now=Date.now();
+  const items=(devs||[]).map(x=>{
+    const v=(x.message_variants||[]).find(m=>m.language==='sv')||(x.message_variants||[])[0]||{};
+    const lines=[...new Set((x.scope?.lines||[]).map(l=>l.id).filter(id=>id===17||id===13))];
+    return {h:v.header,d:v.details,lines,imp:x.priority?.importance_level??0};
+  }).filter(x=>x.h&&x.lines.length).sort((a,b)=>b.imp-a.imp);
+  let cls='',msg='Inga kända störningar';
+  if(err){cls='unk';msg='Kunde inte hämta störningar'}
+  else if(items.some(x=>x.imp>=7)){cls='bad';msg='Störningar på din resa'}
+  else if(items.length){cls='warn';msg='Viss påverkan på din resa'}
+  const lineTag=id=>`<span class="line l${id}">${id}</span>`;
+  box.innerHTML=`<p class="lbl">Tunnelbana · Hammarbyhöjden → Ropsten</p>
+    <div class="status"><span class="dot ${cls}"></span>${esc(msg)}</div>
+    ${items.slice(0,3).map(x=>`<div class="dev"><b>${x.lines.map(lineTag).join('')}${esc(x.h)}</b>${esc((x.d||'').slice(0,220))}${(x.d||'').length>220?'…':''}</div>`).join('')}
+    ${deps===null?'<div class="err" style="margin-top:10px">Avgångar kunde inte hämtas.</div>':deps.length?`<ul class="deps">${deps.map(x=>`<li><span>${lineTag(17)}${esc(x.destination)}</span><span class="t">${esc(x.display)}</span></li>`).join('')}</ul>`:'<div class="sub" style="margin-top:10px">Inga avgångar mot stan närmaste tiden.</div>'}
+    <div class="route">Gröna 17 mot stan → byt vid T-Centralen till röda 13 mot Ropsten. <a href="https://sl.se/trafiklaget" target="_blank" rel="noopener">SL trafikläget</a></div>`;
+}
+
+function date(){
+  const s=new Date().toLocaleDateString('sv-SE',{weekday:'long',day:'numeric',month:'long'});
+  const n=new Date(),t=new Date(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()));t.setUTCDate(t.getUTCDate()+4-(t.getUTCDay()||7));
+  const w=Math.ceil(((t-Date.UTC(t.getUTCFullYear(),0,1))/864e5+1)/7);
+  $('date').textContent=s.charAt(0).toUpperCase()+s.slice(1)+' · v. '+w;
+}
+
+async function all(){
+  date();await Promise.all([weather(),metro()]);
+  $('upd').textContent='uppdaterad '+hm(new Date());
+}
+$('refresh').addEventListener('click',all);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)all()});
+setInterval(metro,60000);
+all();
+}
+</script>
+</body>
+</html>
