@@ -6,7 +6,8 @@ import re
 import html
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
       "Accept-Language": "sv-SE,sv;q=0.9"}
@@ -163,8 +164,28 @@ def deals():
     return out
 
 
+MONTHS = ["januari", "februari", "mars", "april", "maj", "juni", "juli", "augusti",
+          "september", "oktober", "november", "december"]
+
+
+def theme_days():
+    """Today's and tomorrow's theme days from temadagar.se."""
+    today = datetime.now(ZoneInfo("Europe/Stockholm")).date()
+    out = {}
+    for d in (today, today + timedelta(days=1)):
+        url = f"https://temadagar.se/{d.day}-{MONTHS[d.month - 1]}/"
+        body = get(url).decode("utf-8", "replace")
+        lst = re.search(r'<ul class="td-datelist">(.*?)</ul>', body, re.S)
+        items = []
+        for href, name in re.findall(r'<a href="(/[^"]+)">(.*?)<span', lst.group(1) if lst else "", re.S):
+            items.append({"name": html.unescape(re.sub(r"<[^>]+>", "", name)).strip(),
+                          "link": "https://temadagar.se" + href})
+        out[d.isoformat()] = {"url": url, "items": items}
+    return out
+
+
 result = {"updated": datetime.now(timezone.utc).isoformat()}
-for key, fn in (("news", news), ("tech", tech), ("warnings", warnings), ("deals", deals)):
+for key, fn in (("news", news), ("tech", tech), ("warnings", warnings), ("deals", deals), ("days", theme_days)):
     try:
         result[key] = fn()
     except Exception as e:  # keep the other part if one source fails

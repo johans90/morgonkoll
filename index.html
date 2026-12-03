@@ -65,7 +65,7 @@ details summary::after{content:"▾";color:var(--mute)}details[open] summary::af
 .deal a{color:var(--ink);text-decoration:none;font-size:15px}.deal .pr{text-align:right;white-space:nowrap}
 .deal .pr b{display:block;font-size:16px}.deal s{color:var(--mute);font-size:13px}.off{color:var(--green);font-weight:800;font-size:13px}
 .dh{font-weight:600;margin:6px 0 2px}
-.nd{text-align:center;padding:14px 16px}.day{font-size:18px;font-weight:800;color:var(--sun)}.nd b{font-size:18px}
+.nd{text-align:center;padding:14px 16px}.day{font-size:18px;font-weight:800;color:var(--sun)}.day a{color:inherit;text-decoration:none}.nd b{font-size:18px}
 </style>
 </head>
 <body>
@@ -89,7 +89,7 @@ details summary::after{content:"▾";color:var(--mute)}details[open] summary::af
 
 <section class="card nd" id="nd"></section>
 
-<footer>Data: Open-Meteo · SL (Trafiklab) · SMHI · SVT · <span id="upd"></span></footer>
+<footer>Data: Open-Meteo · SL (Trafiklab) · SMHI · SVT · temadagar.se · <span id="upd"></span></footer>
 
 <script>
 {
@@ -268,13 +268,25 @@ function themeDays(d){
   return out;
 }
 
-function nameday(){
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+// temadagar.se list when the data job has it, plus built-in holidays it might not list (advent, clock change)
+function daysFor(d,TD){
+  const own=themeDays(d),td=TD&&TD[iso(d)];
+  if(!td)return {items:own.map(n=>({name:n})),url:null};
+  const items=td.items.slice(),base=n=>n.toLowerCase().replace(/[^a-zåäö ]/g,'').trim();
+  for(const n of own){const b=base(n.split(' – ')[0]);if(!items.some(x=>base(x.name).startsWith(b)||b.startsWith(base(x.name))))items.push({name:n});}
+  return {items,url:td.url};
+}
+function nameday(TD){
   const n=new Date(),ml=[31,29,31,30,31,30,31,31,30,31,30,31];
   let i=n.getDate()-1;for(let k=0;k<n.getMonth();k++)i+=ml[k];
-  const v=ND[i],today=themeDays(n).filter(x=>!v||!x.startsWith(v)),tm=themeDays(addD(n,1));
-  $('nd').innerHTML=`${today.map(x=>`<div class="day">${esc(x)}</div>`).join('')}
+  const v=ND[i],t=daysFor(n,TD),tm=daysFor(addD(n,1),TD).items.map(x=>x.name);
+  const today=t.items.filter(x=>!v||!x.name.startsWith(v)),MAX=4,more=today.length-MAX;
+  const link=(x,inner)=>x.link?`<a href="${esc(x.link)}" target="_blank" rel="noopener">${inner}</a>`:inner;
+  $('nd').innerHTML=`${today.slice(0,MAX).map(x=>`<div class="day">${link(x,esc(x.name))}</div>`).join('')}
+    ${more>0?`<div class="sub">${t.url?`<a href="${esc(t.url)}" target="_blank" rel="noopener">+${more} till</a>`:`+${more} till`}</div>`:''}
     ${v?`<p class="lbl" style="margin:${today.length?'12px':'0'} 0 4px">Dagens namn</p><b>${esc(v)}</b>`:''}
-    ${tm.length?`<div class="sub" style="margin-top:8px">Imorgon: ${esc(tm.join(' · '))}</div>`:''}`;
+    ${tm.length?`<div class="sub" style="margin-top:8px">Imorgon: ${esc(tm.slice(0,3).join(' · '))}${tm.length>3?' …':''}</div>`:''}`;
 }
 
 async function extra(){
@@ -286,6 +298,7 @@ async function extra(){
     $('warn').innerHTML=w.map(x=>`<section class="card wrn ${esc(x.level)}"><p class="lbl">SMHI · ${esc(x.levelText||'Varning')}</p>
       <b>${esc(x.event||x.what)}</b><div class="sub">${esc(x.area)}${x.start?' · '+esc(fmt(x.start))+(x.end?' – '+esc(fmt(x.end)):''):''}</div>
       ${x.text?`<div class="sub">${esc(x.text.slice(0,200))}${x.text.length>200?'…':''}</div>`:''}</section>`).join('');
+    nameday(d.days);
     const n=d.news;
     const li=l=>l&&l.length?l.map(x=>`<li><a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.title)}</a></li>`).join(''):'<li class="sub">Inga rubriker just nu.</li>';
     $('news').innerHTML=li(n);
