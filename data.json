@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-03T09:10:51.262079+00:00",
+ "updated": "2026-12-03T11:24:41.301425+00:00",
  "news": [
+  {
+   "title": "Klimataktivister döms efter konstattack på Nationalmuseum",
+   "link": "https://www.svt.se/kultur/klimataktivister-doms-efter-konstattack"
+  },
+  {
+   "title": "Taxichaufför döms för våldtäkt på kund i Sundsvall",
+   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/taxichauffor-doms-for-valdtakt-pa-kund"
+  },
+  {
+   "title": "1 000 tjänster ska bort på Husqvarna Group",
+   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/1000-tjanster-ska-bort-pa-husqvarna-group"
+  },
   {
    "title": "Inhemsk fisk mer populär i Finland än i Sverige",
    "link": "https://www.svt.se/nyheter/uutiset/svenska/inhemsk-fisk-mer-popular-i-finland-an-i-sverige"
@@ -20,23 +32,23 @@
   {
    "title": "Chatt: Hur hanterar du din och dina barns skärmtid?",
    "link": "https://www.svt.se/nyheter/inrikes/chatt-hur-hanterar-du-din-och-dina-barns-skarmtid"
-  },
-  {
-   "title": "Ovanligt tidig vinter i Sverige – mer kyla att vänta",
-   "link": "https://www.svt.se/nyheter/inrikes/ovanligt-tidig-vinter-i-sverige-mer-kyla-att-vanta"
-  },
-  {
-   "title": "Hysteri kring Tiger Woods återkomst: ”Han smälter bollen”",
-   "link": "https://www.svt.se/sport/golf/hysteri-kring-tiger-woods-aterkomst-han-smalter-bollen"
-  },
-  {
-   "title": "Kvinnor i Afghanistan allt mer utsatta: ”Jag känner en fruktansvärd oro”",
-   "link": "https://www.svt.se/nyheter/lokalt/sodertalje/kvinnor-i-afghanistan-allt-mer-utsatta-jag-kanner-en-fruktansvard-oro"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
+   {
+    "title": "Techjättar larmar: inför kvantsäker kryptering snarast",
+    "link": "https://computersweden.se/article/4256172/techjattar-larmar-infor-kvantsaker-kryptering-snarast.html"
+   },
+   {
+    "title": "Open AI släpper AI-assistenten Dots i Sverige",
+    "link": "https://computersweden.se/article/4256178/open-ai-slapper-ai-assistenten-dots-i-sverige.html"
+   },
+   {
+    "title": "Google rullar ut nya röstmodellen Gemini 4 Live",
+    "link": "https://computersweden.se/article/4256197/google-rullar-ut-nya-rostmodellen-gemini-4-live.html"
+   },
    {
     "title": "Så hanterar Copilot-kunder skiftet till användningsbaserad fakturering",
     "link": "https://computersweden.se/article/4255641/hur-copilots-kunder-hanterar-overgangen-till-anvandningsbaserad-fakturering.html"
@@ -56,18 +68,6 @@
    {
     "title": "Miljardsmäll för Microsoft efter Outlook-kaoset",
     "link": "https://computersweden.se/article/4255656/miljardsmall-for-microsoft-efter-outlook-kaoset.html"
-   },
-   {
-    "title": "Amazon släpper öppna AI-modellen Ergo",
-    "link": "https://computersweden.se/article/4255653/amazon-slapper-oppna-ai-modellen-ergo.html"
-   },
-   {
-    "title": "Nu kan du använda Claude på din Apple Watch",
-    "link": "https://computersweden.se/article/4255664/nu-kan-du-anvanda-claude-pa-din-apple-watch.html"
-   },
-   {
-    "title": "Fullt kaos väntar på marknaden för AI-agenter",
-    "link": "https://computersweden.se/article/4255030/vem-kommer-att-dominera-marknaden-for-agentbaserad-ai-de-forsta-tecknen-tyder-pa-kaos.html"
    }
   ]
  },
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 245,
+   "checked": 246,
    "failed": [],
    "items": [
     {
@@ -134,6 +134,15 @@
      "off": 40
     },
     {
+     "name": "Helly Hansen CARV LIFALOFT 2.0 JACKET 25/26, skidjacka, herr",
+     "brand": "Helly Hansen",
+     "price": 1289.0,
+     "regular": 2149.0,
+     "link": "https://www.xxl.se/helly-hansen-carv-lifaloft-2-0-jacket-25-26-skidjacka-herr-bla/p/1241705_1_Style",
+     "store": "XXL",
+     "off": 40
+    },
+    {
      "name": "Oakley Range RC Jacket 2.0 25/26, skid- och snowboardjacka, herr",
      "brand": "Oakley",
      "price": 1289.0,
@@ -141,15 +150,6 @@
      "link": "https://www.xxl.se/oakley-range-rc-jacket-2-0-25-26-skid-och-snowboardjacka-herr-gron/p/1241672_1_Style",
      "store": "XXL",
      "off": 30
-    },
-    {
-     "name": "Tenson Teton Ski Jacket 25/26, skidjacka, herr",
-     "brand": "Tenson",
-     "price": 1349.0,
-     "regular": 1889.0,
-     "link": "https://www.xxl.se/tenson-teton-ski-jacket-25-26-skidjacka-herr-gra/p/1242256_1_Style",
-     "store": "XXL",
-     "off": 29
     }
    ]
   }
