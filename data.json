@@ -1,73 +1,73 @@
 {
- "updated": "2026-12-02T09:40:03.348669+00:00",
+ "updated": "2026-12-03T09:10:51.262079+00:00",
  "news": [
   {
-   "title": "Victoria Carl nervös inför världscupcomebacken: ”Alla blickar riktas mot mig”",
-   "link": "https://www.svt.se/sport/vintersport/victoria-carl-nervos-infor-varldscupcomebacken-alla-blickar-riktas-mot-mig"
+   "title": "Inhemsk fisk mer populär i Finland än i Sverige",
+   "link": "https://www.svt.se/nyheter/uutiset/svenska/inhemsk-fisk-mer-popular-i-finland-an-i-sverige"
   },
   {
-   "title": "Det såldes meteoriten som hittades utanför Enköping för",
-   "link": "https://www.svt.se/nyheter/lokalt/uppsala/det-saldes-meteoriten-for"
+   "title": "Varför poserar så många med fisk på dejtingappar? Finländarna har en god anledning",
+   "link": "https://www.svt.se/nyheter/uutiset/svenska/varfor-poserar-sa-manga-med-fisk-pa-dejtingappar-finlandarna-har-en-god-anledning"
   },
   {
-   "title": "Tre personer begärs häktade misstänkta för hotellmord i Stockholm",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/tre-personer-begars-haktade-misstankta-for-hotellmord-i-stockholm"
+   "title": "Hotbild mot tingsrätten – bevakas av polis",
+   "link": "https://www.svt.se/nyheter/lokalt/uppsala/hotbild-mot-tingsratten-bevakas-av-polis"
   },
   {
-   "title": "Jesper Bratt fick tänderna utslagna – lämnade isen när New Jersey vann",
-   "link": "https://www.svt.se/sport/ishockey/jesper-bratt-fick-tanderna-utslagna-lamnade-isen-nar-new-jersey-vann"
+   "title": "Risk för vaccinbrist – Region Västerbotten: ”Går inte att beställa mer”",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/risk-for-vaccinbrist-region-vasterbottengar-inte-att-bestalla-mer"
   },
   {
-   "title": "De kan bli nya C-ministrar i den borgerliga regeringen",
-   "link": "https://www.svt.se/nyheter/inrikes/de-kan-bli-nya-c-ministrar-i-den-borgerliga-regeringen"
+   "title": "Chatt: Hur hanterar du din och dina barns skärmtid?",
+   "link": "https://www.svt.se/nyheter/inrikes/chatt-hur-hanterar-du-din-och-dina-barns-skarmtid"
   },
   {
-   "title": "AI-labb ska locka toppforskare till Jönköping University",
-   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/ai-labb-ska-locka-toppforskare-till-jonkoping-university"
+   "title": "Ovanligt tidig vinter i Sverige – mer kyla att vänta",
+   "link": "https://www.svt.se/nyheter/inrikes/ovanligt-tidig-vinter-i-sverige-mer-kyla-att-vanta"
   },
   {
-   "title": "Så gör djurägare med sina djur vid kris och krig: ”Skulle aldrig lämna”",
-   "link": "https://www.svt.se/nyheter/lokalt/smaland/sa-gor-djuragare-med-sina-djur-vid-kris-och-krig-skulle-aldrig-lamna"
+   "title": "Hysteri kring Tiger Woods återkomst: ”Han smälter bollen”",
+   "link": "https://www.svt.se/sport/golf/hysteri-kring-tiger-woods-aterkomst-han-smalter-bollen"
   },
   {
-   "title": "Trafikverket om Strömsundsbron – ser ut att öppna enligt plan",
-   "link": "https://www.svt.se/nyheter/lokalt/jamtland/trafikverket-om-stromsundsbron-ser-ut-att-oppna-enligt-plan"
+   "title": "Kvinnor i Afghanistan allt mer utsatta: ”Jag känner en fruktansvärd oro”",
+   "link": "https://www.svt.se/nyheter/lokalt/sodertalje/kvinnor-i-afghanistan-allt-mer-utsatta-jag-kanner-en-fruktansvard-oro"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
    {
+    "title": "Så hanterar Copilot-kunder skiftet till användningsbaserad fakturering",
+    "link": "https://computersweden.se/article/4255641/hur-copilots-kunder-hanterar-overgangen-till-anvandningsbaserad-fakturering.html"
+   },
+   {
+    "title": "Kanada och Storbritannien drabbade av AI-assisterade cyberattacker",
+    "link": "https://computersweden.se/article/4255752/kanada-och-storbritannien-drabbade-av-ai-assisterade-cyberattacker.html"
+   },
+   {
+    "title": "De ska utveckla AI-infrastruktur åt Europa i rymden",
+    "link": "https://computersweden.se/article/4255761/de-ska-utveckla-ai-infrastruktur-at-europa-i-rymden.html"
+   },
+   {
+    "title": "Britter erbjuds AI-test som kan förutspå hjärtattacker",
+    "link": "https://computersweden.se/article/4255774/britter-erbjuds-ai-test-som-kan-forutspa-hjartattacker.html"
+   },
+   {
+    "title": "Miljardsmäll för Microsoft efter Outlook-kaoset",
+    "link": "https://computersweden.se/article/4255656/miljardsmall-for-microsoft-efter-outlook-kaoset.html"
+   },
+   {
+    "title": "Amazon släpper öppna AI-modellen Ergo",
+    "link": "https://computersweden.se/article/4255653/amazon-slapper-oppna-ai-modellen-ergo.html"
+   },
+   {
+    "title": "Nu kan du använda Claude på din Apple Watch",
+    "link": "https://computersweden.se/article/4255664/nu-kan-du-anvanda-claude-pa-din-apple-watch.html"
+   },
+   {
     "title": "Fullt kaos väntar på marknaden för AI-agenter",
     "link": "https://computersweden.se/article/4255030/vem-kommer-att-dominera-marknaden-for-agentbaserad-ai-de-forsta-tecknen-tyder-pa-kaos.html"
-   },
-   {
-    "title": "AI kan knäcka kvantsäker kryptering – men det tar längre tid än universums livslängd",
-    "link": "https://computersweden.se/article/4255197/ai-kan-knacka-kvantsaker-kryptering-men-det-tar-langre-tid-an-universums-livslangd.html"
-   },
-   {
-    "title": "Sverige-ID är här – ny statlig e-legitimation",
-    "link": "https://computersweden.se/article/4255229/sverige-id-ar-har-ny-statlig-e-legitimation.html"
-   },
-   {
-    "title": "Nvidia lanserar ny AI-hårdvara för rymden",
-    "link": "https://computersweden.se/article/4255210/nvidia-lanserar-ny-ai-hardvara-for-rymden.html"
-   },
-   {
-    "title": "Anthropic skjuter upp ny AI-modell till januari",
-    "link": "https://computersweden.se/article/4255094/anthropic-skjuter-upp-ny-ai-modell-till-januari.html"
-   },
-   {
-    "title": "Amazon lanserar ny wifi-lösning för företag",
-    "link": "https://computersweden.se/article/4255117/amazon-lanserar-ny-wifi-losning-for-foretag.html"
-   },
-   {
-    "title": "Nu får Siri AI koll på de senaste nyheterna",
-    "link": "https://computersweden.se/article/4255108/nu-far-siri-ai-koll-pa-de-senaste-nyheterna.html"
-   },
-   {
-    "title": "Agentisk AI följer den gamla vanliga införandecykeln",
-    "link": "https://computersweden.se/article/4254347/agentbaserad-ai-foljer-samma-gamla-inforandecykel-inom-foretagsvarlden.html"
    }
   ]
  },
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 231,
+   "checked": 245,
    "failed": [],
    "items": [
     {
@@ -98,6 +98,15 @@
      "off": 70
     },
     {
+     "name": "Rip Curl Men's Anti-Series Notch 10K/10K Jacket Deep Cactus",
+     "brand": "Rip Curl",
+     "price": 910.0,
+     "regular": 2599.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/rip-curl-men-s-anti-series-notch-10k-10k-jacket-deep-cactus-FS648081",
+     "store": "Outnorth",
+     "off": 65
+    },
+    {
      "name": "Rip Curl Men's Primative 10k/10k Jacket Camo",
      "brand": "Rip Curl",
      "price": 980.0,
@@ -112,15 +121,6 @@
      "price": 810.0,
      "regular": 1800.0,
      "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/craft-men-s-adv-pursuit-thermal-jacket-black-FS562689",
-     "store": "Outnorth",
-     "off": 55
-    },
-    {
-     "name": "Rip Curl Men's Primative 10k/10k Jacket Picante",
-     "brand": "Rip Curl",
-     "price": 1260.0,
-     "regular": 2799.0,
-     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/men-s-primative-10k-10k-jacket-159304-FS485975",
      "store": "Outnorth",
      "off": 55
     },
@@ -153,5 +153,29 @@
     }
    ]
   }
- ]
+ ],
+ "days": {
+  "2026-12-03": {
+   "url": "https://temadagar.se/3-december/",
+   "items": [
+    {
+     "name": "Drick en öl-dagen",
+     "link": "https://temadagar.se/drick-en-ol-dagen/"
+    },
+    {
+     "name": "Internationella dagen för handikappade",
+     "link": "https://temadagar.se/internationella-dagen-for-handikappade/"
+    }
+   ]
+  },
+  "2026-12-04": {
+   "url": "https://temadagar.se/4-december/",
+   "items": [
+    {
+     "name": "Armbandsklockans dag",
+     "link": "https://temadagar.se/armbandsklockans-dag/"
+    }
+   ]
+  }
+ }
 }
