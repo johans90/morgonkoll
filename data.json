@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-04T16:23:09.091256+00:00",
+ "updated": "2026-12-04T23:30:06.804793+00:00",
  "news": [
+  {
+   "title": "Statsvetaren: ”Tror Centern är väldigt nöjda”",
+   "link": "https://www.svt.se/nyheter/inrikes/statsvetaren-tror-centern-ar-valdigt-nojda"
+  },
+  {
+   "title": "LKAB:s ansökan om Per Geijer-gruvan avstyrks efter försvarsintresset",
+   "link": "https://www.svt.se/nyheter/inrikes/lkabs-ansokan-om-per-geijer-gruvan-avstyrks-efter-forsvarsintresset"
+  },
+  {
+   "title": "De nya ministrarnas skelett i garderoben: Cannabis och kolkraftverk",
+   "link": "https://www.svt.se/nyheter/inrikes/de-nya-ministrarnas-skelett-i-garderoben-cannabis-och-kolkraftverk"
+  },
+  {
+   "title": "Tidigare Trump-rådgivaren John Bolton döms",
+   "link": "https://www.svt.se/nyheter/utrikes/tidigare-trump-radgivaren-john-bolton-doms"
+  },
+  {
+   "title": "Svenske aktivisten Andreas Malm greps i Frankrike",
+   "link": "https://www.svt.se/kultur/svenske-aktivisten-andreas-malm-gripen-i-frankrike"
+  },
+  {
+   "title": "Succé för Frida Westman – tar första världscupsegern",
+   "link": "https://www.svt.se/sport/backhoppning/succe-for-frida-westman-tar-forsta-varldscupsegern"
+  },
   {
    "title": "Utmaningen: ”Hålla Åkesson på gott humör utan att C imploderar”",
    "link": "https://www.svt.se/nyheter/inrikes/utmaningen-halla-akesson-pa-gott-humor-utan-att-c-imploderar"
@@ -8,30 +32,6 @@
   {
    "title": "Man i 80-årsåldern från Umeå häktad – misstänks för försök till våldtäkt",
    "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/man-i-80-arsaldern-fran-umea-haktad-misstanks-for-forsok-till-valdtakt"
-  },
-  {
-   "title": "Knarkhärva i Linköping: Åtta åtalas – sålde narkotika via närlivsbutiker",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/knarkharva-i-linkoping-atta-atalas-salde-narkotika-via-narlivsbutiker"
-  },
-  {
-   "title": "M, L, KD och SD överens om övergångsbudgeten",
-   "link": "https://www.svt.se/nyheter/inrikes/m-l-kd-och-sd-overens-om-overgangsbudgeten"
-  },
-  {
-   "title": "Beslut från länsstyrelsen – kulturbyggnaderna i Kiruna får rivas",
-   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/beslut-fran-lansstyrelsen-kulturbyggnaderna-i-kiruna-far-rivas"
-  },
-  {
-   "title": "Simon tältade vid liften i Åre – ville stå först i kön",
-   "link": "https://www.svt.se/nyheter/lokalt/jamtland/simon-taltade-vid-liften-i-are-ville-sta-forst-i-kon"
-  },
-  {
-   "title": "Tyst minut på säsongspremiär i Åre",
-   "link": "https://www.svt.se/nyheter/lokalt/jamtland/tyst-minut-pa-sasongspremiar-i-are"
-  },
-  {
-   "title": "Brand i flerfamiljshus i Eskilstuna – ”Lågor genom taket”",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/larm-om-lagenhetsbrand-i-eskilstuna"
   }
  ],
  "tech": {
@@ -139,15 +139,6 @@
   }
  ],
  "days": {
-  "2026-12-04": {
-   "url": "https://temadagar.se/4-december/",
-   "items": [
-    {
-     "name": "Armbandsklockans dag",
-     "link": "https://temadagar.se/armbandsklockans-dag/"
-    }
-   ]
-  },
   "2026-12-05": {
    "url": "https://temadagar.se/5-december/",
    "items": [
@@ -158,6 +149,19 @@
     {
      "name": "Världsdagen för jordmån",
      "link": "https://temadagar.se/varldsdagen-for-jordman/"
+    }
+   ]
+  },
+  "2026-12-06": {
+   "url": "https://temadagar.se/6-december/",
+   "items": [
+    {
+     "name": "Andra advent",
+     "link": "https://temadagar.se/andra-advent/"
+    },
+    {
+     "name": "Nikolausdagen",
+     "link": "https://temadagar.se/nikolausdagen/"
     }
    ]
   }
