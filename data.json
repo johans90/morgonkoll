@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-05T14:14:34.951534+00:00",
+ "updated": "2026-12-05T21:59:35.782711+00:00",
  "news": [
+  {
+   "title": "Darya Turial vinner ”Idol” 2026",
+   "link": "https://www.svt.se/kultur/darya-turial-vinner-idol-2026"
+  },
+  {
+   "title": "Regeringen överens om budget",
+   "link": "https://www.svt.se/nyheter/inrikes/regeringen-overens-om-ny-budget"
+  },
   {
    "title": "Rödgröna partierna nekar till samtal om budget med C",
    "link": "https://www.svt.se/nyheter/inrikes/rodgrona-partierna-nekar-till-samtal-om-budget-med-c"
@@ -24,14 +32,6 @@
   {
    "title": "Nytt skabbfall på Chalmers – byggnad stängs",
    "link": "https://www.svt.se/nyheter/lokalt/vast/nytt-skabbfall-pa-chalmers-byggnad-stangs"
-  },
-  {
-   "title": "Nya vågmästarna: Så mycket makt får SD nu",
-   "link": "https://www.svt.se/nyheter/inrikes/nya-vagmastarna-sa-mycket-makt-far-sd-nu"
-  },
-  {
-   "title": "Gruvattack i Pakistan – flera gisslantagna",
-   "link": "https://www.svt.se/nyheter/utrikes/gruvattack-i-pakistan-flera-gisslantagna"
   }
  ],
  "tech": {
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 247,
+   "checked": 248,
    "failed": [],
    "items": [
     {
