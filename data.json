@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-05T04:43:00.152129+00:00",
+ "updated": "2026-12-05T14:14:34.951534+00:00",
  "news": [
+  {
+   "title": "Rödgröna partierna nekar till samtal om budget med C",
+   "link": "https://www.svt.se/nyheter/inrikes/rodgrona-partierna-nekar-till-samtal-om-budget-med-c"
+  },
+  {
+   "title": "Här parar sig vildsvinen – utanför Marcus bil i Bålsta",
+   "link": "https://www.svt.se/nyheter/lokalt/uppsala/har-parar-sig-vildsvinen-utanfor-marcus-bil-i-balsta"
+  },
+  {
+   "title": "Man död efter brand i lastbil vid E4:an",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/en-dod-efter-brand-i-lastbil-i-linkoping"
+  },
+  {
+   "title": "Man påkörd i Linköping – vårdas för livshotande skador",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/man-pakord-i-linkoping-vardas-for-livshotande-skador"
+  },
+  {
+   "title": "Större bråk på Möllevången – en person förd till sjukhus",
+   "link": "https://www.svt.se/nyheter/lokalt/skane/storre-brak-pa-mollevangen-en-person-ford-till-sjukhus"
+  },
+  {
+   "title": "Nytt skabbfall på Chalmers – byggnad stängs",
+   "link": "https://www.svt.se/nyheter/lokalt/vast/nytt-skabbfall-pa-chalmers-byggnad-stangs"
+  },
+  {
+   "title": "Nya vågmästarna: Så mycket makt får SD nu",
+   "link": "https://www.svt.se/nyheter/inrikes/nya-vagmastarna-sa-mycket-makt-far-sd-nu"
+  },
   {
    "title": "Gruvattack i Pakistan – flera gisslantagna",
    "link": "https://www.svt.se/nyheter/utrikes/gruvattack-i-pakistan-flera-gisslantagna"
-  },
-  {
-   "title": "Vändningen – fyndet av Ölands största fornborg Sörby Borg var felaktigt",
-   "link": "https://www.svt.se/nyheter/lokalt/smaland/vandningen-fyndet-av-olands-storsta-fornborg-sorby-borg-var-felaktigt"
-  },
-  {
-   "title": "Inför lavinsäsongen – experterna vill ha hjälp: ”Mycket vi inte ser”",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/infor-lavinsasongen-experterna-vill-ha-hjalp-mycket-vi-inte-ser"
-  },
-  {
-   "title": "Mystiska flygblad över Havanna – kräver demokrati",
-   "link": "https://www.svt.se/nyheter/utrikes/mystiska-flygblad-over-havanna-kraver-demokrati"
-  },
-  {
-   "title": "Minst 22 döda i tunnelbrand i Kina",
-   "link": "https://www.svt.se/nyheter/utrikes/minst-22-doda-i-tunnelbrand-i-kina"
-  },
-  {
-   "title": "Statsvetaren: ”Tror Centern är väldigt nöjda”",
-   "link": "https://www.svt.se/nyheter/inrikes/statsvetaren-tror-centern-ar-valdigt-nojda"
-  },
-  {
-   "title": "LKAB:s ansökan om Per Geijer-gruvan avstyrks efter försvarsintresset",
-   "link": "https://www.svt.se/nyheter/inrikes/lkabs-ansokan-om-per-geijer-gruvan-avstyrks-efter-forsvarsintresset"
-  },
-  {
-   "title": "De nya ministrarnas skelett i garderoben: Cannabis och kolkraftverk",
-   "link": "https://www.svt.se/nyheter/inrikes/de-nya-ministrarnas-skelett-i-garderoben-cannabis-och-kolkraftverk"
   }
  ],
  "tech": {
@@ -76,11 +76,54 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 33,
-   "failed": [
-    "Outnorth"
-   ],
+   "checked": 247,
+   "failed": [],
    "items": [
+    {
+     "name": "Craft Men's Adv Nordic Training Insulate Jacket Royal",
+     "brand": "Craft",
+     "price": 390.0,
+     "regular": 1300.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/craft-adv-nordic-training-insulate-jacket-m-royal-FS562568",
+     "store": "Outnorth",
+     "off": 70
+    },
+    {
+     "name": "Bergans Unisex Stranda V2 Insulated Anorak Powder Pink",
+     "brand": "Bergans",
+     "price": 1320.0,
+     "regular": 4399.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/unisex-stranda-v2-insulated-anorak-102437-FS376218",
+     "store": "Outnorth",
+     "off": 70
+    },
+    {
+     "name": "Rip Curl Men's Anti-Series Notch 10K/10K Jacket Deep Cactus",
+     "brand": "Rip Curl",
+     "price": 910.0,
+     "regular": 2599.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/rip-curl-men-s-anti-series-notch-10k-10k-jacket-deep-cactus-FS648081",
+     "store": "Outnorth",
+     "off": 65
+    },
+    {
+     "name": "Rip Curl Men's Primative 10k/10k Jacket Camo",
+     "brand": "Rip Curl",
+     "price": 980.0,
+     "regular": 2799.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/men-s-primative-10k-10k-jacket-159304-FS648072",
+     "store": "Outnorth",
+     "off": 65
+    },
+    {
+     "name": "Craft Men's Adv Pursuit Thermal Jacket Black",
+     "brand": "Craft",
+     "price": 810.0,
+     "regular": 1800.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/craft-men-s-adv-pursuit-thermal-jacket-black-FS562689",
+     "store": "Outnorth",
+     "off": 55
+    },
     {
      "name": "Helly Hansen Swift Team Jacket, skidjacka, herr",
      "brand": "Helly Hansen",
@@ -107,33 +150,6 @@
      "link": "https://www.xxl.se/tenson-teton-ski-jacket-25-26-skidjacka-herr-gra/p/1242256_1_Style",
      "store": "XXL",
      "off": 29
-    },
-    {
-     "name": "Oakley TNP TBT INSULATED JKT, skid- och snowboardjacka, herr",
-     "brand": "Oakley",
-     "price": 1599.0,
-     "regular": 2249.0,
-     "link": "https://www.xxl.se/oakley-tnp-tbt-insulated-jkt-skid-och-snowboardjacka-herr-svart/p/1238180_1_Style",
-     "store": "XXL",
-     "off": 29
-    },
-    {
-     "name": "Tenson Teton Shell Jacket 25/26, skid- och snowboardjacka, herr",
-     "brand": "Tenson",
-     "price": 1749.0,
-     "regular": 2449.0,
-     "link": "https://www.xxl.se/tenson-teton-shell-jacket-25-26-skid-och-snowboardjacka-herr-gra/p/1242273_1_Style",
-     "store": "XXL",
-     "off": 29
-    },
-    {
-     "name": "Oakley Alpine Anorak Tnp Tbp Insulated 25/26, Anorak för skidåkning och snowboard",
-     "brand": "Oakley",
-     "price": 1549.0,
-     "regular": 2149.0,
-     "link": "https://www.xxl.se/oakley-alpine-anorak-tnp-tbp-insulated-25-26-anorak-for-skidakning-och-snowboard-gron/p/1241671_1_Style",
-     "store": "XXL",
-     "off": 28
     }
    ]
   }
