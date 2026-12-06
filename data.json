@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-06T12:34:06.627516+00:00",
+ "updated": "2026-12-06T20:55:00.077493+00:00",
  "news": [
+  {
+   "title": "Därför har det varit förvirrat om budgeten",
+   "link": "https://www.svt.se/nyheter/inrikes/darfor-har-det-varit-forvirrat-om-budgeten"
+  },
+  {
+   "title": "Man ska ha tagit sig in hos Ebba Busch (KD) – greps",
+   "link": "https://www.svt.se/nyheter/lokalt/uppsala/man-ska-ha-tagit-sig-in-hos-ebba-busch-greps"
+  },
   {
    "title": "Domstolen: Svensken stal nära 40 miljoner från kyrka i New York",
    "link": "https://www.svt.se/nyheter/utrikes/svensken-erkanner-stal-nara-40-miljoner-fran-kyrka-i-new-york"
@@ -24,14 +32,6 @@
   {
    "title": "Bybor om utbyggnaden av Storhogna: Kommunen blev fartblind",
    "link": "https://www.svt.se/nyheter/lokalt/jamtland/bybor-om-utbyggnaden-av-storhogna-kommunen-blev-fartblind"
-  },
-  {
-   "title": "LRF varnar för minskad åkermark i Sverige: ”Det är oroväckande”",
-   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/lrf-varnar-for-minskad-akermark-i-sverige-det-ar-orovackande"
-  },
-  {
-   "title": "Nobelpristagaren Anne Carsons kritik mot universitetet: ”Fånigt”",
-   "link": "https://www.svt.se/kultur/nobelpristagaren-anne-carsons-kritik-mot-universitetet-fanigt"
   }
  ],
  "tech": {
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 247,
+   "checked": 246,
    "failed": [],
    "items": [
     {
