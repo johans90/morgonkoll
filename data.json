@@ -1,12 +1,20 @@
 {
- "updated": "2026-12-05T21:59:35.782711+00:00",
+ "updated": "2026-12-06T03:11:06.970352+00:00",
  "news": [
+  {
+   "title": "Surfare befaras död efter hajattack i Australien",
+   "link": "https://www.svt.se/nyheter/utrikes/surfare-befaras-dod-efter-hajattack-i-australien"
+  },
+  {
+   "title": "María Corina Machado attackerad med sten",
+   "link": "https://www.svt.se/nyheter/utrikes/maria-corina-machado-attackerad-med-sten"
+  },
   {
    "title": "Darya Turial vinner ”Idol” 2026",
    "link": "https://www.svt.se/kultur/darya-turial-vinner-idol-2026"
   },
   {
-   "title": "Regeringen överens om budget",
+   "title": "Efter dagen av motstridiga besked – regeringen överens om budget",
    "link": "https://www.svt.se/nyheter/inrikes/regeringen-overens-om-ny-budget"
   },
   {
@@ -24,14 +32,6 @@
   {
    "title": "Man påkörd i Linköping – vårdas för livshotande skador",
    "link": "https://www.svt.se/nyheter/lokalt/ost/man-pakord-i-linkoping-vardas-for-livshotande-skador"
-  },
-  {
-   "title": "Större bråk på Möllevången – en person förd till sjukhus",
-   "link": "https://www.svt.se/nyheter/lokalt/skane/storre-brak-pa-mollevangen-en-person-ford-till-sjukhus"
-  },
-  {
-   "title": "Nytt skabbfall på Chalmers – byggnad stängs",
-   "link": "https://www.svt.se/nyheter/lokalt/vast/nytt-skabbfall-pa-chalmers-byggnad-stangs"
   }
  ],
  "tech": {
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 248,
+   "checked": 247,
    "failed": [],
    "items": [
     {
@@ -155,19 +155,6 @@
   }
  ],
  "days": {
-  "2026-12-05": {
-   "url": "https://temadagar.se/5-december/",
-   "items": [
-    {
-     "name": "Internationella dagen för frivilligas arbete för ekonomisk och social utveckling",
-     "link": "https://temadagar.se/int-dagen-for-frivilligas-arbete-for-ekonomisk-och-social-utveckling/"
-    },
-    {
-     "name": "Världsdagen för jordmån",
-     "link": "https://temadagar.se/varldsdagen-for-jordman/"
-    }
-   ]
-  },
   "2026-12-06": {
    "url": "https://temadagar.se/6-december/",
    "items": [
@@ -178,6 +165,19 @@
     {
      "name": "Nikolausdagen",
      "link": "https://temadagar.se/nikolausdagen/"
+    }
+   ]
+  },
+  "2026-12-07": {
+   "url": "https://temadagar.se/7-december/",
+   "items": [
+    {
+     "name": "Internationella dagen för civil luftfart",
+     "link": "https://temadagar.se/internationella-dagen-for-civil-luftfart/"
+    },
+    {
+     "name": "Städarnas dag",
+     "link": "https://temadagar.se/stadarnas-dag/"
     }
    ]
   }
