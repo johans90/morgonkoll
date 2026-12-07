@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-06T20:55:00.077493+00:00",
+ "updated": "2026-12-07T02:28:34.936464+00:00",
  "news": [
+  {
+   "title": "Pojke skjuten till döds i Jordbro",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/uppgifter-om-skjutning-soder-om-stockholm"
+  },
   {
    "title": "Därför har det varit förvirrat om budgeten",
    "link": "https://www.svt.se/nyheter/inrikes/darfor-har-det-varit-forvirrat-om-budgeten"
@@ -28,10 +32,6 @@
   {
    "title": "Hunden Izak har hittats – efter åtta månader på rymmen",
    "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/hunden-izak-har-hittats-efter-atta-manader-pa-rymmen"
-  },
-  {
-   "title": "Bybor om utbyggnaden av Storhogna: Kommunen blev fartblind",
-   "link": "https://www.svt.se/nyheter/lokalt/jamtland/bybor-om-utbyggnaden-av-storhogna-kommunen-blev-fartblind"
   }
  ],
  "tech": {
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 246,
+   "checked": 244,
    "failed": [],
    "items": [
     {
@@ -155,19 +155,6 @@
   }
  ],
  "days": {
-  "2026-12-06": {
-   "url": "https://temadagar.se/6-december/",
-   "items": [
-    {
-     "name": "Andra advent",
-     "link": "https://temadagar.se/andra-advent/"
-    },
-    {
-     "name": "Nikolausdagen",
-     "link": "https://temadagar.se/nikolausdagen/"
-    }
-   ]
-  },
   "2026-12-07": {
    "url": "https://temadagar.se/7-december/",
    "items": [
@@ -180,6 +167,10 @@
      "link": "https://temadagar.se/stadarnas-dag/"
     }
    ]
+  },
+  "2026-12-08": {
+   "url": "https://temadagar.se/8-december/",
+   "items": []
   }
  }
 }
