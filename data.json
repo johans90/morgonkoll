@@ -1,42 +1,46 @@
 {
- "updated": "2026-12-07T02:28:34.936464+00:00",
+ "updated": "2026-12-07T12:03:09.530677+00:00",
  "news": [
   {
-   "title": "Pojke skjuten till döds i Jordbro",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/uppgifter-om-skjutning-soder-om-stockholm"
+   "title": "Säkerhetsexperten om hemfridsbrott mot Ebba Busch: ”Det får inte hända”",
+   "link": "https://www.svt.se/nyheter/lokalt/uppsala/sakerhetsexperten-om-hemfridsbrott-mot-ebba-busch-det-far-inte-handa"
   },
   {
-   "title": "Därför har det varit förvirrat om budgeten",
-   "link": "https://www.svt.se/nyheter/inrikes/darfor-har-det-varit-forvirrat-om-budgeten"
+   "title": "Stoppar arbetet på SSAB – efter nya sjukdomsfall",
+   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/stoppar-arbetet-pa-ssab-efter-nya-sjukdomsfall"
   },
   {
-   "title": "Man ska ha tagit sig in hos Ebba Busch (KD) – greps",
-   "link": "https://www.svt.se/nyheter/lokalt/uppsala/man-ska-ha-tagit-sig-in-hos-ebba-busch-greps"
+   "title": "Här passerar julgransflygningen Umeå",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/har-passerar-julgransflygningen-umea"
   },
   {
-   "title": "Domstolen: Svensken stal nära 40 miljoner från kyrka i New York",
-   "link": "https://www.svt.se/nyheter/utrikes/svensken-erkanner-stal-nara-40-miljoner-fran-kyrka-i-new-york"
+   "title": "Frida Karlssons ovanliga plan inför Davos: ”Snabbvisit”",
+   "link": "https://www.svt.se/sport/langdskidor/frida-karlssons-ovanliga-plan-infor-davos-snabbvisit"
   },
   {
-   "title": "Surfare död efter hajattack i Australien",
-   "link": "https://www.svt.se/nyheter/utrikes/surfare-befaras-dod-efter-hajattack-i-australien-btsln4"
+   "title": "Skolpersonal åt julbord – 27 blev magsjuka",
+   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/skolpersonal-at-julbord-27-blev-magsjuka"
   },
   {
-   "title": "Naturen som försvann: 1 000 fotbollsplaner har exploaterats i Västmanland",
-   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/naturen-som-forsvann-1-000-fotbollsplaner-har-exploaterats-i-vastmanland"
+   "title": "Åklagare bekräftar att hemfridsbrottet rör Busch",
+   "link": "https://www.svt.se/nyheter/inrikes/aklagare-bekraftar-att-hemfridsbrottet-ror-busch"
   },
   {
-   "title": "Livsmedelsutmaningen: 4 400 fotbollsplaner åkermark har försvunnit",
-   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/livsmedelsutmaningen-4-400-fotbollsplaner-akermark-har-forsvunnit"
+   "title": "Tonåring begärs häktad för kryptorånet i Tenhult",
+   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/tonaring-begard-haktad-for-kryptoranet-i-tenhult"
   },
   {
-   "title": "Hunden Izak har hittats – efter åtta månader på rymmen",
-   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/hunden-izak-har-hittats-efter-atta-manader-pa-rymmen"
+   "title": "Nu inleds rättegången för mordet i Rönninge – SVT är på plats",
+   "link": "https://www.svt.se/nyheter/lokalt/sodertalje/nu-inleds-rattegangen-for-mordet-i-ronninge-svt-ar-pa-plats"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
+   {
+    "title": "AI-kostnader hetaste frågan på AWS stora konferens",
+    "link": "https://computersweden.se/article/4256784/aws-for-att-halla-nere-ai-kostnaderna-bor-man-inte-strava-efter-det-allra-senaste.html"
+   },
    {
     "title": "AI-styrning måste bli en ledningsfråga",
     "link": "https://computersweden.se/article/4256778/ai-styrning-maste-bli-en-ledningsfraga.html"
@@ -64,10 +68,6 @@
    {
     "title": "Deepseek inför begränsningar för avancerade AI-modeller",
     "link": "https://computersweden.se/article/4256837/deepseek-infor-begransningar-for-avancerade-ai-modeller.html"
-   },
-   {
-    "title": "Mistral släpper AI-modell som simulerar bilkrascher",
-    "link": "https://computersweden.se/article/4256841/mistral-slapper-ai-modell-som-simulerar-bilkrascher.html"
    }
   ]
  },
