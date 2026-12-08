@@ -1,42 +1,66 @@
 {
- "updated": "2026-12-07T12:03:09.530677+00:00",
+ "updated": "2026-12-08T01:52:50.054480+00:00",
  "news": [
   {
-   "title": "Säkerhetsexperten om hemfridsbrott mot Ebba Busch: ”Det får inte hända”",
-   "link": "https://www.svt.se/nyheter/lokalt/uppsala/sakerhetsexperten-om-hemfridsbrott-mot-ebba-busch-det-far-inte-handa"
+   "title": "Minst 251 döda i USA:s krig mot ”knarkbåtar”",
+   "link": "https://www.svt.se/nyheter/utrikes/minst-251-doda-i-usas-krig-mot-knarkbatar"
   },
   {
-   "title": "Stoppar arbetet på SSAB – efter nya sjukdomsfall",
-   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/stoppar-arbetet-pa-ssab-efter-nya-sjukdomsfall"
+   "title": "Så lät Västsverige när nya larmsystemet testades",
+   "link": "https://www.svt.se/nyheter/lokalt/vast/sa-lat-vastsverige-nar-nya-larmsystemet-testades"
   },
   {
-   "title": "Här passerar julgransflygningen Umeå",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/har-passerar-julgransflygningen-umea"
+   "title": "Uppmaningen i Borås: Inga presenter till förskolelärare",
+   "link": "https://www.svt.se/nyheter/lokalt/vast/uppmaningen-i-boras-inga-presenter-till-forskolelarare"
   },
   {
-   "title": "Frida Karlssons ovanliga plan inför Davos: ”Snabbvisit”",
-   "link": "https://www.svt.se/sport/langdskidor/frida-karlssons-ovanliga-plan-infor-davos-snabbvisit"
+   "title": "Här får bussresenärerna i Skellefteå det nya larmet i sina mobiler",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/har-far-bussresenarerna-i-skelleftea-det-nya-larmet-i-sina-mobiler"
   },
   {
-   "title": "Skolpersonal åt julbord – 27 blev magsjuka",
-   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/skolpersonal-at-julbord-27-blev-magsjuka"
+   "title": "Karlstads bajslukt får nationell spridning",
+   "link": "https://www.svt.se/nyheter/lokalt/varmland/karlstads-bajsdoft-far-nationell-spridning"
   },
   {
-   "title": "Åklagare bekräftar att hemfridsbrottet rör Busch",
-   "link": "https://www.svt.se/nyheter/inrikes/aklagare-bekraftar-att-hemfridsbrottet-ror-busch"
+   "title": "Se när sjuka barnens julklappar levereras – med helikopter från F17",
+   "link": "https://www.svt.se/nyheter/lokalt/blekinge/se-nar-sjuka-barnens-julklappar-levereras-med-helikopter-fran-f17"
   },
   {
-   "title": "Tonåring begärs häktad för kryptorånet i Tenhult",
-   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/tonaring-begard-haktad-for-kryptoranet-i-tenhult"
+   "title": "Tre gripna misstänkta för terrorfinansiering",
+   "link": "https://www.svt.se/nyheter/inrikes/tre-gripna-misstankta-for-terrorfinansiering"
   },
   {
-   "title": "Nu inleds rättegången för mordet i Rönninge – SVT är på plats",
-   "link": "https://www.svt.se/nyheter/lokalt/sodertalje/nu-inleds-rattegangen-for-mordet-i-ronninge-svt-ar-pa-plats"
+   "title": "Se när det nya varningslarmet testas – runt om i landet",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/se-nar-det-nya-varningslarmet-testas-runt-om-i-landet"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
+   {
+    "title": "USA kan begränsa AI-forskning om kryptografi",
+    "link": "https://computersweden.se/article/4257355/usa-kan-begransa-ai-forskning-om-kryptografi.html"
+   },
+   {
+    "title": "Uppgifter: EU ska utreda Anthropic och Open AI efter agent-incidenter",
+    "link": "https://computersweden.se/article/4257395/uppgifter-eu-ska-utreda-anthropic-och-open-ai-efter-agent-incidenter.html"
+   },
+   {
+    "title": "Microsoft varnar för kritisk sårbarhet i Exchange Server",
+    "link": "https://computersweden.se/article/4257416/microsoft-varnar-for-kritisk-sarbarhet-i-exchange-server.html"
+   },
+   {
+    "title": "Open AI och Anthropic: Sårbarheter i kryptering inget omedelbart hot",
+    "link": "https://computersweden.se/article/4257295/open-ai-och-anthropic-sarbarheter-i-kryptering-inget-omedelbart-hot.html"
+   },
+   {
+    "title": "Stängda fabriker efter cyberattack mot batterijätte",
+    "link": "https://computersweden.se/article/4257311/stangda-fabriker-efter-cyberattack-mot-batterijatte.html"
+   },
+   {
+    "title": "Google slopar stödet för äldre certifikat i Chrome",
+    "link": "https://computersweden.se/article/4257299/google-slopar-stodet-for-aldre-certifikat-i-chrome.html"
+   },
    {
     "title": "AI-kostnader hetaste frågan på AWS stora konferens",
     "link": "https://computersweden.se/article/4256784/aws-for-att-halla-nere-ai-kostnaderna-bor-man-inte-strava-efter-det-allra-senaste.html"
@@ -44,30 +68,6 @@
    {
     "title": "AI-styrning måste bli en ledningsfråga",
     "link": "https://computersweden.se/article/4256778/ai-styrning-maste-bli-en-ledningsfraga.html"
-   },
-   {
-    "title": "E-handelns framtid ser avlägsen ut",
-    "link": "https://computersweden.se/article/4256796/e-handelns-framtid-ser-avlagsen-ut.html"
-   },
-   {
-    "title": "Räkna med dyrare pc och smartphones även nästa år",
-    "link": "https://computersweden.se/article/4256880/rakna-med-dyrare-pc-och-smartphones-aven-nasta-ar.html"
-   },
-   {
-    "title": "Europeiska AI-datacenter kan skapa lika mycket utsläpp som hela Belgien",
-    "link": "https://computersweden.se/article/4256883/europeiska-ai-datacenter-kan-skapa-lika-mycket-utslapp-som-hela-belgien.html"
-   },
-   {
-    "title": "Kina vill reglera relationer mellan människor och humanoida robotar",
-    "link": "https://computersweden.se/article/4256890/kina-vill-reglera-relationer-mellan-manniskor-och-humanoida-robotar.html"
-   },
-   {
-    "title": "Sverige följer USA – uppmanar till kvantsäker kryptering",
-    "link": "https://computersweden.se/article/4256830/sverige-foljer-usa-uppmanar-till-kvantsaker-kryptering.html"
-   },
-   {
-    "title": "Deepseek inför begränsningar för avancerade AI-modeller",
-    "link": "https://computersweden.se/article/4256837/deepseek-infor-begransningar-for-avancerade-ai-modeller.html"
    }
   ]
  },
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 244,
+   "checked": 240,
    "failed": [],
    "items": [
     {
@@ -155,21 +155,12 @@
   }
  ],
  "days": {
-  "2026-12-07": {
-   "url": "https://temadagar.se/7-december/",
-   "items": [
-    {
-     "name": "Internationella dagen för civil luftfart",
-     "link": "https://temadagar.se/internationella-dagen-for-civil-luftfart/"
-    },
-    {
-     "name": "Städarnas dag",
-     "link": "https://temadagar.se/stadarnas-dag/"
-    }
-   ]
-  },
   "2026-12-08": {
    "url": "https://temadagar.se/8-december/",
+   "items": []
+  },
+  "2026-12-09": {
+   "url": "https://temadagar.se/9-december/",
    "items": []
   }
  }
