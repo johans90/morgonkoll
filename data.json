@@ -1,42 +1,46 @@
 {
- "updated": "2026-12-09T00:03:58.893485+00:00",
+ "updated": "2026-12-09T11:09:21.383519+00:00",
  "news": [
   {
-   "title": "Timmerbil och skåpbil i krock i Fredrika",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/lastbil-och-skapbil-i-krock-i-fredrika"
+   "title": "Elever byggde Auschwitz som pepparkakshus – ströks ur skolans tävling",
+   "link": "https://www.svt.se/nyheter/lokalt/vast/elever-byggde-auschwitz-som-pepparkakshus-stroks-ur-skolans-tavling"
   },
   {
-   "title": "Nya slussbron öppnades för bilar – och stängdes igen",
-   "link": "https://www.svt.se/nyheter/lokalt/sodertalje/nya-slussbron-oppnades-for-bilar-och-stangdes-igen"
+   "title": "Döms för grovt djurplågeri – lät grisar svälta och kultingar frysa ihjäl",
+   "link": "https://www.svt.se/nyheter/lokalt/jamtland/doms-for-grovt-djurplageri-lat-grisar-svalta-och-kultingar-frysa-ihjal"
   },
   {
-   "title": "Politiker i sex regioner kräver åtgärder mot skenande elpriser",
-   "link": "https://www.svt.se/nyheter/lokalt/skane/politiker-i-sex-regioner-kraver-atgarder-mot-skenande-elpriser"
+   "title": "Unga biltjuvar stoppades efter snöskoterjakt i Storlien",
+   "link": "https://www.svt.se/nyheter/lokalt/jamtland/unga-biltjuvar-stoppades-efter-snoskoterjakt-i-storlien"
   },
   {
-   "title": "Liberalerna utesluter tidigare partiledaren: ”Rensar ut”",
-   "link": "https://www.svt.se/nyheter/inrikes/liberalerna-utesluter-tidigare-partiledaren-rensar-ut"
+   "title": "Torsbodaförhandlingarna klara – Sundsvall och Timrå överens med Google",
+   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/torsbodaforhandlingar-klara-sundsvall-och-timra-overens-med-google"
   },
   {
-   "title": "Irankriget: ”Dödläget kan leda till eskalering”",
-   "link": "https://www.svt.se/nyheter/utrikes/irankriget-dodlaget-kan-leda-till-eskalering"
+   "title": "SSAB stänger ned arbetet – arbetaren Andrej: ”De måste göra något”",
+   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/ssab-stanger-ned-arbetet-med-nya-stalverket"
   },
   {
-   "title": "Ocasio-Cortez ställer upp i senatsvalet 2028",
-   "link": "https://www.svt.se/nyheter/utrikes/ocasio-cortez-staller-upp-i-senatsvalet-2028"
+   "title": "Brå: Dödliga våldet minskar",
+   "link": "https://www.svt.se/nyheter/inrikes/bra-dodliga-valdet-minskar"
   },
   {
-   "title": "Man bajsade i entrén på biograf i Luleå – döms",
-   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/man-bajsade-i-entren-pa-biograf-i-lulea-doms"
+   "title": "Man föll ner i hisschakt på arbetsplats i Huddinge",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/man-foll-ner-i-hisschakt-pa-arbetsplats-i-huddinge"
   },
   {
-   "title": "Ung kvinna allvarligt skadad efter påkörning i Norrköping",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/en-person-allvarligt-skadad-efter-pakorning"
+   "title": "Ivar Stenbergs sena mål gav NHL-rekord – lämnade legendarerna bakom sig",
+   "link": "https://www.svt.se/sport/ishockey/ivar-stenbergs-sena-mal-gav-nhl-rekord-lamnade-legendarerna-bakom-sig"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
+   {
+    "title": "Stora AI-modeller lokalt? En mini-desktop kan vara lösningen",
+    "link": "https://computersweden.se/article/4257836/om-du-vill-kora-stora-ai-modeller-lokalt-bor-du-overvaga-en-minidator.html"
+   },
    {
     "title": "Microsoft: ”AI håller på att glida ur vår kontroll”",
     "link": "https://computersweden.se/article/4257961/microsoft-ai-haller-pa-att-glida-ur-var-kontroll.html"
@@ -64,10 +68,6 @@
    {
     "title": "Datorn som följer med hela dagen – hitta rätt XPS för dig",
     "link": "https://computersweden.se/article/4255273/datorn-som-foljer-med-hela-dagen-hitta-ratt-xps-for-dig.html"
-   },
-   {
-    "title": "Vem bär ansvaret när AI gör fel på jobbet?",
-    "link": "https://computersweden.se/article/4257270/vem-bar-ansvaret-nar-ai-begar-misstag-pa-arbetsplatsen.html"
    }
   ]
  },
@@ -87,7 +87,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 239,
+   "checked": 237,
    "failed": [],
    "items": [
     {
