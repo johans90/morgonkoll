@@ -1,93 +1,82 @@
 {
- "updated": "2026-12-10T01:43:48.762686+00:00",
+ "updated": "2026-12-10T16:46:43.599157+00:00",
  "news": [
   {
-   "title": "Huovinen: Ryska påståendet om fronten stämmer inte",
-   "link": "https://www.svt.se/nyheter/utrikes/huovinen-ryska-pastaendet-om-fronten-stammer-inte"
+   "title": "Bergsingenjör i Luleå tog egna prover – polisanmäler SSAB",
+   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/bergsingenjor-i-lulea-tog-egna-prover-polisanmaler-ssab"
   },
   {
-   "title": "Flera viltolyckor i länet – väg 27 stängdes av",
-   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/personbil-krockade-med-alg-pa-vag-27"
+   "title": "Kamera fångade hyresvärd i lägenhet – döms för hemfridsbrott",
+   "link": "https://www.svt.se/nyheter/lokalt/jamtland/kamera-fangade-hyresvard-i-lagenhet-doms-for-hemfridsbrott"
   },
   {
-   "title": "Varningssignaler missades – rapport efter våldtäktsdom mot rektor klar",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/varningssignaler-missades-rapport-efter-valdtaktsdom-mot-rektor-klar"
+   "title": "Polisen i Västerbotten larmar – fler unga dricker alkohol",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/polisen-i-vasterbotten-larmar-fler-unga-dricker-alkohol"
   },
   {
-   "title": "Nya landsbygdsministern: Mer måste gå tillbaka till länet",
-   "link": "https://www.svt.se/nyheter/lokalt/jamtland/nya-landsbygdsministern-mer-maste-ga-tillbaka-till-lanet"
+   "title": "Pontus ”Anjo” Björlund åtalas för publiceringar på Youtube",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/pontus-anjo-bjorlund-atalas-for-publiceringar-pa-youtube"
   },
   {
-   "title": "Miun-student häktad – misstänks för grov terrorfinansiering",
-   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/miun-student-haktad-misstanks-for-grov-terrorfinansiering"
+   "title": "Trafikveckan – polisen kraftsamlar mot onyktra förare",
+   "link": "https://www.svt.se/nyheter/lokalt/gavleborg/trafikveckan-polisen-kraftsamlar-mot-onyktra-forare"
   },
   {
-   "title": "Andrew Tate åtalas för ytterligare sexualbrott",
-   "link": "https://www.svt.se/nyheter/utrikes/andrew-tate-atalas-for-ytterligare-sexualbrott"
+   "title": "Kronofogdens auktion av Marviken inställd – för mycket oklarheter",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/kronofogdens-marvikenauktion-installd-for-mycket-oklarheter"
   },
   {
-   "title": "Fyndet utanför Backe: 13 kilo cannabis",
-   "link": "https://www.svt.se/nyheter/lokalt/jamtland/fyndet-utanfor-backe-13-kilo-cannabis"
+   "title": "Skellefteå kommun i stabsläge – boendekris inom omsorgen",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/skelleftea-kommun-i-stabslage-boendekris-inom-omsorgen"
   },
   {
-   "title": "Ökat tryck på akuten i Skellefteå på grund av halkan – 20-tal skadas varje dag",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/okat-tryck-pa-akuten-i-skelleftea-pa-grund-av-halkan-20-tal-skadas-varje-dag"
+   "title": "Vindkraftverk i Uppvidinge skuggade bostäder – nu polisanmäls de",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/vindkraftverk-i-uppvidinge-skuggade-bostader-nu-polisanmals-de"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
    {
+    "title": "Nu bjuds privata aktörer in till statens plattform för hotinformation",
+    "link": "https://computersweden.se/article/4259194/nu-bjuds-privata-aktorer-in-till-statens-plattform-for-hotinformation.html"
+   },
+   {
+    "title": "Open AI har räknat ut hur mycket el och vatten Chat GPT förbrukar",
+    "link": "https://computersweden.se/article/4259169/open-ai-har-raknat-ut-hur-mycket-el-och-vatten-chat-gpt-forbrukar.html"
+   },
+   {
+    "title": "Libre Office slår rekord i nedladdningar",
+    "link": "https://computersweden.se/article/4259179/libre-office-slar-rekord-i-nedladdningar.html"
+   },
+   {
+    "title": "Miljontals passuppgifter kan ha läckt ut",
+    "link": "https://computersweden.se/article/4259083/miljontals-passuppgifter-kan-ha-lackt-ut.html"
+   },
+   {
+    "title": "Hackare utnyttjar kritiska sårbarheter i Microsofts mjukvara",
+    "link": "https://computersweden.se/article/4259092/hackare-utnyttjar-kritiska-sarbarheter-i-microsofts-mjukvara.html"
+   },
+   {
+    "title": "AI-agenten Gemini läggs till i Google Workspace",
+    "link": "https://computersweden.se/article/4259102/ai-agenten-gemini-laggs-till-i-google-workspace.html"
+   },
+   {
+    "title": "Så kan AI ge ALS-sjuka rösten tillbaka",
+    "link": "https://computersweden.se/article/4258396/nar-artificiell-intelligens-underlattar-kommunikationen.html"
+   },
+   {
     "title": "Avtal klart för Googles AI-datacenter i Torsboda",
     "link": "https://computersweden.se/article/4258554/avtal-klart-for-googles-ai-datacenter-i-torsboda.html"
-   },
-   {
-    "title": "Varannan tycker att AI är användbart på jobbet",
-    "link": "https://computersweden.se/article/4258524/varannan-tycker-att-ai-ar-anvandbart-pa-jobbet.html"
-   },
-   {
-    "title": "Outlook Classic-användare slipper påtvingad övergång till nya Outlook",
-    "link": "https://computersweden.se/article/4258533/outlook-classic-anvandare-slipper-patvingad-overgang-till-nya-outlook.html"
-   },
-   {
-    "title": "Kodak återupplivar mikrofilm som analogt alternativ till digital datalagring",
-    "link": "https://computersweden.se/article/4258542/kodak-aterupplivar-mikrofilm-som-analogt-alternativ-till-digital-datalagring.html"
-   },
-   {
-    "title": "Anthropic förbjuder Claude-användare att knäcka kryptering",
-    "link": "https://computersweden.se/article/4258484/anthropic-forbjuder-claude-anvandare-att-knacka-kryptering.html"
-   },
-   {
-    "title": "Spotify säger upp 5 procent av personalen",
-    "link": "https://computersweden.se/article/4258497/spotify-sager-upp-5-procent-av-personalen.html"
-   },
-   {
-    "title": "Google släpper Nano Banana 3 – får stöd för lagerhantering",
-    "link": "https://computersweden.se/article/4258494/google-slapper-nano-banana-3-far-stod-for-lagerhantering.html"
-   },
-   {
-    "title": "Stora AI-modeller lokalt? En mini-desktop kan vara lösningen",
-    "link": "https://computersweden.se/article/4257836/om-du-vill-kora-stora-ai-modeller-lokalt-bor-du-overvaga-en-minidator.html"
    }
   ]
  },
- "warnings": [
-  {
-   "event": "Snöfall",
-   "level": "YELLOW",
-   "levelText": "Gul",
-   "area": "Stockholms län",
-   "what": "Snöfall",
-   "start": "2026-12-10T01:00:00.982Z",
-   "end": "2026-12-10T15:00:00.332Z",
-   "text": "Ett snöfallsområde rör sig in från nordväst natt mot torsdag och sprider sig under dagen österut över området. Snöfallet kan tidvis vara ymnigt och kan fram till torsdag eftermiddag ge 10-15 cm. Kustnära vid Upplandskusten faller nederbörden sannolikt i blöt form.\n Från natt till torsdag ymnigt snöfall som kan ge trafikproblem.\n Restider kan bli längre på grund av halka, dålig sikt och snörök. Avs"
-  }
- ],
+ "warnings": [],
  "deals": [
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 235,
+   "checked": 240,
    "failed": [],
    "items": [
     {
@@ -127,13 +116,13 @@
      "off": 65
     },
     {
-     "name": "Craft Men's Adv Pursuit Thermal Jacket Black",
-     "brand": "Craft",
-     "price": 810.0,
-     "regular": 1800.0,
-     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/craft-men-s-adv-pursuit-thermal-jacket-black-FS562689",
+     "name": "Rip Curl Men's Anti-Series Notch 10K/10K Jacket Black",
+     "brand": "Rip Curl",
+     "price": 1040.0,
+     "regular": 2599.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/anti-series-notch-10k-10k-jkt-193878-FS616581",
      "store": "Outnorth",
-     "off": 55
+     "off": 60
     },
     {
      "name": "Helly Hansen Swift Team Jacket, skidjacka, herr",
