@@ -1,42 +1,46 @@
 {
- "updated": "2026-12-10T16:46:43.599157+00:00",
+ "updated": "2026-12-11T08:30:12.705294+00:00",
  "news": [
   {
-   "title": "Bergsingenjör i Luleå tog egna prover – polisanmäler SSAB",
-   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/bergsingenjor-i-lulea-tog-egna-prover-polisanmaler-ssab"
+   "title": "Spårvagn har spårat ur på Djurgården",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/sparvagn-har-sparat-ur-pa-djurgarden"
   },
   {
-   "title": "Kamera fångade hyresvärd i lägenhet – döms för hemfridsbrott",
-   "link": "https://www.svt.se/nyheter/lokalt/jamtland/kamera-fangade-hyresvard-i-lagenhet-doms-for-hemfridsbrott"
+   "title": "Tre saker som kan förändras i Gaza efter israeliska valet",
+   "link": "https://www.svt.se/nyheter/utrikes/tre-saker-som-kan-forandras-i-gaza-efter-israeliska-valet"
   },
   {
-   "title": "Polisen i Västerbotten larmar – fler unga dricker alkohol",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/polisen-i-vasterbotten-larmar-fler-unga-dricker-alkohol"
+   "title": "Connor McDavids show i natt – hoppar förbi motståndet",
+   "link": "https://www.svt.se/sport/ishockey/connor-mcdavids-show-i-natt-hoppar-forbi-motstandet"
   },
   {
-   "title": "Pontus ”Anjo” Björlund åtalas för publiceringar på Youtube",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/pontus-anjo-bjorlund-atalas-for-publiceringar-pa-youtube"
+   "title": "Chatt: Vinterns höga elpriser – fråga experterna",
+   "link": "https://www.svt.se/nyheter/inrikes/chatt-vinterns-hoga-elpriser-fraga-experterna"
   },
   {
-   "title": "Trafikveckan – polisen kraftsamlar mot onyktra förare",
-   "link": "https://www.svt.se/nyheter/lokalt/gavleborg/trafikveckan-polisen-kraftsamlar-mot-onyktra-forare"
+   "title": "Filmtips: ”I Play Rocky” en av årets bästa filmer",
+   "link": "https://www.svt.se/kultur/veckans-filmtips-i-play-rocky-en-riktig-fulltraff"
   },
   {
-   "title": "Kronofogdens auktion av Marviken inställd – för mycket oklarheter",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/kronofogdens-marvikenauktion-installd-for-mycket-oklarheter"
+   "title": "Lisa, 34, ska operera bort brösten och äggstockarna – bär på ärftlig genmutation",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/lisa-34-ska-operera-bort-brosten-och-aggstockarna-bar-pa-arftlig-genmutation"
   },
   {
-   "title": "Skellefteå kommun i stabsläge – boendekris inom omsorgen",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/skelleftea-kommun-i-stabslage-boendekris-inom-omsorgen"
+   "title": "De mördade i Oslo och Norrköping – gick till skolan som vanligt",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/de-mordade-i-oslo-och-norrkoping-gick-till-skolan-som-vanligt"
   },
   {
-   "title": "Vindkraftverk i Uppvidinge skuggade bostäder – nu polisanmäls de",
-   "link": "https://www.svt.se/nyheter/lokalt/smaland/vindkraftverk-i-uppvidinge-skuggade-bostader-nu-polisanmals-de"
+   "title": "Nya planer för öde hotell i Tänndalen – lägenheter säljs",
+   "link": "https://www.svt.se/nyheter/lokalt/jamtland/nya-planer-for-ode-hotell-i-tanndalen-lagenheter-saljs"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
+   {
+    "title": "Sju sätt att få kontroll över AI-kostnaderna",
+    "link": "https://computersweden.se/article/4259059/sju-satt-att-fa-kontroll-over-ai-kostnaderna.html"
+   },
    {
     "title": "Nu bjuds privata aktörer in till statens plattform för hotinformation",
     "link": "https://computersweden.se/article/4259194/nu-bjuds-privata-aktorer-in-till-statens-plattform-for-hotinformation.html"
@@ -64,10 +68,6 @@
    {
     "title": "Så kan AI ge ALS-sjuka rösten tillbaka",
     "link": "https://computersweden.se/article/4258396/nar-artificiell-intelligens-underlattar-kommunikationen.html"
-   },
-   {
-    "title": "Avtal klart för Googles AI-datacenter i Torsboda",
-    "link": "https://computersweden.se/article/4258554/avtal-klart-for-googles-ai-datacenter-i-torsboda.html"
    }
   ]
  },
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 240,
+   "checked": 239,
    "failed": [],
    "items": [
     {
@@ -155,27 +155,6 @@
   }
  ],
  "days": {
-  "2026-12-10": {
-   "url": "https://temadagar.se/10-december/",
-   "items": [
-    {
-     "name": "Internationella djurrättsdagen",
-     "link": "https://temadagar.se/internationella-djurrattsdagen/"
-    },
-    {
-     "name": "Mänskliga rättigheternas dag",
-     "link": "https://temadagar.se/manskliga-rattigheternas-dag/"
-    },
-    {
-     "name": "Nobeldagen",
-     "link": "https://temadagar.se/nobeldagen/"
-    },
-    {
-     "name": "Terra Madre day",
-     "link": "https://temadagar.se/terra-madre-day/"
-    }
-   ]
-  },
   "2026-12-11": {
    "url": "https://temadagar.se/11-december/",
    "items": [
@@ -186,6 +165,27 @@
     {
      "name": "Tangons dag",
      "link": "https://temadagar.se/tangons-dag/"
+    }
+   ]
+  },
+  "2026-12-12": {
+   "url": "https://temadagar.se/12-december/",
+   "items": [
+    {
+     "name": "Internationella dagen för neutralitet",
+     "link": "https://temadagar.se/internationella-dagen-for-neutralitet/"
+    },
+    {
+     "name": "Internationella dagen för universell sjukförsäkring för alla",
+     "link": "https://temadagar.se/internationella-dagen-for-universell-sjukforsakring-for-alla/"
+    },
+    {
+     "name": "Julstjärnans dag",
+     "link": "https://temadagar.se/julstjarnans-dag/"
+    },
+    {
+     "name": "Skiftnyckelns dag",
+     "link": "https://temadagar.se/skiftnyckelns-dag/"
     }
    ]
   }
