@@ -1,73 +1,73 @@
 {
- "updated": "2026-12-11T08:30:12.705294+00:00",
+ "updated": "2026-12-12T01:52:45.047290+00:00",
  "news": [
   {
-   "title": "Spårvagn har spårat ur på Djurgården",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/sparvagn-har-sparat-ur-pa-djurgarden"
+   "title": "Politikreportern efter Buschs Säpokritik: ”Bägaren rann över”",
+   "link": "https://www.svt.se/nyheter/inrikes/politikreportern-efter-buschs-sapokritik-bagaren-rann-over"
   },
   {
-   "title": "Tre saker som kan förändras i Gaza efter israeliska valet",
-   "link": "https://www.svt.se/nyheter/utrikes/tre-saker-som-kan-forandras-i-gaza-efter-israeliska-valet"
+   "title": "Väcker uppmärksamhet i Härnösand: Dansstudent lever som en snigel",
+   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/vacker-uppmarksamhet-i-harnosand-dansstudent-lever-som-en-snigel"
   },
   {
-   "title": "Connor McDavids show i natt – hoppar förbi motståndet",
-   "link": "https://www.svt.se/sport/ishockey/connor-mcdavids-show-i-natt-hoppar-forbi-motstandet"
+   "title": "Så kan elpriset bli till jul: ”Förbi de dyraste tiderna”",
+   "link": "https://www.svt.se/nyheter/inrikes/sa-kan-elpriset-bli-till-jul-forbi-de-dyraste-tiderna"
   },
   {
-   "title": "Chatt: Vinterns höga elpriser – fråga experterna",
-   "link": "https://www.svt.se/nyheter/inrikes/chatt-vinterns-hoga-elpriser-fraga-experterna"
+   "title": "Läkaren: Allvarliga fel med anteckningar i Cosmic – Sörmland drabbat",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/lakaren-allvarliga-fel-med-anteckningar-i-cosmic-sormland-drabbat"
   },
   {
-   "title": "Filmtips: ”I Play Rocky” en av årets bästa filmer",
-   "link": "https://www.svt.se/kultur/veckans-filmtips-i-play-rocky-en-riktig-fulltraff"
+   "title": "Olof Mellberg tar över U21-landslaget",
+   "link": "https://www.svt.se/sport/fotboll/olof-mellberg-tar-over-u21-landslaget"
   },
   {
-   "title": "Lisa, 34, ska operera bort brösten och äggstockarna – bär på ärftlig genmutation",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/lisa-34-ska-operera-bort-brosten-och-aggstockarna-bar-pa-arftlig-genmutation"
+   "title": "Åklagarna yrkar på livstid för misstänkta grannmordet i Luleå",
+   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/aklagarna-yrkar-pa-livstid-for-misstankta-grannmordet-i-lulea"
   },
   {
-   "title": "De mördade i Oslo och Norrköping – gick till skolan som vanligt",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/de-mordade-i-oslo-och-norrkoping-gick-till-skolan-som-vanligt"
+   "title": "Elräkningen blev en mardröm för tvåbarnsmamman Sofia",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/elrakningen-blev-en-mardrom-for-tvabarnsmamman-sofia"
   },
   {
-   "title": "Nya planer för öde hotell i Tänndalen – lägenheter säljs",
-   "link": "https://www.svt.se/nyheter/lokalt/jamtland/nya-planer-for-ode-hotell-i-tanndalen-lagenheter-saljs"
+   "title": "Dna-träff efter sju år – man döms för tre våldtäkter",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/dna-traff-efter-sju-ar-man-doms-for-tre-valdtakter"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
    {
+    "title": "Viskleken kring kryptering irriterar – men jobbet måste göras",
+    "link": "https://computersweden.se/article/4259765/viskleken-kring-kryptering-irriterar-men-jobbet-maste-goras.html"
+   },
+   {
+    "title": "EU vill förbjuda AI-agenter att sparka anställda",
+    "link": "https://computersweden.se/article/4259848/eu-vill-forbjuda-ai-agenter-att-sparka-anstallda.html"
+   },
+   {
+    "title": "Världsfacket kräver hårdare AI-reglering",
+    "link": "https://computersweden.se/article/4259860/varldsfacket-kraver-hardare-ai-reglering.html"
+   },
+   {
+    "title": "Anthropic skruvar upp risknivån för AI-katastrof",
+    "link": "https://computersweden.se/article/4259826/anthropic-skruvar-upp-risknivan-for-ai-katastrof.html"
+   },
+   {
+    "title": "Microsoft släpper akutfix för ny sårbarhet i IIS",
+    "link": "https://computersweden.se/article/4259688/microsoft-slapper-akutfix-for-ny-sarbarhet-i-iis.html"
+   },
+   {
+    "title": "Information om 100 000 personer kan ha läckt ut i attackerna mot FBI",
+    "link": "https://computersweden.se/article/4259710/information-om-100-000-personer-kan-ha-lackt-ut-i-attackerna-mot-fbi.html"
+   },
+   {
+    "title": "Meta lägger till stöd för fler företagstjänster i Muse",
+    "link": "https://computersweden.se/article/4259723/meta-lagger-till-stod-for-fler-foretagstjanster-i-muse.html"
+   },
+   {
     "title": "Sju sätt att få kontroll över AI-kostnaderna",
     "link": "https://computersweden.se/article/4259059/sju-satt-att-fa-kontroll-over-ai-kostnaderna.html"
-   },
-   {
-    "title": "Nu bjuds privata aktörer in till statens plattform för hotinformation",
-    "link": "https://computersweden.se/article/4259194/nu-bjuds-privata-aktorer-in-till-statens-plattform-for-hotinformation.html"
-   },
-   {
-    "title": "Open AI har räknat ut hur mycket el och vatten Chat GPT förbrukar",
-    "link": "https://computersweden.se/article/4259169/open-ai-har-raknat-ut-hur-mycket-el-och-vatten-chat-gpt-forbrukar.html"
-   },
-   {
-    "title": "Libre Office slår rekord i nedladdningar",
-    "link": "https://computersweden.se/article/4259179/libre-office-slar-rekord-i-nedladdningar.html"
-   },
-   {
-    "title": "Miljontals passuppgifter kan ha läckt ut",
-    "link": "https://computersweden.se/article/4259083/miljontals-passuppgifter-kan-ha-lackt-ut.html"
-   },
-   {
-    "title": "Hackare utnyttjar kritiska sårbarheter i Microsofts mjukvara",
-    "link": "https://computersweden.se/article/4259092/hackare-utnyttjar-kritiska-sarbarheter-i-microsofts-mjukvara.html"
-   },
-   {
-    "title": "AI-agenten Gemini läggs till i Google Workspace",
-    "link": "https://computersweden.se/article/4259102/ai-agenten-gemini-laggs-till-i-google-workspace.html"
-   },
-   {
-    "title": "Så kan AI ge ALS-sjuka rösten tillbaka",
-    "link": "https://computersweden.se/article/4258396/nar-artificiell-intelligens-underlattar-kommunikationen.html"
    }
   ]
  },
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 239,
+   "checked": 243,
    "failed": [],
    "items": [
     {
@@ -125,6 +125,15 @@
      "off": 60
     },
     {
+     "name": "Stormberg Alpine Jacket Vemdalen Insulated 25/26, skid- och snowboardjacka, herr",
+     "brand": "Stormberg",
+     "price": 299.0,
+     "regular": 499.0,
+     "link": "https://www.xxl.se/stormberg-alpine-jacket-vemdalen-insulated-25-26-skid-och-snowboardjacka-herr-morkbla/p/1231051_1_Style",
+     "store": "XXL",
+     "off": 40
+    },
+    {
      "name": "Helly Hansen Swift Team Jacket, skidjacka, herr",
      "brand": "Helly Hansen",
      "price": 1139.0,
@@ -134,40 +143,18 @@
      "off": 40
     },
     {
-     "name": "Oakley Range RC Jacket 2.0 25/26, skid- och snowboardjacka, herr",
-     "brand": "Oakley",
+     "name": "Helly Hansen CARV LIFALOFT 2.0 JACKET 25/26, skidjacka, herr",
+     "brand": "Helly Hansen",
      "price": 1289.0,
-     "regular": 1849.0,
-     "link": "https://www.xxl.se/oakley-range-rc-jacket-2-0-25-26-skid-och-snowboardjacka-herr-gron/p/1241672_1_Style",
+     "regular": 2149.0,
+     "link": "https://www.xxl.se/helly-hansen-carv-lifaloft-2-0-jacket-25-26-skidjacka-herr-bla/p/1241705_1_Style",
      "store": "XXL",
-     "off": 30
-    },
-    {
-     "name": "Tenson Teton Ski Jacket 25/26, skidjacka, herr",
-     "brand": "Tenson",
-     "price": 1349.0,
-     "regular": 1889.0,
-     "link": "https://www.xxl.se/tenson-teton-ski-jacket-25-26-skidjacka-herr-gra/p/1242256_1_Style",
-     "store": "XXL",
-     "off": 29
+     "off": 40
     }
    ]
   }
  ],
  "days": {
-  "2026-12-11": {
-   "url": "https://temadagar.se/11-december/",
-   "items": [
-    {
-     "name": "Internationella dagen för världens berg",
-     "link": "https://temadagar.se/internationella-dagen-for-varldens-berg/"
-    },
-    {
-     "name": "Tangons dag",
-     "link": "https://temadagar.se/tangons-dag/"
-    }
-   ]
-  },
   "2026-12-12": {
    "url": "https://temadagar.se/12-december/",
    "items": [
@@ -186,6 +173,19 @@
     {
      "name": "Skiftnyckelns dag",
      "link": "https://temadagar.se/skiftnyckelns-dag/"
+    }
+   ]
+  },
+  "2026-12-13": {
+   "url": "https://temadagar.se/13-december/",
+   "items": [
+    {
+     "name": "Luciadagen",
+     "link": "https://temadagar.se/luciadagen/"
+    },
+    {
+     "name": "Tredje advent",
+     "link": "https://temadagar.se/tredje-advent/"
     }
    ]
   }
