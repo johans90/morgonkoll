@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-12T01:52:45.047290+00:00",
+ "updated": "2026-12-12T16:49:22.143446+00:00",
  "news": [
   {
-   "title": "Politikreportern efter Buschs Säpokritik: ”Bägaren rann över”",
-   "link": "https://www.svt.se/nyheter/inrikes/politikreportern-efter-buschs-sapokritik-bagaren-rann-over"
+   "title": "Sebastian Samuelsson utbuad av franska supportrarna",
+   "link": "https://www.svt.se/sport/skidskytte/sebastian-samuelsson-utbuad-av-franska-supportrarna"
   },
   {
-   "title": "Väcker uppmärksamhet i Härnösand: Dansstudent lever som en snigel",
-   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/vacker-uppmarksamhet-i-harnosand-dansstudent-lever-som-en-snigel"
+   "title": "Pojke påkörd vid övergångsställe i Västerås – förd till sjukhus",
+   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/barn-pakort-vid-overgangsstalle-i-vasteras-ford-till-sjukhus"
   },
   {
-   "title": "Så kan elpriset bli till jul: ”Förbi de dyraste tiderna”",
-   "link": "https://www.svt.se/nyheter/inrikes/sa-kan-elpriset-bli-till-jul-forbi-de-dyraste-tiderna"
+   "title": "Över 50 uppges döda i attack i Jemen",
+   "link": "https://www.svt.se/nyheter/utrikes/over-50-uppges-doda-i-attack-i-jemen"
   },
   {
-   "title": "Läkaren: Allvarliga fel med anteckningar i Cosmic – Sörmland drabbat",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/lakaren-allvarliga-fel-med-anteckningar-i-cosmic-sormland-drabbat"
+   "title": "Samuelsson på pallen i jaktstarten efter spurtrysare",
+   "link": "https://www.svt.se/sport/skidskytte/svenskarna-missade-pallen-i-jaktstarten-efter-spurtrysare"
   },
   {
-   "title": "Olof Mellberg tar över U21-landslaget",
-   "link": "https://www.svt.se/sport/fotboll/olof-mellberg-tar-over-u21-landslaget"
+   "title": "Trafikolycka på E4 norr om Umeå – vägen stängdes av",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/trafikolycka-pa-e4-norr-om-umea-vagen-avstangd"
   },
   {
-   "title": "Åklagarna yrkar på livstid för misstänkta grannmordet i Luleå",
-   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/aklagarna-yrkar-pa-livstid-for-misstankta-grannmordet-i-lulea"
+   "title": "Kvinna död efter smitningsolycka i Svedala",
+   "link": "https://www.svt.se/nyheter/lokalt/skane/kvinna-dod-efter-smitningsolycka-i-svedala"
   },
   {
-   "title": "Elräkningen blev en mardröm för tvåbarnsmamman Sofia",
-   "link": "https://www.svt.se/nyheter/lokalt/smaland/elrakningen-blev-en-mardrom-for-tvabarnsmamman-sofia"
+   "title": "Separatistledaren Carles Puigdemont tillbaka i Barcelona – efter nio år",
+   "link": "https://www.svt.se/nyheter/utrikes/separatistledaren-carles-puigdemont-tillbaka-i-barcelona-efter-nio-ar"
   },
   {
-   "title": "Dna-träff efter sju år – man döms för tre våldtäkter",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/dna-traff-efter-sju-ar-man-doms-for-tre-valdtakter"
+   "title": "Elvira Öberg stördes av publikens buanden: ”Blev distraherad”",
+   "link": "https://www.svt.se/sport/skidskytte/elvira-oberg-stordes-av-publikens-buanden-blev-distraherad"
   }
  ],
  "tech": {
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 243,
+   "checked": 238,
    "failed": [],
    "items": [
     {
@@ -125,15 +125,6 @@
      "off": 60
     },
     {
-     "name": "Stormberg Alpine Jacket Vemdalen Insulated 25/26, skid- och snowboardjacka, herr",
-     "brand": "Stormberg",
-     "price": 299.0,
-     "regular": 499.0,
-     "link": "https://www.xxl.se/stormberg-alpine-jacket-vemdalen-insulated-25-26-skid-och-snowboardjacka-herr-morkbla/p/1231051_1_Style",
-     "store": "XXL",
-     "off": 40
-    },
-    {
      "name": "Helly Hansen Swift Team Jacket, skidjacka, herr",
      "brand": "Helly Hansen",
      "price": 1139.0,
@@ -143,13 +134,22 @@
      "off": 40
     },
     {
-     "name": "Helly Hansen CARV LIFALOFT 2.0 JACKET 25/26, skidjacka, herr",
-     "brand": "Helly Hansen",
+     "name": "Oakley Range RC Jacket 2.0 25/26, skid- och snowboardjacka, herr",
+     "brand": "Oakley",
      "price": 1289.0,
-     "regular": 2149.0,
-     "link": "https://www.xxl.se/helly-hansen-carv-lifaloft-2-0-jacket-25-26-skidjacka-herr-bla/p/1241705_1_Style",
+     "regular": 1849.0,
+     "link": "https://www.xxl.se/oakley-range-rc-jacket-2-0-25-26-skid-och-snowboardjacka-herr-gron/p/1241672_1_Style",
      "store": "XXL",
-     "off": 40
+     "off": 30
+    },
+    {
+     "name": "Tenson Teton Ski Jacket 25/26, skidjacka, herr",
+     "brand": "Tenson",
+     "price": 1349.0,
+     "regular": 1889.0,
+     "link": "https://www.xxl.se/tenson-teton-ski-jacket-25-26-skidjacka-herr-gra/p/1242256_1_Style",
+     "store": "XXL",
+     "off": 29
     }
    ]
   }
