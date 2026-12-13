@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-13T06:50:23.022602+00:00",
+ "updated": "2026-12-13T22:46:56.264083+00:00",
  "news": [
   {
-   "title": "Två till sjukhus efter brand i Nävekvarn",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/tva-till-sjukhus-efter-brand-i-navekvarn"
+   "title": "Sämre influensavaccin än väntat oroar Folkhälsomyndigheten",
+   "link": "https://www.svt.se/nyheter/inrikes/samre-influensavaccin-an-vantat-oroar-folkhalsomyndigheten"
   },
   {
-   "title": "Mordförsök i Malmö",
-   "link": "https://www.svt.se/nyheter/lokalt/skane/mordforsok-i-malmo-p1a9ek"
+   "title": "Personbil körde in i mur i Ängelholm – man förd till sjukhus",
+   "link": "https://www.svt.se/nyheter/lokalt/skane/personbil-korde-in-i-mur-i-angelholm-man-ford-till-sjukhus"
   },
   {
-   "title": "Här gör William Nylander sitt första mål på 14 matcher",
-   "link": "https://www.svt.se/sport/ishockey/har-gor-william-nylander-sitt-forsta-mal-pa-14-matcher"
+   "title": "NYT: Serbisk krigsmateriel har sålts vidare till Ukraina",
+   "link": "https://www.svt.se/nyheter/utrikes/nyt-serbisk-krigsmateriel-har-salts-vidare-till-ukraina"
   },
   {
-   "title": "Brändöns unga tog över stugan – skapade mötesplats",
-   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/brandons-unga-tog-over-stugan-skapade-motesplats"
+   "title": "Kraftig villabrand utanför Vetlanda",
+   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/kraftig-villabrand-utanfor-vetlanda"
   },
   {
-   "title": "Hälsocentralernas tips: Så får du snabbare kontakt med vården",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/halsocentralernas-tips-sa-far-du-snabbare-kontakt-med-varden"
+   "title": "Tre katter döda efter brand i Eslöv",
+   "link": "https://www.svt.se/nyheter/lokalt/skane/tre-katter-doda-efter-brand-i-eslov"
   },
   {
-   "title": "Framtiden byggd i pepparkaksdeg – 161 bidrag i årets tävling",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/framtiden-byggd-i-pepparkaksdeg-161-bidrag-i-arets-tavling"
+   "title": "Nya sjukdomsfall på SSAB – trots att arbetsplatsen är stängd",
+   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/nya-sjukdomsfall-pa-ssab-trots-att-arbetsplatsen-ar-stangd"
   },
   {
-   "title": "Alla turer i den dramatiska jaktstarten",
-   "link": "https://www.svt.se/sport/skidskytte/alla-turer-i-den-dramatiska-jaktstarten"
+   "title": "Stadsnära grönområde blev dyr logistikpark: ”Tragiskt”",
+   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/stadsnara-gronomrade-blev-dyr-logistikpark-tragiskt"
   },
   {
-   "title": "Experten om explosionen: ”Borde aldrig ha hänt”",
-   "link": "https://www.svt.se/nyheter/utrikes/experten-om-explosionen-borde-aldrig-ha-hant"
+   "title": "Knuffades ner på tunnelbanespåret – misstänkt gripen",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/knuffades-ner-pa-tunnelbanesparet-misstankt-gripen"
   }
  ],
  "tech": {
@@ -76,18 +76,9 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 235,
+   "checked": 236,
    "failed": [],
    "items": [
-    {
-     "name": "Craft Men's Adv Nordic Training Insulate Jacket Royal",
-     "brand": "Craft",
-     "price": 390.0,
-     "regular": 1300.0,
-     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/craft-adv-nordic-training-insulate-jacket-m-royal-FS562568",
-     "store": "Outnorth",
-     "off": 70
-    },
     {
      "name": "Bergans Unisex Stranda V2 Insulated Anorak Powder Pink",
      "brand": "Bergans",
@@ -125,11 +116,29 @@
      "off": 60
     },
     {
+     "name": "Craft Men's Adv Pursuit Thermal Jacket Black",
+     "brand": "Craft",
+     "price": 810.0,
+     "regular": 1800.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/craft-men-s-adv-pursuit-thermal-jacket-black-FS562689",
+     "store": "Outnorth",
+     "off": 55
+    },
+    {
      "name": "Helly Hansen Swift Team Jacket, skidjacka, herr",
      "brand": "Helly Hansen",
      "price": 1139.0,
      "regular": 1899.0,
      "link": "https://www.xxl.se/helly-hansen-swift-team-jacket-skidjacka-herr-bla/p/1241701_1_Style",
+     "store": "XXL",
+     "off": 40
+    },
+    {
+     "name": "Helly Hansen CARV LIFALOFT 2.0 JACKET 25/26, skidjacka, herr",
+     "brand": "Helly Hansen",
+     "price": 1289.0,
+     "regular": 2149.0,
+     "link": "https://www.xxl.se/helly-hansen-carv-lifaloft-2-0-jacket-25-26-skidjacka-herr-bla/p/1241705_1_Style",
      "store": "XXL",
      "off": 40
     },
@@ -141,15 +150,6 @@
      "link": "https://www.xxl.se/oakley-range-rc-jacket-2-0-25-26-skid-och-snowboardjacka-herr-gron/p/1241672_1_Style",
      "store": "XXL",
      "off": 30
-    },
-    {
-     "name": "Tenson Teton Ski Jacket 25/26, skidjacka, herr",
-     "brand": "Tenson",
-     "price": 1349.0,
-     "regular": 1889.0,
-     "link": "https://www.xxl.se/tenson-teton-ski-jacket-25-26-skidjacka-herr-gra/p/1242256_1_Style",
-     "store": "XXL",
-     "off": 29
     }
    ]
   }
