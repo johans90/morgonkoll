@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-12T16:49:22.143446+00:00",
+ "updated": "2026-12-13T06:50:23.022602+00:00",
  "news": [
   {
-   "title": "Sebastian Samuelsson utbuad av franska supportrarna",
-   "link": "https://www.svt.se/sport/skidskytte/sebastian-samuelsson-utbuad-av-franska-supportrarna"
+   "title": "Två till sjukhus efter brand i Nävekvarn",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/tva-till-sjukhus-efter-brand-i-navekvarn"
   },
   {
-   "title": "Pojke påkörd vid övergångsställe i Västerås – förd till sjukhus",
-   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/barn-pakort-vid-overgangsstalle-i-vasteras-ford-till-sjukhus"
+   "title": "Mordförsök i Malmö",
+   "link": "https://www.svt.se/nyheter/lokalt/skane/mordforsok-i-malmo-p1a9ek"
   },
   {
-   "title": "Över 50 uppges döda i attack i Jemen",
-   "link": "https://www.svt.se/nyheter/utrikes/over-50-uppges-doda-i-attack-i-jemen"
+   "title": "Här gör William Nylander sitt första mål på 14 matcher",
+   "link": "https://www.svt.se/sport/ishockey/har-gor-william-nylander-sitt-forsta-mal-pa-14-matcher"
   },
   {
-   "title": "Samuelsson på pallen i jaktstarten efter spurtrysare",
-   "link": "https://www.svt.se/sport/skidskytte/svenskarna-missade-pallen-i-jaktstarten-efter-spurtrysare"
+   "title": "Brändöns unga tog över stugan – skapade mötesplats",
+   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/brandons-unga-tog-over-stugan-skapade-motesplats"
   },
   {
-   "title": "Trafikolycka på E4 norr om Umeå – vägen stängdes av",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/trafikolycka-pa-e4-norr-om-umea-vagen-avstangd"
+   "title": "Hälsocentralernas tips: Så får du snabbare kontakt med vården",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/halsocentralernas-tips-sa-far-du-snabbare-kontakt-med-varden"
   },
   {
-   "title": "Kvinna död efter smitningsolycka i Svedala",
-   "link": "https://www.svt.se/nyheter/lokalt/skane/kvinna-dod-efter-smitningsolycka-i-svedala"
+   "title": "Framtiden byggd i pepparkaksdeg – 161 bidrag i årets tävling",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/framtiden-byggd-i-pepparkaksdeg-161-bidrag-i-arets-tavling"
   },
   {
-   "title": "Separatistledaren Carles Puigdemont tillbaka i Barcelona – efter nio år",
-   "link": "https://www.svt.se/nyheter/utrikes/separatistledaren-carles-puigdemont-tillbaka-i-barcelona-efter-nio-ar"
+   "title": "Alla turer i den dramatiska jaktstarten",
+   "link": "https://www.svt.se/sport/skidskytte/alla-turer-i-den-dramatiska-jaktstarten"
   },
   {
-   "title": "Elvira Öberg stördes av publikens buanden: ”Blev distraherad”",
-   "link": "https://www.svt.se/sport/skidskytte/elvira-oberg-stordes-av-publikens-buanden-blev-distraherad"
+   "title": "Experten om explosionen: ”Borde aldrig ha hänt”",
+   "link": "https://www.svt.se/nyheter/utrikes/experten-om-explosionen-borde-aldrig-ha-hant"
   }
  ],
  "tech": {
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 238,
+   "checked": 235,
    "failed": [],
    "items": [
     {
@@ -155,27 +155,6 @@
   }
  ],
  "days": {
-  "2026-12-12": {
-   "url": "https://temadagar.se/12-december/",
-   "items": [
-    {
-     "name": "Internationella dagen för neutralitet",
-     "link": "https://temadagar.se/internationella-dagen-for-neutralitet/"
-    },
-    {
-     "name": "Internationella dagen för universell sjukförsäkring för alla",
-     "link": "https://temadagar.se/internationella-dagen-for-universell-sjukforsakring-for-alla/"
-    },
-    {
-     "name": "Julstjärnans dag",
-     "link": "https://temadagar.se/julstjarnans-dag/"
-    },
-    {
-     "name": "Skiftnyckelns dag",
-     "link": "https://temadagar.se/skiftnyckelns-dag/"
-    }
-   ]
-  },
   "2026-12-13": {
    "url": "https://temadagar.se/13-december/",
    "items": [
@@ -186,6 +165,19 @@
     {
      "name": "Tredje advent",
      "link": "https://temadagar.se/tredje-advent/"
+    }
+   ]
+  },
+  "2026-12-14": {
+   "url": "https://temadagar.se/14-december/",
+   "items": [
+    {
+     "name": "Det hållbara entreprenörskapets dag",
+     "link": "https://temadagar.se/det-hallbara-entreprenorskapets-dag/"
+    },
+    {
+     "name": "Internationella ap-dagen",
+     "link": "https://temadagar.se/internationella-ap-dagen/"
     }
    ]
   }
