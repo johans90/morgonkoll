@@ -1,42 +1,46 @@
 {
- "updated": "2026-12-13T22:46:56.264083+00:00",
+ "updated": "2026-12-14T10:40:01.212607+00:00",
  "news": [
   {
-   "title": "Sämre influensavaccin än väntat oroar Folkhälsomyndigheten",
-   "link": "https://www.svt.se/nyheter/inrikes/samre-influensavaccin-an-vantat-oroar-folkhalsomyndigheten"
+   "title": "Vändningen: Carl-Johan de Geer får köpa tillbaka ”Skända flaggan”",
+   "link": "https://www.svt.se/kultur/vandningen-polisen-erbjuder-carl-johan-de-geer-kopa-tillbaka-sina-verk"
   },
   {
-   "title": "Personbil körde in i mur i Ängelholm – man förd till sjukhus",
-   "link": "https://www.svt.se/nyheter/lokalt/skane/personbil-korde-in-i-mur-i-angelholm-man-ford-till-sjukhus"
+   "title": "Misstänkt mordförsök på Ekerö – man greps i buskage",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/man-misstanks-for-mordforsok-pa-kvinna-greps-i-buskage"
   },
   {
-   "title": "NYT: Serbisk krigsmateriel har sålts vidare till Ukraina",
-   "link": "https://www.svt.se/nyheter/utrikes/nyt-serbisk-krigsmateriel-har-salts-vidare-till-ukraina"
+   "title": "SSU:s valanalys klar: S ”fegade ur” i valrörelsen",
+   "link": "https://www.svt.se/nyheter/inrikes/ssus-valanalys-klar-s-fegade-ur-i-valrorelsen"
   },
   {
-   "title": "Kraftig villabrand utanför Vetlanda",
-   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/kraftig-villabrand-utanfor-vetlanda"
+   "title": "Ukrainskt sjöfartsmuseum förstört efter rysk attack",
+   "link": "https://www.svt.se/kultur/sjofartsmuseum-forstort-efter-rysk-attack"
   },
   {
-   "title": "Tre katter döda efter brand i Eslöv",
-   "link": "https://www.svt.se/nyheter/lokalt/skane/tre-katter-doda-efter-brand-i-eslov"
+   "title": "81-åring döms för hets mot folkgrupp mot V-politikern Mohamed Nuur",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/85-aring-doms-for-hets-mot-folkgrupp-mot-v-politikern-mohamed-nuur"
   },
   {
-   "title": "Nya sjukdomsfall på SSAB – trots att arbetsplatsen är stängd",
-   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/nya-sjukdomsfall-pa-ssab-trots-att-arbetsplatsen-ar-stangd"
+   "title": "Fabrikens högste chef efter explosionerna: ”Redo att bära ansvaret”",
+   "link": "https://www.svt.se/nyheter/utrikes/fabrikens-hogste-chef-efter-explosionerna-redo-att-bara-ansvaret"
   },
   {
-   "title": "Stadsnära grönområde blev dyr logistikpark: ”Tragiskt”",
-   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/stadsnara-gronomrade-blev-dyr-logistikpark-tragiskt"
+   "title": "SMHI varnar för plötslig ishalka",
+   "link": "https://www.svt.se/nyheter/inrikes/smhi-varnar-for-plotslig-ishalka-twdldp"
   },
   {
-   "title": "Knuffades ner på tunnelbanespåret – misstänkt gripen",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/knuffades-ner-pa-tunnelbanesparet-misstankt-gripen"
+   "title": "”Planerad konfrontation” vid G20-mötet i Miami",
+   "link": "https://www.svt.se/nyheter/utrikes/planerad-konfrontation-vid-g20-motet-i-miami"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
+   {
+    "title": "Var finns karriärvägarna för it-proffs som inte vill bli chefer?",
+    "link": "https://computersweden.se/article/4259752/att-skapa-karriarvagar-for-it-proffs-som-inte-vill-bli-chefer.html"
+   },
    {
     "title": "Viskleken kring kryptering irriterar – men jobbet måste göras",
     "link": "https://computersweden.se/article/4259765/viskleken-kring-kryptering-irriterar-men-jobbet-maste-goras.html"
@@ -64,10 +68,6 @@
    {
     "title": "Meta lägger till stöd för fler företagstjänster i Muse",
     "link": "https://computersweden.se/article/4259723/meta-lagger-till-stod-for-fler-foretagstjanster-i-muse.html"
-   },
-   {
-    "title": "Sju sätt att få kontroll över AI-kostnaderna",
-    "link": "https://computersweden.se/article/4259059/sju-satt-att-fa-kontroll-over-ai-kostnaderna.html"
    }
   ]
  },
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 236,
+   "checked": 235,
    "failed": [],
    "items": [
     {
@@ -155,19 +155,6 @@
   }
  ],
  "days": {
-  "2026-12-13": {
-   "url": "https://temadagar.se/13-december/",
-   "items": [
-    {
-     "name": "Luciadagen",
-     "link": "https://temadagar.se/luciadagen/"
-    },
-    {
-     "name": "Tredje advent",
-     "link": "https://temadagar.se/tredje-advent/"
-    }
-   ]
-  },
   "2026-12-14": {
    "url": "https://temadagar.se/14-december/",
    "items": [
@@ -180,6 +167,10 @@
      "link": "https://temadagar.se/internationella-ap-dagen/"
     }
    ]
+  },
+  "2026-12-15": {
+   "url": "https://temadagar.se/15-december/",
+   "items": []
   }
  }
 }
