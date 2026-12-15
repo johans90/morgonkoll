@@ -1,82 +1,93 @@
 {
- "updated": "2026-12-14T10:40:01.212607+00:00",
+ "updated": "2026-12-15T08:33:22.130307+00:00",
  "news": [
   {
-   "title": "Vändningen: Carl-Johan de Geer får köpa tillbaka ”Skända flaggan”",
-   "link": "https://www.svt.se/kultur/vandningen-polisen-erbjuder-carl-johan-de-geer-kopa-tillbaka-sina-verk"
+   "title": "Lastbilsolycka i Näshulta – stopp i trafiken",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/lastbilsolycka-i-nashulta-stopp-i-trafiken"
   },
   {
-   "title": "Misstänkt mordförsök på Ekerö – man greps i buskage",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/man-misstanks-for-mordforsok-pa-kvinna-greps-i-buskage"
+   "title": "Här är årets vinterpratare i P1",
+   "link": "https://www.svt.se/kultur/har-ar-arets-vinterpratare-i-p1-z9ka7o"
   },
   {
-   "title": "SSU:s valanalys klar: S ”fegade ur” i valrörelsen",
-   "link": "https://www.svt.se/nyheter/inrikes/ssus-valanalys-klar-s-fegade-ur-i-valrorelsen"
+   "title": "SVT/Verian: Ny skräcksiffra för Centerpartiet",
+   "link": "https://www.svt.se/nyheter/inrikes/svtverian-ny-skracksiffra-for-centerpartiet"
   },
   {
-   "title": "Ukrainskt sjöfartsmuseum förstört efter rysk attack",
-   "link": "https://www.svt.se/kultur/sjofartsmuseum-forstort-efter-rysk-attack"
+   "title": "Vilhelm, 10, fick åka 13 mil för att dra ut tänder –  tandläkare i Tärnaby saknas",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/vilhelm-10-fick-aka-13-mil-for-att-dra-ut-tander-saknas-tandlakare-i-tarnaby"
   },
   {
-   "title": "81-åring döms för hets mot folkgrupp mot V-politikern Mohamed Nuur",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/85-aring-doms-for-hets-mot-folkgrupp-mot-v-politikern-mohamed-nuur"
+   "title": "På Åkraskolan bjuds föräldrar in att äta skollunch med sina barn",
+   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/foraldrar-i-sala-bjuds-in-att-ata-skollunch-med-sina-barn"
   },
   {
-   "title": "Fabrikens högste chef efter explosionerna: ”Redo att bära ansvaret”",
-   "link": "https://www.svt.se/nyheter/utrikes/fabrikens-hogste-chef-efter-explosionerna-redo-att-bara-ansvaret"
+   "title": "Lyckad polisjakt i Piteå efter brott i Finland – tre gripna",
+   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/lyckad-polisjakt-i-pitea-efter-brott-i-finland-tre-gripna"
   },
   {
-   "title": "SMHI varnar för plötslig ishalka",
-   "link": "https://www.svt.se/nyheter/inrikes/smhi-varnar-for-plotslig-ishalka-twdldp"
+   "title": "Hultqvist (S)lämnar: ”Släppa fram någon ny”",
+   "link": "https://www.svt.se/nyheter/inrikes/hultqvist-s-bor-gora-nagot-annat-eller-slappa-fram-nagon-ny"
   },
   {
-   "title": "”Planerad konfrontation” vid G20-mötet i Miami",
-   "link": "https://www.svt.se/nyheter/utrikes/planerad-konfrontation-vid-g20-motet-i-miami"
+   "title": "Clowner gav barn på flyktingboende i Västerås en paus från vardagen",
+   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/clowner-gav-barn-pa-flyktingboende-i-vasteras-en-paus-fran-vardagen"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
    {
-    "title": "Var finns karriärvägarna för it-proffs som inte vill bli chefer?",
-    "link": "https://computersweden.se/article/4259752/att-skapa-karriarvagar-for-it-proffs-som-inte-vill-bli-chefer.html"
+    "title": "Så säkrar du ditt wifi-nätverk mot AI-hoten",
+    "link": "https://computersweden.se/article/4260271/checklista-for-wi-fi-sakerhet-vad-du-bor-tanka-pa-vid-din-nasta-uppgradering.html"
    },
    {
-    "title": "Viskleken kring kryptering irriterar – men jobbet måste göras",
-    "link": "https://computersweden.se/article/4259765/viskleken-kring-kryptering-irriterar-men-jobbet-maste-goras.html"
+    "title": "Stort polistillslag mot Tieto-hackarna",
+    "link": "https://computersweden.se/article/4260454/stort-polistillslag-mot-tieto-hackarna.html"
    },
    {
-    "title": "EU vill förbjuda AI-agenter att sparka anställda",
-    "link": "https://computersweden.se/article/4259848/eu-vill-forbjuda-ai-agenter-att-sparka-anstallda.html"
+    "title": "Attackerande AI-agenter kan stoppas av – Tetris",
+    "link": "https://computersweden.se/article/4260415/attackerande-ai-agenter-kan-stoppas-av-tetris.html"
    },
    {
-    "title": "Världsfacket kräver hårdare AI-reglering",
-    "link": "https://computersweden.se/article/4259860/varldsfacket-kraver-hardare-ai-reglering.html"
+    "title": "Volkswagen ska börja utveckla egna systemkretsar",
+    "link": "https://computersweden.se/article/4260436/volkswagen-ska-borja-utveckla-egna-systemkretsar.html"
    },
    {
-    "title": "Anthropic skruvar upp risknivån för AI-katastrof",
-    "link": "https://computersweden.se/article/4259826/anthropic-skruvar-upp-risknivan-for-ai-katastrof.html"
+    "title": "AI har tredubblat Wikimedia Foundations hårdvarukostnader på ett år",
+    "link": "https://computersweden.se/article/4260448/ai-har-tredubblat-wikimedia-foundations-hardvarukostnader-pa-ett-ar.html"
    },
    {
-    "title": "Microsoft släpper akutfix för ny sårbarhet i IIS",
-    "link": "https://computersweden.se/article/4259688/microsoft-slapper-akutfix-for-ny-sarbarhet-i-iis.html"
+    "title": "Atlas Copco utsatt för cyberattack",
+    "link": "https://computersweden.se/article/4260303/atlas-copco-utsatt-for-cyberattack.html"
    },
    {
-    "title": "Information om 100 000 personer kan ha läckt ut i attackerna mot FBI",
-    "link": "https://computersweden.se/article/4259710/information-om-100-000-personer-kan-ha-lackt-ut-i-attackerna-mot-fbi.html"
+    "title": "2,1 miljoner mejladresser läckta efter attacken mot Bokus",
+    "link": "https://computersweden.se/article/4260316/21-miljoner-mejladresser-lackta-efter-attacken-mot-bokus.html"
    },
    {
-    "title": "Meta lägger till stöd för fler företagstjänster i Muse",
-    "link": "https://computersweden.se/article/4259723/meta-lagger-till-stod-for-fler-foretagstjanster-i-muse.html"
+    "title": "Open AI har släppt GPT-6.3 Astra",
+    "link": "https://computersweden.se/article/4260324/open-ai-har-slappt-gpt-6-3-astra.html"
    }
   ]
  },
- "warnings": [],
+ "warnings": [
+  {
+   "event": "Isbeläggning",
+   "level": "YELLOW",
+   "levelText": "Gul",
+   "area": "Östra Götaland och södra Svealand",
+   "what": "Plötslig ishalka",
+   "start": "2026-12-15T06:00:00.670Z",
+   "end": "2026-12-15T11:00:00.086Z",
+   "text": "Ett nederbördsområde passerar österut under tisdag morgon och förmiddag. Nederbörden kan börja som snö, men övergår ganska snabbt i regn samtidigt som temperaturen i både luften och vägytorna fortsatt ser ut att ligga kvar på minussidan. Det medför stor risk för ishalka som följd.  Från tisdag morgon risk för underkylt regn med stor risk för ishalka och trafikproblem som följd.  Kör försiktigt och"
+  }
+ ],
  "deals": [
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 235,
+   "checked": 234,
    "failed": [],
    "items": [
     {
@@ -134,15 +145,6 @@
      "off": 40
     },
     {
-     "name": "Helly Hansen CARV LIFALOFT 2.0 JACKET 25/26, skidjacka, herr",
-     "brand": "Helly Hansen",
-     "price": 1289.0,
-     "regular": 2149.0,
-     "link": "https://www.xxl.se/helly-hansen-carv-lifaloft-2-0-jacket-25-26-skidjacka-herr-bla/p/1241705_1_Style",
-     "store": "XXL",
-     "off": 40
-    },
-    {
      "name": "Oakley Range RC Jacket 2.0 25/26, skid- och snowboardjacka, herr",
      "brand": "Oakley",
      "price": 1289.0,
@@ -150,26 +152,26 @@
      "link": "https://www.xxl.se/oakley-range-rc-jacket-2-0-25-26-skid-och-snowboardjacka-herr-gron/p/1241672_1_Style",
      "store": "XXL",
      "off": 30
+    },
+    {
+     "name": "Tenson Teton Ski Jacket 25/26, skidjacka, herr",
+     "brand": "Tenson",
+     "price": 1349.0,
+     "regular": 1889.0,
+     "link": "https://www.xxl.se/tenson-teton-ski-jacket-25-26-skidjacka-herr-gra/p/1242256_1_Style",
+     "store": "XXL",
+     "off": 29
     }
    ]
   }
  ],
  "days": {
-  "2026-12-14": {
-   "url": "https://temadagar.se/14-december/",
-   "items": [
-    {
-     "name": "Det hållbara entreprenörskapets dag",
-     "link": "https://temadagar.se/det-hallbara-entreprenorskapets-dag/"
-    },
-    {
-     "name": "Internationella ap-dagen",
-     "link": "https://temadagar.se/internationella-ap-dagen/"
-    }
-   ]
-  },
   "2026-12-15": {
    "url": "https://temadagar.se/15-december/",
+   "items": []
+  },
+  "2026-12-16": {
+   "url": "https://temadagar.se/16-december/",
    "items": []
   }
  }
