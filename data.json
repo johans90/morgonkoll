@@ -1,88 +1,77 @@
 {
- "updated": "2026-12-16T03:55:43.591687+00:00",
+ "updated": "2026-12-16T15:18:39.070671+00:00",
  "news": [
   {
-   "title": "Man död efter tvärbaneolycka i Stockholm",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/person-pakord-av-tvarbanan-i-stockholm"
+   "title": "EU och Indien har skrivit på frihandelsavtal",
+   "link": "https://www.svt.se/nyheter/utrikes/eu-och-indien-har-skrivit-pa-frihandelsavtal"
   },
   {
-   "title": "Fackliga debattören: Börja samarbeta med SD i sakfrågor",
-   "link": "https://www.svt.se/nyheter/inrikes/fackliga-debattoren-borja-samarbeta-med-sd-i-sakfragor"
+   "title": "Kränkte apotekare med slöja – tingsrätten friar 80-årig kvinna",
+   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/krankte-apotekare-med-sloja-tingsratten-friar-80-arig-kvinna"
   },
   {
-   "title": "Sverige ute ur handbolls-EM efter kryss mot Frankrike",
-   "link": "https://www.svt.se/sport/handboll/sverige-ute-ur-handbolls-em-efter-kryss-mot-frankrike"
+   "title": "Lycksele kommun räddar djurparken – skjuter till en miljon kronor",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/lycksele-kommun-raddar-djurparken-skjuter-till-en-miljon-kronor"
   },
   {
-   "title": "Singelolycka stoppade trafiken på E20 utanför Eskilstuna",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/totalstopp-pa-e20-utanfor-eskilstuna"
+   "title": "Fylleresan med taxi slutade med ett besök i rätten och en saftig nota",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/fylleresan-med-taxi-slutade-med-ett-besok-i-ratten-och-en-saftig-nota"
   },
   {
-   "title": "Nu startar vinterns lavinprognoser – första lavinen har redan gått i Hemavan",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/nu-startar-vinterns-lavinprognoser-forsta-lavinen-har-redan-gatt-i-hemavan"
+   "title": "Dottern vittnade om hedersvåld – utsattes igen",
+   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/dottern-vittnade-om-hedersvald-utsattes-igen"
   },
   {
-   "title": "”Svagt opinionsstöd kan vara räddningen för partiledningen i C”",
-   "link": "https://www.svt.se/nyheter/inrikes/svagt-opinionsstod-kan-vara-raddningen-for-partiledningen-i-c"
+   "title": "Sexövergrepp på LSS-boende utreds – Luleå kommun hemlighöll vittne",
+   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/sexovergrepp-pa-lss-boende-utreds-lulea-kommun-hemligholl-vittne"
   },
   {
-   "title": "Bosnier välkomnar SD-förslag om minnesmärke i Norrköping",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/bosnier-valkomnar-sd-forslag-om-minnesmarke-i-norrkoping"
+   "title": "Partitoppens råd till S: Ryck SD-plåstret snabbt",
+   "link": "https://www.svt.se/nyheter/inrikes/partitoppens-rad-till-s-ryck-sd-plastret-snabbt"
   },
   {
-   "title": "Han tog sig in hos Ebba Busch: ”Har inte något att komma med”",
-   "link": "https://www.svt.se/nyheter/inrikes/han-tog-sig-in-hos-ebba-busch-har-inte-nagot-att-komma-med"
+   "title": "Ungt par från Örnsköldsvik häktat på Cypern – misstänks för planlagda kontraktsmord",
+   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/ungt-par-fran-ornskoldsvik-haktat-pa-cypern-misstanks-for-planlagda-kontraktsmord"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
    {
+    "title": "Minnespriserna förväntas sjunka från 2028",
+    "link": "https://computersweden.se/article/4261791/minnespriserna-forvantas-sjunka-fran-2028.html"
+   },
+   {
+    "title": "EU vill säkra sällsynta jordartsmetaller från miljoner gamla mobiler",
+    "link": "https://computersweden.se/article/4261724/eu-vill-sakra-sallsynta-jordartsmetaller-fran-miljoner-gamla-mobiler.html"
+   },
+   {
+    "title": "Microsoft Copilot uppges nu ha över 80 miljoner användare varje vecka",
+    "link": "https://computersweden.se/article/4261767/microsoft-copilot-uppges-nu-ha-over-80-miljoner-anvandare-varje-vecka.html"
+   },
+   {
+    "title": "Kraftig ökning av dataintrång under hösten",
+    "link": "https://computersweden.se/article/4261627/kraftig-okning-av-dataintrang-under-hosten.html"
+   },
+   {
+    "title": "Alla sydkoreaner får tillgång till gratis AI-tjänst",
+    "link": "https://computersweden.se/article/4261636/alla-sydkoreaner-far-tillgang-till-gratis-ai-tjanst.html"
+   },
+   {
+    "title": "Google släpper musikmodellen Lyria 4",
+    "link": "https://computersweden.se/article/4261656/google-slapper-musikmodellen-lyria-4.html"
+   },
+   {
+    "title": "Molnbaserade LLM:er har blivit en basvara",
+    "link": "https://computersweden.se/article/4260843/molnbaserade-stora-sprakmodeller-blir-en-standardvara.html"
+   },
+   {
     "title": "Optimism kring jobben i svenska it-branschen inför 2027",
     "link": "https://computersweden.se/article/4260972/optimism-kring-jobben-i-svenska-it-branschen-infor-2027.html"
-   },
-   {
-    "title": "Världsledare varnar: AI-katastrof kan vara veckor bort",
-    "link": "https://computersweden.se/article/4261000/varldsledare-varnar-ai-katastrof-kan-vara-veckor-bort.html"
-   },
-   {
-    "title": "Teslas system för förarassistans får godkänt i hela EU",
-    "link": "https://computersweden.se/article/4261016/teslas-system-for-forarassistans-far-godkant-i-hela-eu.html"
-   },
-   {
-    "title": "Apple skjuter upp kontroversiella AI-funktioner",
-    "link": "https://computersweden.se/article/4260895/apple-skjuter-upp-kontroversiella-ai-funktioner.html"
-   },
-   {
-    "title": "Open AI lanserar Skydive – styr datorn med rösten",
-    "link": "https://computersweden.se/article/4260907/open-ai-lanserar-skydive-styr-datorn-med-rosten.html"
-   },
-   {
-    "title": "Nu kan Claude skapa widgetar till mobilen",
-    "link": "https://computersweden.se/article/4260914/nu-kan-claude-skapa-widgetar-till-mobilen.html"
-   },
-   {
-    "title": "Så säkrar du ditt wifi-nätverk mot AI-hoten",
-    "link": "https://computersweden.se/article/4260271/checklista-for-wi-fi-sakerhet-vad-du-bor-tanka-pa-vid-din-nasta-uppgradering.html"
-   },
-   {
-    "title": "Stort polistillslag mot Tieto-hackarna",
-    "link": "https://computersweden.se/article/4260454/stort-polistillslag-mot-tieto-hackarna.html"
    }
   ]
  },
- "warnings": [
-  {
-   "event": "Isbeläggning",
-   "level": "YELLOW",
-   "levelText": "Gul",
-   "area": "Norra Uppsala län, stora delar av Gävleborgs län samt södra Västernorrlands län",
-   "what": "Plötslig ishalka",
-   "start": "2026-12-16T05:00:00.282Z",
-   "end": "2026-12-16T12:00:00.627Z",
-   "text": "Under onsdagen rör sig ett regnområde in över mellersta Sverige som under dagen sprider sig österut och norrut. Regnet väntas falla på vägar som håller minusgrader, med risk för isbildning och plötslig halka som följd. Även inslag av underkylt regn kan förekomma. I södra delen av varningen väntas yttemperaturen efterhand stiga till plus.  Under onsdagen regn eller underkylt regn som kan ge ishalka"
-  }
- ],
+ "warnings": [],
  "deals": [
   {
    "name": "Skidjacka herr",
@@ -145,15 +134,6 @@
      "off": 40
     },
     {
-     "name": "Helly Hansen CARV LIFALOFT 2.0 JACKET 25/26, skidjacka, herr",
-     "brand": "Helly Hansen",
-     "price": 1289.0,
-     "regular": 2149.0,
-     "link": "https://www.xxl.se/helly-hansen-carv-lifaloft-2-0-jacket-25-26-skidjacka-herr-bla/p/1241705_1_Style",
-     "store": "XXL",
-     "off": 40
-    },
-    {
      "name": "Oakley Range RC Jacket 2.0 25/26, skid- och snowboardjacka, herr",
      "brand": "Oakley",
      "price": 1289.0,
@@ -161,6 +141,15 @@
      "link": "https://www.xxl.se/oakley-range-rc-jacket-2-0-25-26-skid-och-snowboardjacka-herr-gron/p/1241672_1_Style",
      "store": "XXL",
      "off": 30
+    },
+    {
+     "name": "Tenson Teton Ski Jacket 25/26, skidjacka, herr",
+     "brand": "Tenson",
+     "price": 1349.0,
+     "regular": 1889.0,
+     "link": "https://www.xxl.se/tenson-teton-ski-jacket-25-26-skidjacka-herr-gra/p/1242256_1_Style",
+     "store": "XXL",
+     "off": 29
     }
    ]
   }
