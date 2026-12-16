@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-16T15:18:39.070671+00:00",
+ "updated": "2026-12-16T22:45:22.050723+00:00",
  "news": [
   {
-   "title": "EU och Indien har skrivit på frihandelsavtal",
-   "link": "https://www.svt.se/nyheter/utrikes/eu-och-indien-har-skrivit-pa-frihandelsavtal"
+   "title": "Väst sätter sitt hopp till Indien i AI-racet",
+   "link": "https://www.svt.se/nyheter/utrikes/vast-satter-sitt-hopp-till-indien-i-ai-racet"
   },
   {
-   "title": "Kränkte apotekare med slöja – tingsrätten friar 80-årig kvinna",
-   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/krankte-apotekare-med-sloja-tingsratten-friar-80-arig-kvinna"
+   "title": "Truls Möregårdh vann i Eskilstuna – dagar efter stortävlingen i Hongkong",
+   "link": "https://www.svt.se/sport/bordtennis/truls-moregardh-vann-i-eskilstuna-dagar-efter-stortavlingen-i-hongkong"
   },
   {
-   "title": "Lycksele kommun räddar djurparken – skjuter till en miljon kronor",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/lycksele-kommun-raddar-djurparken-skjuter-till-en-miljon-kronor"
+   "title": "Viktor Gyökeres vinner Guldbollen 2026",
+   "link": "https://www.svt.se/sport/fotboll/viktor-gyokeres-vinner-guldbollen-2026"
   },
   {
-   "title": "Fylleresan med taxi slutade med ett besök i rätten och en saftig nota",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/fylleresan-med-taxi-slutade-med-ett-besok-i-ratten-och-en-saftig-nota"
+   "title": "Influensa och covid ökar – två sjukhus i stabsläge",
+   "link": "https://www.svt.se/nyheter/inrikes/influensa-och-covid-okar-tva-sjukhus-i-stabslage"
   },
   {
-   "title": "Dottern vittnade om hedersvåld – utsattes igen",
-   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/dottern-vittnade-om-hedersvald-utsattes-igen"
+   "title": "Cristiano Ronaldo tvåmålsskytt – närmar sig mäktiga milstolpen",
+   "link": "https://www.svt.se/sport/fotboll/cristiano-ronaldo-tvamalsskytt-narmar-sig-maktiga-milstolpen"
   },
   {
-   "title": "Sexövergrepp på LSS-boende utreds – Luleå kommun hemlighöll vittne",
-   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/sexovergrepp-pa-lss-boende-utreds-lulea-kommun-hemligholl-vittne"
+   "title": "Majoritet i riksdagen vill sänka elskatten – SD vill ”gå hela vägen”",
+   "link": "https://www.svt.se/nyheter/inrikes/majoritet-i-riksdagen-vill-sanka-elskatten-sd-vill-ga-hela-vagen"
   },
   {
-   "title": "Partitoppens råd till S: Ryck SD-plåstret snabbt",
-   "link": "https://www.svt.se/nyheter/inrikes/partitoppens-rad-till-s-ryck-sd-plastret-snabbt"
+   "title": "SVT-tomten tog julklappstempen i Södertälje: ”Vill ha allt, allt!”",
+   "link": "https://www.svt.se/nyheter/lokalt/sodertalje/svt-tomten-tog-julklappstempen-i-sodertalje-vill-ha-allt-allt"
   },
   {
-   "title": "Ungt par från Örnsköldsvik häktat på Cypern – misstänks för planlagda kontraktsmord",
-   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/ungt-par-fran-ornskoldsvik-haktat-pa-cypern-misstanks-for-planlagda-kontraktsmord"
+   "title": "”The mother of all deals förväntas dubbla EU:s export till Indien”",
+   "link": "https://www.svt.se/nyheter/utrikes/the-mother-of-all-deals-forvantas-dubbla-eus-export-till-indien"
   }
  ],
  "tech": {
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 233,
+   "checked": 235,
    "failed": [],
    "items": [
     {
