@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:45:22.050723+00:00",
+ "updated": "2026-12-17T03:12:12.574643+00:00",
  "news": [
   {
    "title": "Väst sätter sitt hopp till Indien i AI-racet",
@@ -76,18 +76,9 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 235,
+   "checked": 234,
    "failed": [],
    "items": [
-    {
-     "name": "Rip Curl Men's Anti-Series Notch 10K/10K Jacket Deep Cactus",
-     "brand": "Rip Curl",
-     "price": 910.0,
-     "regular": 2599.0,
-     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/rip-curl-men-s-anti-series-notch-10k-10k-jacket-deep-cactus-FS648081",
-     "store": "Outnorth",
-     "off": 65
-    },
     {
      "name": "Rip Curl Men's Primative 10k/10k Jacket Camo",
      "brand": "Rip Curl",
@@ -125,6 +116,15 @@
      "off": 55
     },
     {
+     "name": "Rip Curl Men's Primative 10k/10k Jacket Picante",
+     "brand": "Rip Curl",
+     "price": 1260.0,
+     "regular": 2799.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/men-s-primative-10k-10k-jacket-159304-FS485975",
+     "store": "Outnorth",
+     "off": 55
+    },
+    {
      "name": "Helly Hansen Swift Team Jacket, skidjacka, herr",
      "brand": "Helly Hansen",
      "price": 1139.0,
@@ -155,16 +155,29 @@
   }
  ],
  "days": {
-  "2026-12-16": {
-   "url": "https://temadagar.se/16-december/",
-   "items": []
-  },
   "2026-12-17": {
    "url": "https://temadagar.se/17-december/",
    "items": [
     {
      "name": "Internationella dagen för avskaffandet av våld mot sexarbetare",
      "link": "https://temadagar.se/internationella-dagen-for-avskaffandet-av-vald-mot-sexarbetare/"
+    }
+   ]
+  },
+  "2026-12-18": {
+   "url": "https://temadagar.se/18-december/",
+   "items": [
+    {
+     "name": "Internationella migrationsdagen",
+     "link": "https://temadagar.se/internationella-migrationsdagen/"
+    },
+    {
+     "name": "Jultröjans dag",
+     "link": "https://temadagar.se/jultrojans-dag/"
+    },
+    {
+     "name": "Kakans dag",
+     "link": "https://temadagar.se/kakans-dag/"
     }
    ]
   }
