@@ -1,42 +1,66 @@
 {
- "updated": "2026-12-17T10:29:16.955718+00:00",
+ "updated": "2026-12-17T16:54:01.923728+00:00",
  "news": [
   {
-   "title": "SVT i Hormuzsundet: ”Man är på helspänn”",
-   "link": "https://www.svt.se/nyheter/utrikes/svt-i-hormuzsundet-man-ar-pa-helspann"
+   "title": "14-åring kan få fängelse efter förskolebrand i Gnesta",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/14-aring-kan-fa-fangelse-efter-forskolebrand-i-gnesta"
   },
   {
-   "title": "Efter campusbussolyckan – chauffören frias",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/efter-campusbussolyckan-foraren-frias"
+   "title": "Uppgifter om gravida läckta – drabbade informeras inte",
+   "link": "https://www.svt.se/nyheter/inrikes/uppgifter-om-gravida-lackta-drabbade-informeras-inte"
   },
   {
-   "title": "I dag faller hovrättens dom efter dödandet av vajor i Kullaskogen",
-   "link": "https://www.svt.se/nyheter/sapmi/i-dag-faller-hovrattens-dom-efter-dodandet-av-vajor-i-kullaskogen"
+   "title": "Två tjejer i Umeå frias för ”Katten i hatten”-hot",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/tva-tjejer-i-umea-frias-for-katten-i-hatten-hot"
   },
   {
-   "title": "33 energibolag i södra Sverige i gemensamt elprisupprop",
-   "link": "https://www.svt.se/nyheter/lokalt/skane/33-energibolag-i-sodra-sverige-i-gemensamt-elprisupprop"
+   "title": "Kraftig ökning av influensa i Östersund – avloppsprover avslöjar smittläget",
+   "link": "https://www.svt.se/nyheter/lokalt/jamtland/kraftig-okning-av-influensa-i-ostersund-avloppsprover-avslojar-smittlaget"
   },
   {
-   "title": "Fågelinfluensa på stor gård utanför Vadstena – 165 000 höns måste avlivas",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/fagelinfluensa-konstaterad-pa-gard-utanfor-vadstena"
+   "title": "Uppgifter: Nebels raderade filer kan ge svar om motiv",
+   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/uppgifter-nebels-raderade-filer-kan-ge-svar-om-motiv"
   },
   {
-   "title": "Sex personer frihetsberövade efter mordförsök och människorov",
-   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/sex-personer-frihetsberovade-efter-mordforsok-och-manniskorov"
+   "title": "Tog gevär till vallokal i Krokom – döms till dagsböter",
+   "link": "https://www.svt.se/nyheter/lokalt/jamtland/tog-gevar-till-vallokal-i-krokom-doms-till-dagsboter"
   },
   {
-   "title": "Styckad manskropp i Malmö identifierad efter 23 år",
-   "link": "https://www.svt.se/nyheter/lokalt/skane/styckad-manskropp-identifierad-efter-23-ar"
+   "title": "Vilma Andersson ska genomgå ny rättspsykiatrisk utredning",
+   "link": "https://www.svt.se/nyheter/inrikes/vilma-andersson-ska-genomga-ny-rattspsykiatrisk-utredning"
   },
   {
-   "title": "Lastbil har vält utanför gruva i Skellefteå – drivmedel läcker",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/lastbil-har-valt-utanfor-gruva-i-skelleftea-drivmedel-lacker"
+   "title": "Polisen varnar för kryptorån – 60-tal gripna",
+   "link": "https://www.svt.se/nyheter/inrikes/polisen-varnar-for-kryptoran-60-tal-gripna"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
+   {
+    "title": "Microsoft varnar för pågående attacker mot Windows-servrar",
+    "link": "https://computersweden.se/article/4262561/microsoft-varnar-for-pagaende-attacker-mot-windows-servrar.html"
+   },
+   {
+    "title": "Slutskrollat – EU ger Tiktok 22 miljarder i böter",
+    "link": "https://computersweden.se/article/4262537/slutskrollat-eu-ger-tiktok-22-miljarder-i-boter.html"
+   },
+   {
+    "title": "Ryssland försöker kapa finska Signal-konton",
+    "link": "https://computersweden.se/article/4262589/ryssland-forsoker-kapa-finska-signal-konton.html"
+   },
+   {
+    "title": "IMY vill se förbud mot smarta glasögon",
+    "link": "https://computersweden.se/article/4262392/imy-vill-se-forbud-mot-smarta-glasogon.html"
+   },
+   {
+    "title": "Uppgifter om 200 000 Coop-kunder kan ha läckt ut",
+    "link": "https://computersweden.se/article/4262406/uppgifter-om-200-000-coop-kunder-kan-ha-lackt-ut.html"
+   },
+   {
+    "title": "Google släpper Gemini Titanium – AI-modell för cybersäkerhet",
+    "link": "https://computersweden.se/article/4262419/google-slapper-gemini-titanium-ai-modell-for-cybersakerhet.html"
+   },
    {
     "title": "It-chefer: Skippa AI-kontextlagret på egen risk",
     "link": "https://computersweden.se/article/4261602/it-chefer-att-hoppa-over-ai-kontextlagret-sker-pa-egen-risk.html"
@@ -44,30 +68,6 @@
    {
     "title": "Minnespriserna förväntas sjunka från 2028",
     "link": "https://computersweden.se/article/4261791/minnespriserna-forvantas-sjunka-fran-2028.html"
-   },
-   {
-    "title": "EU vill säkra sällsynta jordartsmetaller från miljoner gamla mobiler",
-    "link": "https://computersweden.se/article/4261724/eu-vill-sakra-sallsynta-jordartsmetaller-fran-miljoner-gamla-mobiler.html"
-   },
-   {
-    "title": "Microsoft Copilot uppges nu ha över 80 miljoner användare varje vecka",
-    "link": "https://computersweden.se/article/4261767/microsoft-copilot-uppges-nu-ha-over-80-miljoner-anvandare-varje-vecka.html"
-   },
-   {
-    "title": "Kraftig ökning av dataintrång under hösten",
-    "link": "https://computersweden.se/article/4261627/kraftig-okning-av-dataintrang-under-hosten.html"
-   },
-   {
-    "title": "Alla sydkoreaner får tillgång till gratis AI-tjänst",
-    "link": "https://computersweden.se/article/4261636/alla-sydkoreaner-far-tillgang-till-gratis-ai-tjanst.html"
-   },
-   {
-    "title": "Google släpper musikmodellen Lyria 4",
-    "link": "https://computersweden.se/article/4261656/google-slapper-musikmodellen-lyria-4.html"
-   },
-   {
-    "title": "Molnbaserade LLM:er har blivit en basvara",
-    "link": "https://computersweden.se/article/4260843/molnbaserade-stora-sprakmodeller-blir-en-standardvara.html"
    }
   ]
  },
@@ -76,24 +76,24 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 233,
+   "checked": 232,
    "failed": [],
    "items": [
+    {
+     "name": "Rip Curl Men's Primative 10k/10k Jacket Camo",
+     "brand": "Rip Curl",
+     "price": 840.0,
+     "regular": 2799.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/men-s-primative-10k-10k-jacket-159304-FS648072",
+     "store": "Outnorth",
+     "off": 70
+    },
     {
      "name": "Rip Curl Men's Anti-Series Notch 10K/10K Jacket Black",
      "brand": "Rip Curl",
      "price": 910.0,
      "regular": 2599.0,
      "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/anti-series-notch-10k-10k-jkt-193878-FS616581",
-     "store": "Outnorth",
-     "off": 65
-    },
-    {
-     "name": "Rip Curl Men's Primative 10k/10k Jacket Camo",
-     "brand": "Rip Curl",
-     "price": 980.0,
-     "regular": 2799.0,
-     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/men-s-primative-10k-10k-jacket-159304-FS648072",
      "store": "Outnorth",
      "off": 65
     },
@@ -125,15 +125,6 @@
      "off": 55
     },
     {
-     "name": "Helly Hansen Swift Team Jacket, skidjacka, herr",
-     "brand": "Helly Hansen",
-     "price": 1139.0,
-     "regular": 1899.0,
-     "link": "https://www.xxl.se/helly-hansen-swift-team-jacket-skidjacka-herr-bla/p/1241701_1_Style",
-     "store": "XXL",
-     "off": 40
-    },
-    {
      "name": "Oakley Range RC Jacket 2.0 25/26, skid- och snowboardjacka, herr",
      "brand": "Oakley",
      "price": 1289.0,
@@ -148,6 +139,15 @@
      "price": 1349.0,
      "regular": 1889.0,
      "link": "https://www.xxl.se/tenson-teton-ski-jacket-25-26-skidjacka-herr-gra/p/1242256_1_Style",
+     "store": "XXL",
+     "off": 29
+    },
+    {
+     "name": "Oakley TNP TBT INSULATED JKT, skid- och snowboardjacka, herr",
+     "brand": "Oakley",
+     "price": 1599.0,
+     "regular": 2249.0,
+     "link": "https://www.xxl.se/oakley-tnp-tbt-insulated-jkt-skid-och-snowboardjacka-herr-svart/p/1238180_1_Style",
      "store": "XXL",
      "off": 29
     }
