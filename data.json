@@ -1,42 +1,46 @@
 {
- "updated": "2026-12-17T03:12:12.574643+00:00",
+ "updated": "2026-12-17T10:29:16.955718+00:00",
  "news": [
   {
-   "title": "Väst sätter sitt hopp till Indien i AI-racet",
-   "link": "https://www.svt.se/nyheter/utrikes/vast-satter-sitt-hopp-till-indien-i-ai-racet"
+   "title": "SVT i Hormuzsundet: ”Man är på helspänn”",
+   "link": "https://www.svt.se/nyheter/utrikes/svt-i-hormuzsundet-man-ar-pa-helspann"
   },
   {
-   "title": "Truls Möregårdh vann i Eskilstuna – dagar efter stortävlingen i Hongkong",
-   "link": "https://www.svt.se/sport/bordtennis/truls-moregardh-vann-i-eskilstuna-dagar-efter-stortavlingen-i-hongkong"
+   "title": "Efter campusbussolyckan – chauffören frias",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/efter-campusbussolyckan-foraren-frias"
   },
   {
-   "title": "Viktor Gyökeres vinner Guldbollen 2026",
-   "link": "https://www.svt.se/sport/fotboll/viktor-gyokeres-vinner-guldbollen-2026"
+   "title": "I dag faller hovrättens dom efter dödandet av vajor i Kullaskogen",
+   "link": "https://www.svt.se/nyheter/sapmi/i-dag-faller-hovrattens-dom-efter-dodandet-av-vajor-i-kullaskogen"
   },
   {
-   "title": "Influensa och covid ökar – två sjukhus i stabsläge",
-   "link": "https://www.svt.se/nyheter/inrikes/influensa-och-covid-okar-tva-sjukhus-i-stabslage"
+   "title": "33 energibolag i södra Sverige i gemensamt elprisupprop",
+   "link": "https://www.svt.se/nyheter/lokalt/skane/33-energibolag-i-sodra-sverige-i-gemensamt-elprisupprop"
   },
   {
-   "title": "Cristiano Ronaldo tvåmålsskytt – närmar sig mäktiga milstolpen",
-   "link": "https://www.svt.se/sport/fotboll/cristiano-ronaldo-tvamalsskytt-narmar-sig-maktiga-milstolpen"
+   "title": "Fågelinfluensa på stor gård utanför Vadstena – 165 000 höns måste avlivas",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/fagelinfluensa-konstaterad-pa-gard-utanfor-vadstena"
   },
   {
-   "title": "Majoritet i riksdagen vill sänka elskatten – SD vill ”gå hela vägen”",
-   "link": "https://www.svt.se/nyheter/inrikes/majoritet-i-riksdagen-vill-sanka-elskatten-sd-vill-ga-hela-vagen"
+   "title": "Sex personer frihetsberövade efter mordförsök och människorov",
+   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/sex-personer-frihetsberovade-efter-mordforsok-och-manniskorov"
   },
   {
-   "title": "SVT-tomten tog julklappstempen i Södertälje: ”Vill ha allt, allt!”",
-   "link": "https://www.svt.se/nyheter/lokalt/sodertalje/svt-tomten-tog-julklappstempen-i-sodertalje-vill-ha-allt-allt"
+   "title": "Styckad manskropp i Malmö identifierad efter 23 år",
+   "link": "https://www.svt.se/nyheter/lokalt/skane/styckad-manskropp-identifierad-efter-23-ar"
   },
   {
-   "title": "”The mother of all deals förväntas dubbla EU:s export till Indien”",
-   "link": "https://www.svt.se/nyheter/utrikes/the-mother-of-all-deals-forvantas-dubbla-eus-export-till-indien"
+   "title": "Lastbil har vält utanför gruva i Skellefteå – drivmedel läcker",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/lastbil-har-valt-utanfor-gruva-i-skelleftea-drivmedel-lacker"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
+   {
+    "title": "It-chefer: Skippa AI-kontextlagret på egen risk",
+    "link": "https://computersweden.se/article/4261602/it-chefer-att-hoppa-over-ai-kontextlagret-sker-pa-egen-risk.html"
+   },
    {
     "title": "Minnespriserna förväntas sjunka från 2028",
     "link": "https://computersweden.se/article/4261791/minnespriserna-forvantas-sjunka-fran-2028.html"
@@ -64,10 +68,6 @@
    {
     "title": "Molnbaserade LLM:er har blivit en basvara",
     "link": "https://computersweden.se/article/4260843/molnbaserade-stora-sprakmodeller-blir-en-standardvara.html"
-   },
-   {
-    "title": "Optimism kring jobben i svenska it-branschen inför 2027",
-    "link": "https://computersweden.se/article/4260972/optimism-kring-jobben-i-svenska-it-branschen-infor-2027.html"
    }
   ]
  },
@@ -76,9 +76,18 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 234,
+   "checked": 233,
    "failed": [],
    "items": [
+    {
+     "name": "Rip Curl Men's Anti-Series Notch 10K/10K Jacket Black",
+     "brand": "Rip Curl",
+     "price": 910.0,
+     "regular": 2599.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/anti-series-notch-10k-10k-jkt-193878-FS616581",
+     "store": "Outnorth",
+     "off": 65
+    },
     {
      "name": "Rip Curl Men's Primative 10k/10k Jacket Camo",
      "brand": "Rip Curl",
@@ -87,15 +96,6 @@
      "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/men-s-primative-10k-10k-jacket-159304-FS648072",
      "store": "Outnorth",
      "off": 65
-    },
-    {
-     "name": "Rip Curl Men's Anti-Series Notch 10K/10K Jacket Black",
-     "brand": "Rip Curl",
-     "price": 1040.0,
-     "regular": 2599.0,
-     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/anti-series-notch-10k-10k-jkt-193878-FS616581",
-     "store": "Outnorth",
-     "off": 60
     },
     {
      "name": "Craft Men's Adv Pursuit Thermal Jacket Black",
