@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-17T16:54:01.923728+00:00",
+ "updated": "2026-12-17T21:10:09.215621+00:00",
  "news": [
+  {
+   "title": "Man skadad av vasst tillhygge i Västervik",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/man-skadad-av-vasst-tillhygge-i-vastervik"
+  },
+  {
+   "title": "Brand i industribyggnad i Linköping",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/brand-i-industribyggnad-i-linkoping"
+  },
+  {
+   "title": "”De har lagt ut mycket sjöminor här i Hormuzsundet”",
+   "link": "https://www.svt.se/nyheter/utrikes/de-har-lagt-ut-mycket-sjominor-har-i-hormuzsundet"
+  },
+  {
+   "title": "Felicia Schröder vinner Diamantbollen 2026",
+   "link": "https://www.svt.se/sport/fotboll/felicia-schroder-vinner-diamantbollen-2026"
+  },
+  {
+   "title": "Brevet från danska EU-kommissionären som regeringen lutar sig emot",
+   "link": "https://www.svt.se/nyheter/inrikes/brevet-fran-danska-eu-kommissionaren-som-regeringen-lutar-sig-emot"
+  },
+  {
+   "title": "Allra-grundare döms till fängelse på nytt",
+   "link": "https://www.svt.se/nyheter/inrikes/allra-grundare-doms-till-fangelse-pa-nytt"
+  },
+  {
+   "title": "Ryska svaret mot Europa: ”Förrädiskt”",
+   "link": "https://www.svt.se/sport/artikel/ryska-svaret-mot-europa-forradiskt"
+  },
   {
    "title": "14-åring kan få fängelse efter förskolebrand i Gnesta",
    "link": "https://www.svt.se/nyheter/lokalt/sormland/14-aring-kan-fa-fangelse-efter-forskolebrand-i-gnesta"
-  },
-  {
-   "title": "Uppgifter om gravida läckta – drabbade informeras inte",
-   "link": "https://www.svt.se/nyheter/inrikes/uppgifter-om-gravida-lackta-drabbade-informeras-inte"
-  },
-  {
-   "title": "Två tjejer i Umeå frias för ”Katten i hatten”-hot",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/tva-tjejer-i-umea-frias-for-katten-i-hatten-hot"
-  },
-  {
-   "title": "Kraftig ökning av influensa i Östersund – avloppsprover avslöjar smittläget",
-   "link": "https://www.svt.se/nyheter/lokalt/jamtland/kraftig-okning-av-influensa-i-ostersund-avloppsprover-avslojar-smittlaget"
-  },
-  {
-   "title": "Uppgifter: Nebels raderade filer kan ge svar om motiv",
-   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/uppgifter-nebels-raderade-filer-kan-ge-svar-om-motiv"
-  },
-  {
-   "title": "Tog gevär till vallokal i Krokom – döms till dagsböter",
-   "link": "https://www.svt.se/nyheter/lokalt/jamtland/tog-gevar-till-vallokal-i-krokom-doms-till-dagsboter"
-  },
-  {
-   "title": "Vilma Andersson ska genomgå ny rättspsykiatrisk utredning",
-   "link": "https://www.svt.se/nyheter/inrikes/vilma-andersson-ska-genomga-ny-rattspsykiatrisk-utredning"
-  },
-  {
-   "title": "Polisen varnar för kryptorån – 60-tal gripna",
-   "link": "https://www.svt.se/nyheter/inrikes/polisen-varnar-for-kryptoran-60-tal-gripna"
   }
  ],
  "tech": {
@@ -157,29 +157,11 @@
  "days": {
   "2026-12-17": {
    "url": "https://temadagar.se/17-december/",
-   "items": [
-    {
-     "name": "Internationella dagen för avskaffandet av våld mot sexarbetare",
-     "link": "https://temadagar.se/internationella-dagen-for-avskaffandet-av-vald-mot-sexarbetare/"
-    }
-   ]
+   "items": []
   },
   "2026-12-18": {
    "url": "https://temadagar.se/18-december/",
-   "items": [
-    {
-     "name": "Internationella migrationsdagen",
-     "link": "https://temadagar.se/internationella-migrationsdagen/"
-    },
-    {
-     "name": "Jultröjans dag",
-     "link": "https://temadagar.se/jultrojans-dag/"
-    },
-    {
-     "name": "Kakans dag",
-     "link": "https://temadagar.se/kakans-dag/"
-    }
-   ]
+   "items": []
   }
  }
 }
