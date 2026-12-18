@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-17T21:10:09.215621+00:00",
+ "updated": "2026-12-18T00:58:40.774095+00:00",
  "news": [
+  {
+   "title": "Expertens hyllning: ”Säsongens vackraste”",
+   "link": "https://www.svt.se/sport/ishockey/expertens-hyllning-sasongens-vackraste"
+  },
   {
    "title": "Man skadad av vasst tillhygge i Västervik",
    "link": "https://www.svt.se/nyheter/lokalt/smaland/man-skadad-av-vasst-tillhygge-i-vastervik"
@@ -28,10 +32,6 @@
   {
    "title": "Ryska svaret mot Europa: ”Förrädiskt”",
    "link": "https://www.svt.se/sport/artikel/ryska-svaret-mot-europa-forradiskt"
-  },
-  {
-   "title": "14-åring kan få fängelse efter förskolebrand i Gnesta",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/14-aring-kan-fa-fangelse-efter-forskolebrand-i-gnesta"
   }
  ],
  "tech": {
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 232,
+   "checked": 231,
    "failed": [],
    "items": [
     {
@@ -155,12 +155,25 @@
   }
  ],
  "days": {
-  "2026-12-17": {
-   "url": "https://temadagar.se/17-december/",
-   "items": []
-  },
   "2026-12-18": {
    "url": "https://temadagar.se/18-december/",
+   "items": [
+    {
+     "name": "Internationella migrationsdagen",
+     "link": "https://temadagar.se/internationella-migrationsdagen/"
+    },
+    {
+     "name": "Jultröjans dag",
+     "link": "https://temadagar.se/jultrojans-dag/"
+    },
+    {
+     "name": "Kakans dag",
+     "link": "https://temadagar.se/kakans-dag/"
+    }
+   ]
+  },
+  "2026-12-19": {
+   "url": "https://temadagar.se/19-december/",
    "items": []
   }
  }
