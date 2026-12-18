@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-18T18:21:48.599720+00:00",
+ "updated": "2026-12-18T22:24:15.225461+00:00",
  "news": [
+  {
+   "title": "Luigi Mangione döms för mord på vd i New York",
+   "link": "https://www.svt.se/nyheter/utrikes/luigi-mangione-doms-for-mordet-pa-vd-i-new-york"
+  },
+  {
+   "title": "Marcus vann udda maratonutmaningen – inne på Ikea",
+   "link": "https://www.svt.se/nyheter/lokalt/vast/marcus-vann-udda-maratonutmaningen-inne-pa-ikea"
+  },
+  {
+   "title": "Ukraina, Iran, Gaza: AI ökar tempot i krig",
+   "link": "https://www.svt.se/nyheter/utrikes/ukraina-iran-gaza-ai-okar-tempot-i-krig"
+  },
   {
    "title": "SVT:s ekonomireporter om Stegra: ”Tyder på viss desperation”",
    "link": "https://www.svt.se/nyheter/inrikes/svts-ekonomireporter-om-stegra-tyder-pa-viss-desperation"
@@ -20,18 +32,6 @@
   {
    "title": "Larmet från akuten på Sös: ”Vi kan inte springa längre”",
    "link": "https://www.svt.se/nyheter/lokalt/stockholm/larmet-fran-akuten-pa-sos-vi-kan-inte-springa-langre"
-  },
-  {
-   "title": "Tidigare C-ledaren Annie Lööf opererad för bröstcancer",
-   "link": "https://www.svt.se/nyheter/inrikes/tidigare-c-ledaren-annie-loof-opererad-for-brostcancer"
-  },
-  {
-   "title": "Missbruket höll på att ta skateboardåkningen från Jouni",
-   "link": "https://www.svt.se/nyheter/uutiset/svenska/missbruket-holl-pa-att-ta-skateboardakningen-fran-jouni"
-  },
-  {
-   "title": "Styret i Värmland pressar regeringen om höga elpriser",
-   "link": "https://www.svt.se/nyheter/lokalt/varmland/styret-i-varmland-pressar-regeringen-om-hoga-elpriser"
   }
  ],
  "tech": {
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 229,
+   "checked": 230,
    "failed": [],
    "items": [
     {
