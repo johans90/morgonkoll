@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-18T13:18:27.282529+00:00",
+ "updated": "2026-12-18T18:21:48.599720+00:00",
  "news": [
   {
-   "title": "Liam Nebel häktas misstänkt för terroristbrott",
-   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/liam-nebel-haktas-misstankt-for-terroristbrott"
+   "title": "SVT:s ekonomireporter om Stegra: ”Tyder på viss desperation”",
+   "link": "https://www.svt.se/nyheter/inrikes/svts-ekonomireporter-om-stegra-tyder-pa-viss-desperation"
   },
   {
-   "title": "Man styrde tonåringar till sprängdåd i Linköping – döms till fängelse",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/man-styrde-tonaringar-till-sprangdad-i-linkoping-doms-till-fangelse"
+   "title": "Elskatten sänktes med 20 procent – därför ligger den på samma summa",
+   "link": "https://www.svt.se/nyheter/inrikes/elskatten-sanktes-med-20-procent-darfor-ligger-den-pa-samma-summa"
   },
   {
-   "title": "Maria spändes fast under vården – vill ha 2,5 miljoner i skadestånd från Region Kalmar",
-   "link": "https://www.svt.se/nyheter/lokalt/smaland/maria-spandes-fast-under-varden-vill-ha-25-miljoner-i-skadestand-fran-region-kalmar"
+   "title": "Vårdanställda i Sveg om krav på kortad arbetstid: Viktigaste frågan",
+   "link": "https://www.svt.se/nyheter/lokalt/jamtland/vardanstallda-i-sveg-om-krav-pa-kortad-arbetstid-viktigaste-fragan"
   },
   {
-   "title": "Brasilien beställer ytterligare 16 Gripen-plan",
-   "link": "https://www.svt.se/nyheter/utrikes/brasilien-bestaller-16-gripen-plan"
+   "title": "Efterrätten för äldre dras in i Eksjö: ”Det är bedrövligt”",
+   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/efterratten-for-aldre-dras-in-i-eksjo-det-ar-bedrovligt"
   },
   {
-   "title": "Rekordmånga smällare smugglas in i Sverige",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/rekordmanga-smallare-smugglas-in-i-sverige"
+   "title": "Larmet från akuten på Sös: ”Vi kan inte springa längre”",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/larmet-fran-akuten-pa-sos-vi-kan-inte-springa-langre"
   },
   {
-   "title": "Kiruna sjukhus upp i stabsläge – influensan ökar",
-   "link": "https://www.svt.se/nyheter/sapmi/kiruna-sjukhus-upp-i-stabslage-influensan-okar"
+   "title": "Tidigare C-ledaren Annie Lööf opererad för bröstcancer",
+   "link": "https://www.svt.se/nyheter/inrikes/tidigare-c-ledaren-annie-loof-opererad-for-brostcancer"
   },
   {
-   "title": "Uppgifter: Staten på väg in som storägare i Stegra",
-   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/uppgifter-staten-pa-vag-in-som-storagare-i-stegra"
+   "title": "Missbruket höll på att ta skateboardåkningen från Jouni",
+   "link": "https://www.svt.se/nyheter/uutiset/svenska/missbruket-holl-pa-att-ta-skateboardakningen-fran-jouni"
   },
   {
-   "title": "Man döms för mångmiljonbedrägerier",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/man-doms-for-mangmiljonbedragerier"
+   "title": "Styret i Värmland pressar regeringen om höga elpriser",
+   "link": "https://www.svt.se/nyheter/lokalt/varmland/styret-i-varmland-pressar-regeringen-om-hoga-elpriser"
   }
  ],
  "tech": {
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 228,
+   "checked": 229,
    "failed": [],
    "items": [
     {
