@@ -1,42 +1,46 @@
 {
- "updated": "2026-12-18T00:58:40.774095+00:00",
+ "updated": "2026-12-18T06:29:25.374795+00:00",
  "news": [
   {
-   "title": "Expertens hyllning: ”Säsongens vackraste”",
-   "link": "https://www.svt.se/sport/ishockey/expertens-hyllning-sasongens-vackraste"
+   "title": "Timberlake: Utsattes för övergrepp som barn",
+   "link": "https://www.svt.se/kultur/timberlake-utsattes-for-overgrepp-som-barn"
   },
   {
-   "title": "Man skadad av vasst tillhygge i Västervik",
-   "link": "https://www.svt.se/nyheter/lokalt/smaland/man-skadad-av-vasst-tillhygge-i-vastervik"
+   "title": "Intensivt arbete för att rädda  Arena Grosvad: ”Går att återställa”",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/intensivt-arbete-for-att-radda-arena-grosvad-forvanad"
   },
   {
-   "title": "Brand i industribyggnad i Linköping",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/brand-i-industribyggnad-i-linkoping"
+   "title": "Kodgänget stoppar cyberattacker – från vardagsrummet: ”Vi jobbar dygnet runt”",
+   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/de-stoppar-cyberattacker-fran-vardagsrummet-vi-jobbar-dygnet-runt"
   },
   {
-   "title": "”De har lagt ut mycket sjöminor här i Hormuzsundet”",
-   "link": "https://www.svt.se/nyheter/utrikes/de-har-lagt-ut-mycket-sjominor-har-i-hormuzsundet"
+   "title": "Kommun-vd i Oskarshamn drack alkohol på arbetstid – godkändes av styrelsen",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/kommun-vd-i-oskarshamn-drack-alkohol-pa-arbetstid-godkandes-av-styrelsen"
   },
   {
-   "title": "Felicia Schröder vinner Diamantbollen 2026",
-   "link": "https://www.svt.se/sport/fotboll/felicia-schroder-vinner-diamantbollen-2026"
+   "title": "Inbrottsvåg i Södertälje – Cayssar kom hem till ”kaos”",
+   "link": "https://www.svt.se/nyheter/lokalt/sodertalje/inbrottsvag-i-sodertalje-cayssar-kom-hem-till-kaos"
   },
   {
-   "title": "Brevet från danska EU-kommissionären som regeringen lutar sig emot",
-   "link": "https://www.svt.se/nyheter/inrikes/brevet-fran-danska-eu-kommissionaren-som-regeringen-lutar-sig-emot"
+   "title": "Tillbakablick: Tio år sedan Anna Holmlunds förödande krasch",
+   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/tillbakablick-tio-ar-sedan-anna-holmlunds-forodande-krasch"
   },
   {
-   "title": "Allra-grundare döms till fängelse på nytt",
-   "link": "https://www.svt.se/nyheter/inrikes/allra-grundare-doms-till-fangelse-pa-nytt"
+   "title": "Polisens dörrknackning ska få fler att anmäla våld i Jämtland",
+   "link": "https://www.svt.se/nyheter/lokalt/jamtland/polisens-dorrknackning-ska-fa-fler-att-anmala-vald-i-jamtland"
   },
   {
-   "title": "Ryska svaret mot Europa: ”Förrädiskt”",
-   "link": "https://www.svt.se/sport/artikel/ryska-svaret-mot-europa-forradiskt"
+   "title": "Allt färre får vård i tid i Västerbotten – läkare pekar ut Cosmic",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/allt-farre-far-vard-i-tid-i-vasterbotten-lakare-pekar-ut-cosmic"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
+   {
+    "title": "7 sätt att hitta affärsnytta i AI-projekt",
+    "link": "https://computersweden.se/article/4262359/7-satt-att-omvandla-ai-utforskningar-till-vardefulla-tjanster.html"
+   },
    {
     "title": "Microsoft varnar för pågående attacker mot Windows-servrar",
     "link": "https://computersweden.se/article/4262561/microsoft-varnar-for-pagaende-attacker-mot-windows-servrar.html"
@@ -64,10 +68,6 @@
    {
     "title": "It-chefer: Skippa AI-kontextlagret på egen risk",
     "link": "https://computersweden.se/article/4261602/it-chefer-att-hoppa-over-ai-kontextlagret-sker-pa-egen-risk.html"
-   },
-   {
-    "title": "Minnespriserna förväntas sjunka från 2028",
-    "link": "https://computersweden.se/article/4261791/minnespriserna-forvantas-sjunka-fran-2028.html"
    }
   ]
  },
