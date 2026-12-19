@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-19T18:19:40.189213+00:00",
+ "updated": "2026-12-19T21:39:03.817218+00:00",
  "news": [
+  {
+   "title": "Fullt utvecklad lägenhetsbrand i centrala Halmstad",
+   "link": "https://www.svt.se/nyheter/lokalt/halland/fullt-utvecklad-lagenhetsbrand-i-centrala-halmstad"
+  },
   {
    "title": "Stigande dödstal efter haveri nära Lampedusa",
    "link": "https://www.svt.se/nyheter/utrikes/stigande-dodstal-efter-haveri-nara-lampedusa"
@@ -28,10 +32,6 @@
   {
    "title": "Här gör målvakten Maxime Dupé säsongens (?) märkligaste  självmål",
    "link": "https://www.svt.se/sport/fotboll/har-gor-malvakten-maxime-dupe-sasongens-markligaste-sjalvmal"
-  },
-  {
-   "title": "Jesper Bratt om munskadan: ”Soppor och smoothies”",
-   "link": "https://www.svt.se/sport/ishockey/jesper-bratt-om-munskadan-soppor-och-smoothies"
   }
  ],
  "tech": {
