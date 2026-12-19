@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-19T01:38:54.739299+00:00",
+ "updated": "2026-12-19T07:47:37.487447+00:00",
  "news": [
   {
-   "title": "Luigi Mangione döms för mord på vd i New York",
+   "title": "Jesper Bratt om munskadan: ”Soppor och smoothies”",
+   "link": "https://www.svt.se/sport/ishockey/jesper-bratt-om-munskadan-soppor-och-smoothies"
+  },
+  {
+   "title": "Vittnesmål: Casinodaddy lurar sin publik – spelar för låtsaspengar",
+   "link": "https://www.svt.se/kultur/vittnesmal-casinodaddy-lurar-sin-publik-spelar-for-latsaspengar"
+  },
+  {
+   "title": "Ricky, 37, jobbade vid SSAB – har besvär ett halvår senare",
+   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/har-fatt-pausa-mitt-liv-ricky-37-har-kvar-besvar-efter-ssab-bygget"
+  },
+  {
+   "title": "Här är Sveriges minsta (?) lysande adventsljusstake",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/har-ar-sveriges-minsta-lysande-adventsljusstake"
+  },
+  {
+   "title": "Sällsynt mygga hittad på Gotland – första exemplaret i Sverige",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/sallsynt-mygga-hittad-pa-gotland-forsta-exemplaret-i-sverige"
+  },
+  {
+   "title": "NBA-stjärnans bror om flytten – till Köping Stars",
+   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/nba-stjarnans-bror-om-flytten-till-koping-stars"
+  },
+  {
+   "title": "Per, 37, dog – fick ingen vård trots upprepade larm",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/per-37-dog-fick-ingen-vardhjalp-trots-upprepade-larm"
+  },
+  {
+   "title": "Luigi Mangione döms efter mord på vd i New York",
    "link": "https://www.svt.se/nyheter/utrikes/luigi-mangione-doms-for-mordet-pa-vd-i-new-york"
-  },
-  {
-   "title": "Marcus vann udda maratonutmaningen – inne på Ikea",
-   "link": "https://www.svt.se/nyheter/lokalt/vast/marcus-vann-udda-maratonutmaningen-inne-pa-ikea"
-  },
-  {
-   "title": "Ukraina, Iran, Gaza: AI ökar tempot i krig",
-   "link": "https://www.svt.se/nyheter/utrikes/ukraina-iran-gaza-ai-okar-tempot-i-krig"
-  },
-  {
-   "title": "SVT:s ekonomireporter om Stegra: ”Tyder på viss desperation”",
-   "link": "https://www.svt.se/nyheter/inrikes/svts-ekonomireporter-om-stegra-tyder-pa-viss-desperation"
-  },
-  {
-   "title": "Elskatten sänktes med 20 procent – därför ligger den på samma summa",
-   "link": "https://www.svt.se/nyheter/inrikes/elskatten-sanktes-med-20-procent-darfor-ligger-den-pa-samma-summa"
-  },
-  {
-   "title": "Vårdanställda i Sveg om krav på kortad arbetstid: Viktigaste frågan",
-   "link": "https://www.svt.se/nyheter/lokalt/jamtland/vardanstallda-i-sveg-om-krav-pa-kortad-arbetstid-viktigaste-fragan"
-  },
-  {
-   "title": "Efterrätten för äldre dras in i Eksjö: ”Det är bedrövligt”",
-   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/efterratten-for-aldre-dras-in-i-eksjo-det-ar-bedrovligt"
-  },
-  {
-   "title": "Larmet från akuten på Sös: ”Vi kan inte springa längre”",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/larmet-fran-akuten-pa-sos-vi-kan-inte-springa-langre"
   }
  ],
  "tech": {
