@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-19T07:47:37.487447+00:00",
+ "updated": "2026-12-19T14:02:55.981996+00:00",
  "news": [
+  {
+   "title": "Stigande dödstal efter haveri nära Lampedusa",
+   "link": "https://www.svt.se/nyheter/utrikes/stigande-dodstal-efter-haveri-nara-lampedusa"
+  },
+  {
+   "title": "Polisen varnar personer på läckta kryptolistor",
+   "link": "https://www.svt.se/nyheter/inrikes/polisen-varnar-personer-pa-lackta-kryptolistor"
+  },
+  {
+   "title": "Tränaren José Riveiro lämnar AIK: ”Framfört önskemål om att lämna”",
+   "link": "https://www.svt.se/sport/fotboll/jose-riveiro-lamnar-aik"
+  },
+  {
+   "title": "Tonåring släppts fri – begärdes häktad efter skjutning i Sätra",
+   "link": "https://www.svt.se/nyheter/lokalt/gavleborg/ytterligare-en-tonaring-begars-haktad-efter-skjutning-i-satra"
+  },
+  {
+   "title": "Uppmaningen till skåningarna inför jul: ”Spara på dricksvattnet”",
+   "link": "https://www.svt.se/nyheter/lokalt/skane/uppmaningen-till-skaningarna-infor-jul-spara-pa-dricksvattnet"
+  },
+  {
+   "title": "Kvinna misstänks ha trakasserat sina grannar i Vilhelmina: ”Skräckfilm”",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/kvinna-misstanks-ha-trakasserat-sina-grannar-i-vilhelmina-skrackfilm"
+  },
+  {
+   "title": "Här gör målvakten Maxime Dupé säsongens (?) märkligaste  självmål",
+   "link": "https://www.svt.se/sport/fotboll/har-gor-malvakten-maxime-dupe-sasongens-markligaste-sjalvmal"
+  },
   {
    "title": "Jesper Bratt om munskadan: ”Soppor och smoothies”",
    "link": "https://www.svt.se/sport/ishockey/jesper-bratt-om-munskadan-soppor-och-smoothies"
-  },
-  {
-   "title": "Vittnesmål: Casinodaddy lurar sin publik – spelar för låtsaspengar",
-   "link": "https://www.svt.se/kultur/vittnesmal-casinodaddy-lurar-sin-publik-spelar-for-latsaspengar"
-  },
-  {
-   "title": "Ricky, 37, jobbade vid SSAB – har besvär ett halvår senare",
-   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/har-fatt-pausa-mitt-liv-ricky-37-har-kvar-besvar-efter-ssab-bygget"
-  },
-  {
-   "title": "Här är Sveriges minsta (?) lysande adventsljusstake",
-   "link": "https://www.svt.se/nyheter/lokalt/smaland/har-ar-sveriges-minsta-lysande-adventsljusstake"
-  },
-  {
-   "title": "Sällsynt mygga hittad på Gotland – första exemplaret i Sverige",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/sallsynt-mygga-hittad-pa-gotland-forsta-exemplaret-i-sverige"
-  },
-  {
-   "title": "NBA-stjärnans bror om flytten – till Köping Stars",
-   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/nba-stjarnans-bror-om-flytten-till-koping-stars"
-  },
-  {
-   "title": "Per, 37, dog – fick ingen vård trots upprepade larm",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/per-37-dog-fick-ingen-vardhjalp-trots-upprepade-larm"
-  },
-  {
-   "title": "Luigi Mangione döms efter mord på vd i New York",
-   "link": "https://www.svt.se/nyheter/utrikes/luigi-mangione-doms-for-mordet-pa-vd-i-new-york"
   }
  ],
  "tech": {
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 230,
+   "checked": 229,
    "failed": [],
    "items": [
     {
@@ -125,15 +125,6 @@
      "off": 50
     },
     {
-     "name": "Helly Hansen Swift Team Jacket, skidjacka, herr",
-     "brand": "Helly Hansen",
-     "price": 1139.0,
-     "regular": 1899.0,
-     "link": "https://www.xxl.se/helly-hansen-swift-team-jacket-skidjacka-herr-bla/p/1241701_1_Style",
-     "store": "XXL",
-     "off": 40
-    },
-    {
      "name": "Oakley Range RC Jacket 2.0 25/26, skid- och snowboardjacka, herr",
      "brand": "Oakley",
      "price": 1289.0,
@@ -148,6 +139,15 @@
      "price": 1349.0,
      "regular": 1889.0,
      "link": "https://www.xxl.se/tenson-teton-ski-jacket-25-26-skidjacka-herr-gra/p/1242256_1_Style",
+     "store": "XXL",
+     "off": 29
+    },
+    {
+     "name": "Oakley TNP TBT INSULATED JKT, skid- och snowboardjacka, herr",
+     "brand": "Oakley",
+     "price": 1599.0,
+     "regular": 2249.0,
+     "link": "https://www.xxl.se/oakley-tnp-tbt-insulated-jkt-skid-och-snowboardjacka-herr-svart/p/1238180_1_Style",
      "store": "XXL",
      "off": 29
     }
