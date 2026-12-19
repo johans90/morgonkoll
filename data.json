@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:02:55.981996+00:00",
+ "updated": "2026-12-19T18:19:40.189213+00:00",
  "news": [
   {
    "title": "Stigande dödstal efter haveri nära Lampedusa",
@@ -14,7 +14,7 @@
    "link": "https://www.svt.se/sport/fotboll/jose-riveiro-lamnar-aik"
   },
   {
-   "title": "Tonåring släppts fri – begärdes häktad efter skjutning i Sätra",
+   "title": "Tonåring frisläppt – begärdes häktad efter skjutning i Sätra",
    "link": "https://www.svt.se/nyheter/lokalt/gavleborg/ytterligare-en-tonaring-begars-haktad-efter-skjutning-i-satra"
   },
   {
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 229,
+   "checked": 228,
    "failed": [],
    "items": [
     {
