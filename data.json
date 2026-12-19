@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:24:15.225461+00:00",
+ "updated": "2026-12-19T01:38:54.739299+00:00",
  "news": [
   {
    "title": "Luigi Mangione döms för mord på vd i New York",
@@ -155,26 +155,22 @@
   }
  ],
  "days": {
-  "2026-12-18": {
-   "url": "https://temadagar.se/18-december/",
-   "items": [
-    {
-     "name": "Internationella migrationsdagen",
-     "link": "https://temadagar.se/internationella-migrationsdagen/"
-    },
-    {
-     "name": "Jultröjans dag",
-     "link": "https://temadagar.se/jultrojans-dag/"
-    },
-    {
-     "name": "Kakans dag",
-     "link": "https://temadagar.se/kakans-dag/"
-    }
-   ]
-  },
   "2026-12-19": {
    "url": "https://temadagar.se/19-december/",
    "items": []
+  },
+  "2026-12-20": {
+   "url": "https://temadagar.se/20-december/",
+   "items": [
+    {
+     "name": "Fjärde advent",
+     "link": "https://temadagar.se/fjarde-advent/"
+    },
+    {
+     "name": "Internationella mänskliga solidaritetens dag",
+     "link": "https://temadagar.se/internationella-manskliga-solidaritetens-dag/"
+    }
+   ]
   }
  }
 }
