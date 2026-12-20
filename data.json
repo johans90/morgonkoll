@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-20T12:49:46.879346+00:00",
+ "updated": "2026-12-20T17:42:17.378660+00:00",
  "news": [
+  {
+   "title": "Norge missar EM-medalj – efter nytt jättedrama",
+   "link": "https://www.svt.se/sport/handboll/norge-missar-em-medalj-efter-nytt-jattedrama"
+  },
   {
    "title": "”Pappa finns kvar här”  – dödade musikerns son fortsätter att spela på operan",
    "link": "https://www.svt.se/nyheter/utrikes/pappa-finns-kvar-har-dodade-musikerns-son-fortsatter-att-spela-pa-operan"
@@ -28,10 +32,6 @@
   {
    "title": "Avföring i kläder och brister i omvårdnad på LSS-boende i Söderhamn",
    "link": "https://www.svt.se/nyheter/lokalt/gavleborg/avforing-i-klader-och-brister-i-omvardnad-pa-lss-boende-i-soderhamn"
-  },
-  {
-   "title": "Pether släckte adventsbrand i Umeå – upptäckte grannarnas kvarglömda ljus",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/pether-slackte-adventsbrand-i-umea-upptackte-grannarnas-kvarglomda-ljus"
   }
  ],
  "tech": {
@@ -157,11 +157,37 @@
  "days": {
   "2026-12-20": {
    "url": "https://temadagar.se/20-december/",
-   "items": []
+   "items": [
+    {
+     "name": "Fjärde advent",
+     "link": "https://temadagar.se/fjarde-advent/"
+    },
+    {
+     "name": "Internationella mänskliga solidaritetens dag",
+     "link": "https://temadagar.se/internationella-manskliga-solidaritetens-dag/"
+    }
+   ]
   },
   "2026-12-21": {
    "url": "https://temadagar.se/21-december/",
-   "items": []
+   "items": [
+    {
+     "name": "Kortfilmens dag",
+     "link": "https://temadagar.se/kortfilmens-dag/"
+    },
+    {
+     "name": "Skumtomtens dag",
+     "link": "https://temadagar.se/skumtomtens-dag/"
+    },
+    {
+     "name": "Tomasdagen",
+     "link": "https://temadagar.se/tomasdagen/"
+    },
+    {
+     "name": "Vintersolståndet",
+     "link": "https://temadagar.se/vintersolstandet/"
+    }
+   ]
   }
  }
 }
