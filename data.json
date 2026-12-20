@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-20T06:11:01.094229+00:00",
+ "updated": "2026-12-20T12:49:46.879346+00:00",
  "news": [
+  {
+   "title": "”Pappa finns kvar här”  – dödade musikerns son fortsätter att spela på operan",
+   "link": "https://www.svt.se/nyheter/utrikes/pappa-finns-kvar-har-dodade-musikerns-son-fortsatter-att-spela-pa-operan"
+  },
+  {
+   "title": "Rekordmånga rådjur påkörda i Västerbotten – 880 stycken hittills i år",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/rekordmanga-radjur-pakorda-i-vasterbotten-880-stycken-hittills-i-ar"
+  },
+  {
+   "title": "Moa Lundgren får en friplats till Tour de Ski efter succéhelgen",
+   "link": "https://www.svt.se/sport/langdskidor/moa-lundgren-far-en-friplats-till-tour-de-ski-efter-succehelgen"
+  },
+  {
+   "title": "Stenberg förlänger sviten på nytt – kommentatorn tappar det",
+   "link": "https://www.svt.se/sport/ishockey/stenberg-forlanger-sviten-pa-nytt-kommentatorn-tappar-det"
+  },
   {
    "title": "Elisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”",
    "link": "https://www.svt.se/nyheter/inrikes/elisabeth-thand-ringqvist-c-om-sd-efter-motet-da-maste-vi-kunna-lamna"
@@ -16,22 +32,6 @@
   {
    "title": "Pether släckte adventsbrand i Umeå – upptäckte grannarnas kvarglömda ljus",
    "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/pether-slackte-adventsbrand-i-umea-upptackte-grannarnas-kvarglomda-ljus"
-  },
-  {
-   "title": "Höga elpriser drabbar yxtillverkning i Norrköping – faktura på 197 000",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/hoga-elpriser-drabbar-yxtillverkningen-i-norrkoping"
-  },
-  {
-   "title": "Konsumentverket ska granska casinoinfluencers",
-   "link": "https://www.svt.se/nyheter/lokalt/skane/konsumentverket-ska-granska-casinoinfluencers"
-  },
-  {
-   "title": "Rånade prostituerade kvinnor i Västerås – döms till fängelse",
-   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/ranade-prostituerade-kvinnor-i-vasteras-doms-till-fangelse"
-  },
-  {
-   "title": "Ny strid om ”Lokets” arv – här är 60-åringens nya drag",
-   "link": "https://www.svt.se/nyheter/lokalt/vast/ny-strid-om-lokets-arv-har-ar-60-aringens-nya-drag"
   }
  ],
  "tech": {
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 228,
+   "checked": 227,
    "failed": [],
    "items": [
     {
