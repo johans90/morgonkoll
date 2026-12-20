@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:39:03.817218+00:00",
+ "updated": "2026-12-20T00:51:21.406732+00:00",
  "news": [
   {
    "title": "Fullt utvecklad lägenhetsbrand i centrala Halmstad",
@@ -155,10 +155,6 @@
   }
  ],
  "days": {
-  "2026-12-19": {
-   "url": "https://temadagar.se/19-december/",
-   "items": []
-  },
   "2026-12-20": {
    "url": "https://temadagar.se/20-december/",
    "items": [
@@ -169,6 +165,27 @@
     {
      "name": "Internationella mänskliga solidaritetens dag",
      "link": "https://temadagar.se/internationella-manskliga-solidaritetens-dag/"
+    }
+   ]
+  },
+  "2026-12-21": {
+   "url": "https://temadagar.se/21-december/",
+   "items": [
+    {
+     "name": "Kortfilmens dag",
+     "link": "https://temadagar.se/kortfilmens-dag/"
+    },
+    {
+     "name": "Skumtomtens dag",
+     "link": "https://temadagar.se/skumtomtens-dag/"
+    },
+    {
+     "name": "Tomasdagen",
+     "link": "https://temadagar.se/tomasdagen/"
+    },
+    {
+     "name": "Vintersolståndet",
+     "link": "https://temadagar.se/vintersolstandet/"
     }
    ]
   }
