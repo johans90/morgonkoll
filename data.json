@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-20T00:51:21.406732+00:00",
+ "updated": "2026-12-20T06:11:01.094229+00:00",
  "news": [
   {
-   "title": "Fullt utvecklad lägenhetsbrand i centrala Halmstad",
-   "link": "https://www.svt.se/nyheter/lokalt/halland/fullt-utvecklad-lagenhetsbrand-i-centrala-halmstad"
+   "title": "Elisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”",
+   "link": "https://www.svt.se/nyheter/inrikes/elisabeth-thand-ringqvist-c-om-sd-efter-motet-da-maste-vi-kunna-lamna"
   },
   {
-   "title": "Stigande dödstal efter haveri nära Lampedusa",
-   "link": "https://www.svt.se/nyheter/utrikes/stigande-dodstal-efter-haveri-nara-lampedusa"
+   "title": "Åkesson inför valet av Kristersson: ”Det var lite tanken”",
+   "link": "https://www.svt.se/nyheter/inrikes/akesson-infor-valet-av-kristersson-det-var-lite-tanken"
   },
   {
-   "title": "Polisen varnar personer på läckta kryptolistor",
-   "link": "https://www.svt.se/nyheter/inrikes/polisen-varnar-personer-pa-lackta-kryptolistor"
+   "title": "Avföring i kläder och brister i omvårdnad på LSS-boende i Söderhamn",
+   "link": "https://www.svt.se/nyheter/lokalt/gavleborg/avforing-i-klader-och-brister-i-omvardnad-pa-lss-boende-i-soderhamn"
   },
   {
-   "title": "Tränaren José Riveiro lämnar AIK: ”Framfört önskemål om att lämna”",
-   "link": "https://www.svt.se/sport/fotboll/jose-riveiro-lamnar-aik"
+   "title": "Pether släckte adventsbrand i Umeå – upptäckte grannarnas kvarglömda ljus",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/pether-slackte-adventsbrand-i-umea-upptackte-grannarnas-kvarglomda-ljus"
   },
   {
-   "title": "Tonåring frisläppt – begärdes häktad efter skjutning i Sätra",
-   "link": "https://www.svt.se/nyheter/lokalt/gavleborg/ytterligare-en-tonaring-begars-haktad-efter-skjutning-i-satra"
+   "title": "Höga elpriser drabbar yxtillverkning i Norrköping – faktura på 197 000",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/hoga-elpriser-drabbar-yxtillverkningen-i-norrkoping"
   },
   {
-   "title": "Uppmaningen till skåningarna inför jul: ”Spara på dricksvattnet”",
-   "link": "https://www.svt.se/nyheter/lokalt/skane/uppmaningen-till-skaningarna-infor-jul-spara-pa-dricksvattnet"
+   "title": "Konsumentverket ska granska casinoinfluencers",
+   "link": "https://www.svt.se/nyheter/lokalt/skane/konsumentverket-ska-granska-casinoinfluencers"
   },
   {
-   "title": "Kvinna misstänks ha trakasserat sina grannar i Vilhelmina: ”Skräckfilm”",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/kvinna-misstanks-ha-trakasserat-sina-grannar-i-vilhelmina-skrackfilm"
+   "title": "Rånade prostituerade kvinnor i Västerås – döms till fängelse",
+   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/ranade-prostituerade-kvinnor-i-vasteras-doms-till-fangelse"
   },
   {
-   "title": "Här gör målvakten Maxime Dupé säsongens (?) märkligaste  självmål",
-   "link": "https://www.svt.se/sport/fotboll/har-gor-malvakten-maxime-dupe-sasongens-markligaste-sjalvmal"
+   "title": "Ny strid om ”Lokets” arv – här är 60-åringens nya drag",
+   "link": "https://www.svt.se/nyheter/lokalt/vast/ny-strid-om-lokets-arv-har-ar-60-aringens-nya-drag"
   }
  ],
  "tech": {
@@ -157,37 +157,11 @@
  "days": {
   "2026-12-20": {
    "url": "https://temadagar.se/20-december/",
-   "items": [
-    {
-     "name": "Fjärde advent",
-     "link": "https://temadagar.se/fjarde-advent/"
-    },
-    {
-     "name": "Internationella mänskliga solidaritetens dag",
-     "link": "https://temadagar.se/internationella-manskliga-solidaritetens-dag/"
-    }
-   ]
+   "items": []
   },
   "2026-12-21": {
    "url": "https://temadagar.se/21-december/",
-   "items": [
-    {
-     "name": "Kortfilmens dag",
-     "link": "https://temadagar.se/kortfilmens-dag/"
-    },
-    {
-     "name": "Skumtomtens dag",
-     "link": "https://temadagar.se/skumtomtens-dag/"
-    },
-    {
-     "name": "Tomasdagen",
-     "link": "https://temadagar.se/tomasdagen/"
-    },
-    {
-     "name": "Vintersolståndet",
-     "link": "https://temadagar.se/vintersolstandet/"
-    }
-   ]
+   "items": []
   }
  }
 }
