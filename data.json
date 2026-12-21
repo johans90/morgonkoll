@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:29:14.023374+00:00",
+ "updated": "2026-12-21T00:41:35.764945+00:00",
  "news": [
   {
    "title": "Legg på ägg – butiken i Landvetters drag mot buset",
@@ -134,15 +134,6 @@
      "off": 30
     },
     {
-     "name": "Tenson Teton Ski Jacket 25/26, skidjacka, herr",
-     "brand": "Tenson",
-     "price": 1349.0,
-     "regular": 1889.0,
-     "link": "https://www.xxl.se/tenson-teton-ski-jacket-25-26-skidjacka-herr-gra/p/1242256_1_Style",
-     "store": "XXL",
-     "off": 29
-    },
-    {
      "name": "Oakley TNP TBT INSULATED JKT, skid- och snowboardjacka, herr",
      "brand": "Oakley",
      "price": 1599.0,
@@ -150,24 +141,20 @@
      "link": "https://www.xxl.se/oakley-tnp-tbt-insulated-jkt-skid-och-snowboardjacka-herr-svart/p/1238180_1_Style",
      "store": "XXL",
      "off": 29
+    },
+    {
+     "name": "Tenson Teton Shell Jacket 25/26, skid- och snowboardjacka, herr",
+     "brand": "Tenson",
+     "price": 1749.0,
+     "regular": 2449.0,
+     "link": "https://www.xxl.se/tenson-teton-shell-jacket-25-26-skid-och-snowboardjacka-herr-gra/p/1242273_1_Style",
+     "store": "XXL",
+     "off": 29
     }
    ]
   }
  ],
  "days": {
-  "2026-12-20": {
-   "url": "https://temadagar.se/20-december/",
-   "items": [
-    {
-     "name": "Fjärde advent",
-     "link": "https://temadagar.se/fjarde-advent/"
-    },
-    {
-     "name": "Internationella mänskliga solidaritetens dag",
-     "link": "https://temadagar.se/internationella-manskliga-solidaritetens-dag/"
-    }
-   ]
-  },
   "2026-12-21": {
    "url": "https://temadagar.se/21-december/",
    "items": [
@@ -188,6 +175,10 @@
      "link": "https://temadagar.se/vintersolstandet/"
     }
    ]
+  },
+  "2026-12-22": {
+   "url": "https://temadagar.se/22-december/",
+   "items": []
   }
  }
 }
