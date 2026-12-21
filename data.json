@@ -1,42 +1,46 @@
 {
- "updated": "2026-12-21T00:41:35.764945+00:00",
+ "updated": "2026-12-21T07:10:30.574991+00:00",
  "news": [
+  {
+   "title": "Hur blir vädret på jul? Chatta med SVT:s meteorolog",
+   "link": "https://www.svt.se/nyheter/inrikes/chatta-med-svts-meteorolog-om-julvadret"
+  },
+  {
+   "title": "Åkesson: Därför svängde SD om kravet på ministerposter",
+   "link": "https://www.svt.se/nyheter/inrikes/akesson-darfor-svangde-sd-om-kravet-pa-ministerposter"
+  },
+  {
+   "title": "Chatta med reportern bakom ”Jakten på makten”",
+   "link": "https://www.svt.se/nyheter/inrikes/chatta-med-reportern-bakom-jakten-pa-makten"
+  },
+  {
+   "title": "Följ med in på hemliga AW:n mellan S, C, V och MP",
+   "link": "https://www.svt.se/nyheter/inrikes/folj-med-in-pa-hemliga-awn-mellan-s-c-v-och-mp"
+  },
+  {
+   "title": "MP-toppen Janine Alm Ericsons stora besvikelse: ”C sålde sig så billigt”",
+   "link": "https://www.svt.se/nyheter/inrikes/mp-toppen-janine-alm-ericsons-stora-besvikelse-c-salde-sig-sa-billigt"
+  },
+  {
+   "title": "Så julpyntar du som att det vore på 1800-talet: ”Låt tankarna fara”",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/sa-julpyntar-du-som-att-det-vore-pa-1800-talet-lat-tankarna-fara"
+  },
+  {
+   "title": "Juridikprofessorn: Brattåsåtalet borde inte ha väckts före analysen av fårfällen",
+   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/juridikprofessorn-brattasatalet-borde-inte-ha-vackts-fore-analysen-av-farfallen"
+  },
   {
    "title": "Legg på ägg – butiken i Landvetters drag mot buset",
    "link": "https://www.svt.se/nyheter/lokalt/vast/legg-pa-agg-butiken-i-landvetters-drag-mot-buset"
-  },
-  {
-   "title": "Ny ledamot tog sitt inträde i Svenska Akademien",
-   "link": "https://www.svt.se/kultur/ny-ledamot-tog-sitt-intrade-i-svenska-akademien"
-  },
-  {
-   "title": "Norge missar EM-medalj – efter nytt jättedrama",
-   "link": "https://www.svt.se/sport/handboll/norge-missar-em-medalj-efter-nytt-jattedrama"
-  },
-  {
-   "title": "”Pappa finns kvar här”  – dödade musikerns son fortsätter att spela på operan",
-   "link": "https://www.svt.se/nyheter/utrikes/pappa-finns-kvar-har-dodade-musikerns-son-fortsatter-att-spela-pa-operan"
-  },
-  {
-   "title": "Rekordmånga rådjur påkörda i Västerbotten – 880 stycken hittills i år",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/rekordmanga-radjur-pakorda-i-vasterbotten-880-stycken-hittills-i-ar"
-  },
-  {
-   "title": "Moa Lundgren får en friplats till Tour de Ski efter succéhelgen",
-   "link": "https://www.svt.se/sport/langdskidor/moa-lundgren-far-en-friplats-till-tour-de-ski-efter-succehelgen"
-  },
-  {
-   "title": "Stenberg förlänger sviten på nytt – kommentatorn tappar det",
-   "link": "https://www.svt.se/sport/ishockey/stenberg-forlanger-sviten-pa-nytt-kommentatorn-tappar-det"
-  },
-  {
-   "title": "Elisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”",
-   "link": "https://www.svt.se/nyheter/inrikes/elisabeth-thand-ringqvist-c-om-sd-efter-motet-da-maste-vi-kunna-lamna"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
+   {
+    "title": "Du säger att du kan AI. Hur visar du det?",
+    "link": "https://computersweden.se/article/4262978/du-sager-att-du-har-kunskaper-inom-ai-hur-kan-du-bevisa-det.html"
+   },
    {
     "title": "Årets julklapp är en brandsläckare",
     "link": "https://computersweden.se/article/4262987/arets-julklapp-ar-en-brandslackare.html"
@@ -64,10 +68,6 @@
    {
     "title": "Adobe gör det möjligt att stänga av AI-funktioner i Photoshop",
     "link": "https://computersweden.se/article/4262764/adobe-gor-det-mojligt-att-stanga-av-ai-funktioner-i-photoshop.html"
-   },
-   {
-    "title": "7 sätt att hitta affärsnytta i AI-projekt",
-    "link": "https://computersweden.se/article/4262359/7-satt-att-omvandla-ai-utforskningar-till-vardefulla-tjanster.html"
    }
   ]
  },
