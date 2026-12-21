@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-21T17:10:49.713347+00:00",
- "news": null,
+ "updated": "2026-12-21T23:47:17.751311+00:00",
+ "news": [
+  {
+   "title": "Experten om uppgifter om att USA kan gå in i Kuba: ”En på fyra”",
+   "link": "https://www.svt.se/nyheter/utrikes/experten-om-uppgifter-om-att-usa-kan-ga-in-i-kuba-en-pa-fyra"
+  },
+  {
+   "title": "Efter omtalade beslutet – supportrar kastade in sedlar",
+   "link": "https://www.svt.se/sport/ishockey/efter-omtalade-beslutet-supportrar-kastade-in-pengar"
+  },
+  {
+   "title": "Ministern om att fler barn får medicin mot obesitas: ”Inte konstigt”",
+   "link": "https://www.svt.se/nyheter/inrikes/ministern-om-att-fler-barn-far-medicin-mot-obesitas-inte-konstigt"
+  },
+  {
+   "title": "Razzia mot gruvbolag – småsparare drabbade",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/razzia-mot-gruvbolag-smasparare-drabbade"
+  },
+  {
+   "title": "50-tal mobilfilmade bilbranden – Polisen: ”Vad ska de ha filmerna till?”",
+   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/50-tal-mobilfilmade-bilbranden-polisen-vad-ska-de-ha-filmerna-till"
+  },
+  {
+   "title": "Parkarbetare: Julpyntet får större betydelse under mörka, snölösa vintrar",
+   "link": "https://www.svt.se/nyheter/uutiset/svenska/parkarbetare-julpyntet-far-storre-betydelse-under-morka-snolosa-vintrar"
+  },
+  {
+   "title": "Philip Young döms till livstids fängelse för övergrepp – jämförs med Pelicot",
+   "link": "https://www.svt.se/nyheter/utrikes/bjod-in-till-overgrepp-pa-frun-doms-till-livstid-fangelse"
+  },
+  {
+   "title": "Lastbil och personbil har kolliderat på E4 mellan Jönköping och Gränna",
+   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/lastbil-och-personbil-har-kolliderat-pa-e4"
+  }
+ ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
@@ -43,36 +76,9 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 227,
+   "checked": 228,
    "failed": [],
    "items": [
-    {
-     "name": "Craft Men's Adv Pursuit Thermal Jacket Black",
-     "brand": "Craft",
-     "price": 810.0,
-     "regular": 1800.0,
-     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/craft-men-s-adv-pursuit-thermal-jacket-black-FS562689",
-     "store": "Outnorth",
-     "off": 55
-    },
-    {
-     "name": "Rip Curl Men's Primative 10k/10k Jacket Picante",
-     "brand": "Rip Curl",
-     "price": 1260.0,
-     "regular": 2799.0,
-     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/men-s-primative-10k-10k-jacket-159304-FS485975",
-     "store": "Outnorth",
-     "off": 55
-    },
-    {
-     "name": "Oakley Men's Tnp Tbt Insulated Anorak Double Toadstool",
-     "brand": "Oakley",
-     "price": 1525.0,
-     "regular": 3049.0,
-     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/oakley-men-s-tnp-tbt-insulated-anorak-double-toadstool-FS604602",
-     "store": "Outnorth",
-     "off": 50
-    },
     {
      "name": "ARMADA Men's Bergs 2L Insulated Jacket Golden Brown/",
      "brand": "ARMADA",
@@ -90,6 +96,33 @@
      "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/adidas-men-s-xpr-hyb-pk-jacket-aurivy-pretea-FS621525",
      "store": "Outnorth",
      "off": 50
+    },
+    {
+     "name": "Tenson Men's Kiroro Ski Jacket Beige",
+     "brand": "Tenson",
+     "price": 1210.0,
+     "regular": 2200.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/tenson-men-s-kiroro-ski-jacket-beige-FS634188",
+     "store": "Outnorth",
+     "off": 45
+    },
+    {
+     "name": "Picture Organic Clothing Men's Broader 3L Jacket Shadow Pdrsa Pine Black",
+     "brand": "Picture Organic Clothing",
+     "price": 2089.0,
+     "regular": 3799.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/picture-organic-clothing-broader-3l-jkt-shadow-pdrsa-pine-black-FS611150",
+     "store": "Outnorth",
+     "off": 45
+    },
+    {
+     "name": "Peak Performance Men's Rider Tech Insulated Jacket Sierra Sand/black/",
+     "brand": "Peak Performance",
+     "price": 2475.0,
+     "regular": 4500.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/peak-performance-men-s-rider-tech-insulated-jacket-sierra-sand-black-FS652524",
+     "store": "Outnorth",
+     "off": 45
     },
     {
      "name": "Oakley Range RC Jacket 2.0 25/26, skid- och snowboardjacka, herr",
@@ -122,13 +155,18 @@
   }
  ],
  "days": {
-  "2026-12-21": {
-   "url": "https://temadagar.se/21-december/",
-   "items": []
-  },
   "2026-12-22": {
    "url": "https://temadagar.se/22-december/",
    "items": []
+  },
+  "2026-12-23": {
+   "url": "https://temadagar.se/23-december/",
+   "items": [
+    {
+     "name": "Drottningens födelsedag",
+     "link": "https://temadagar.se/drottningens-fodelsedag/"
+    }
+   ]
   }
  }
 }
