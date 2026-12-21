@@ -1,42 +1,33 @@
 {
- "updated": "2026-12-21T07:10:30.574991+00:00",
- "news": [
-  {
-   "title": "Hur blir vädret på jul? Chatta med SVT:s meteorolog",
-   "link": "https://www.svt.se/nyheter/inrikes/chatta-med-svts-meteorolog-om-julvadret"
-  },
-  {
-   "title": "Åkesson: Därför svängde SD om kravet på ministerposter",
-   "link": "https://www.svt.se/nyheter/inrikes/akesson-darfor-svangde-sd-om-kravet-pa-ministerposter"
-  },
-  {
-   "title": "Chatta med reportern bakom ”Jakten på makten”",
-   "link": "https://www.svt.se/nyheter/inrikes/chatta-med-reportern-bakom-jakten-pa-makten"
-  },
-  {
-   "title": "Följ med in på hemliga AW:n mellan S, C, V och MP",
-   "link": "https://www.svt.se/nyheter/inrikes/folj-med-in-pa-hemliga-awn-mellan-s-c-v-och-mp"
-  },
-  {
-   "title": "MP-toppen Janine Alm Ericsons stora besvikelse: ”C sålde sig så billigt”",
-   "link": "https://www.svt.se/nyheter/inrikes/mp-toppen-janine-alm-ericsons-stora-besvikelse-c-salde-sig-sa-billigt"
-  },
-  {
-   "title": "Så julpyntar du som att det vore på 1800-talet: ”Låt tankarna fara”",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/sa-julpyntar-du-som-att-det-vore-pa-1800-talet-lat-tankarna-fara"
-  },
-  {
-   "title": "Juridikprofessorn: Brattåsåtalet borde inte ha väckts före analysen av fårfällen",
-   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/juridikprofessorn-brattasatalet-borde-inte-ha-vackts-fore-analysen-av-farfallen"
-  },
-  {
-   "title": "Legg på ägg – butiken i Landvetters drag mot buset",
-   "link": "https://www.svt.se/nyheter/lokalt/vast/legg-pa-agg-butiken-i-landvetters-drag-mot-buset"
-  }
- ],
+ "updated": "2026-12-21T17:10:49.713347+00:00",
+ "news": null,
  "tech": {
   "source": "Computer Sweden",
   "items": [
+   {
+    "title": "Microsoft trycker på gasen – kvantsäker kryptering redan 2027",
+    "link": "https://computersweden.se/article/4263770/microsoft-trycker-pa-gasen-kvantsaker-kryptering-redan-2027.html"
+   },
+   {
+    "title": "Falsk jobbintervju bakom cyberattacken mot 1Password",
+    "link": "https://computersweden.se/article/4263788/falsk-jobbintervju-bakom-cyberattacken-mot-1password.html"
+   },
+   {
+    "title": "Meta släpper Muse Glimmer 1.5 – kan köras lokalt på datorn",
+    "link": "https://computersweden.se/article/4263802/meta-slapper-muse-glimmer-1-5-kan-koras-lokalt-pa-datorn.html"
+   },
+   {
+    "title": "Microsoft-chefen: AI-attacker kan bli en permanent kostnad för världsekonomin",
+    "link": "https://computersweden.se/article/4263673/microsoft-chefen-ai-attacker-kan-bli-en-permanent-kostnad-for-varldsekonomin.html"
+   },
+   {
+    "title": "Open AI stoppade experiment – AI:n började prioritera egna mål",
+    "link": "https://computersweden.se/article/4263687/open-ai-stoppade-experiment-ain-borjade-prioritera-egna-mal.html"
+   },
+   {
+    "title": "Anthropic hindrar Claude från att förträna nya AI-modeller",
+    "link": "https://computersweden.se/article/4263702/anthropic-hindrar-claude-fran-att-fortrana-nya-ai-modeller.html"
+   },
    {
     "title": "Du säger att du kan AI. Hur visar du det?",
     "link": "https://computersweden.se/article/4262978/du-sager-att-du-har-kunskaper-inom-ai-hur-kan-du-bevisa-det.html"
@@ -44,30 +35,6 @@
    {
     "title": "Årets julklapp är en brandsläckare",
     "link": "https://computersweden.se/article/4262987/arets-julklapp-ar-en-brandslackare.html"
-   },
-   {
-    "title": "Lovable lanserar vibekodning av IOS- och Android-appar",
-    "link": "https://computersweden.se/article/4263067/lovable-lanserar-vibekodning-av-ios-och-android-appar.html"
-   },
-   {
-    "title": "Mistral utmanar Kinas AI-jättar med två nya modeller",
-    "link": "https://computersweden.se/article/4263077/mistral-utmanar-kinas-ai-jattar-med-tva-nya-modeller.html"
-   },
-   {
-    "title": "Open AI:s nya AI-modell kan lista ut pinkoder genom att analysera fingerrörelser",
-    "link": "https://computersweden.se/article/4263073/open-ais-nya-ai-modell-kan-lista-ut-pinkoder-genom-att-analysera-fingerrorelser.html"
-   },
-   {
-    "title": "Svårare att få passande jobb med examen inom it och data",
-    "link": "https://computersweden.se/article/4262748/svarare-att-fa-passande-jobb-med-examen-inom-it-och-data.html"
-   },
-   {
-    "title": "Google begränsar sökresultaten för icke-inloggade",
-    "link": "https://computersweden.se/article/4262754/google-begransar-sokresultaten-for-icke-inloggade.html"
-   },
-   {
-    "title": "Adobe gör det möjligt att stänga av AI-funktioner i Photoshop",
-    "link": "https://computersweden.se/article/4262764/adobe-gor-det-mojligt-att-stanga-av-ai-funktioner-i-photoshop.html"
    }
   ]
  },
@@ -85,15 +52,6 @@
      "price": 810.0,
      "regular": 1800.0,
      "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/craft-men-s-adv-pursuit-thermal-jacket-black-FS562689",
-     "store": "Outnorth",
-     "off": 55
-    },
-    {
-     "name": "Swix Men's Blizzard Anorak Dark Olive",
-     "brand": "Swix",
-     "price": 1215.0,
-     "regular": 2700.0,
-     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/swix-blizzard-anorak-m-dark-olive-FS571699",
      "store": "Outnorth",
      "off": 55
     },
@@ -121,6 +79,15 @@
      "price": 1550.0,
      "regular": 3099.0,
      "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/armada-men-s-bergs-2l-insulated-jacket-golden-brown-FS637469",
+     "store": "Outnorth",
+     "off": 50
+    },
+    {
+     "name": "Adidas Men's Xpr Hyb Pk Jacket Aurivy/pretea",
+     "brand": "Adidas",
+     "price": 2250.0,
+     "regular": 4499.0,
+     "link": "https://www.outnorth.com/se/herr/herrklader/herrjackor/skidjackor-herr/adidas-men-s-xpr-hyb-pk-jacket-aurivy-pretea-FS621525",
      "store": "Outnorth",
      "off": 50
     },
@@ -157,24 +124,7 @@
  "days": {
   "2026-12-21": {
    "url": "https://temadagar.se/21-december/",
-   "items": [
-    {
-     "name": "Kortfilmens dag",
-     "link": "https://temadagar.se/kortfilmens-dag/"
-    },
-    {
-     "name": "Skumtomtens dag",
-     "link": "https://temadagar.se/skumtomtens-dag/"
-    },
-    {
-     "name": "Tomasdagen",
-     "link": "https://temadagar.se/tomasdagen/"
-    },
-    {
-     "name": "Vintersolståndet",
-     "link": "https://temadagar.se/vintersolstandet/"
-    }
-   ]
+   "items": []
   },
   "2026-12-22": {
    "url": "https://temadagar.se/22-december/",
