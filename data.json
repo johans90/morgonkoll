@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-22T14:37:32.186084+00:00",
+ "updated": "2026-12-22T20:48:26.243535+00:00",
  "news": [
   {
-   "title": "Kraftig ökning av antalet anmälningar om dataintrång",
-   "link": "https://www.svt.se/nyheter/inrikes/kraftig-okning-av-antalet-anmalningar-om-dataintrang"
+   "title": "Hög sjukfrånvaro i vården – ansträngt läge i Västmanland",
+   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/hog-sjukfranvaro-i-varden-anstrangt-lage-i-vastmanland"
   },
   {
-   "title": "Länsstyrelsen: Inga hinder för kärnkraft i Norrsundet",
-   "link": "https://www.svt.se/nyheter/lokalt/gavleborg/lansstyrelsen-inga-hinder-for-karnkraft-i-norrsundet"
+   "title": "Svenska Emma dokumenterar våldet på Västbanken",
+   "link": "https://www.svt.se/nyheter/utrikes/svenska-emma-dokumenterar-valdet-pa-vastbanken"
   },
   {
-   "title": "Före detta Arla-bonde döms för grovt djurplågeri",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/fore-detta-arla-bonde-doms-for-grovt-djurplageri"
+   "title": "Klimatet, månen och El Niño bakom extremblött väder på Stillahavskusten",
+   "link": "https://www.svt.se/nyheter/utrikes/klimatet-manen-och-el-nino-bakom-extremblott-vader-pa-stillahavskusten"
   },
   {
-   "title": "Anrika Stenbergs bil i konkurs efter drygt 80 år",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/anrika-stenbergs-bil-i-konkurs-efter-drygt-80-ar"
+   "title": "Gadi Eisenkot möter Donald Trump för första gången",
+   "link": "https://www.svt.se/nyheter/utrikes/gadi-eisenkot-moter-donald-trump-for-forsta-gangen"
   },
   {
-   "title": "Efter dödsolyckan utanför Northvolts fabrik – NCC döms att betala fem miljoner",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/efter-dodsolyckan-utanfor-northvolts-fabrik-ncc-doms-att-betala-fem-miljoner"
+   "title": "Flera unga män gripna i vågen av kryptorån",
+   "link": "https://www.svt.se/nyheter/inrikes/flera-unga-man-gripna-i-vagen-av-kryptoran"
   },
   {
-   "title": "Så anpassar sig Kimstad skidcenter till stigande elpriser",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/sa-anpassar-sig-kimstad-skidcenter-till-stigande-elpriser"
+   "title": "Sex personer döms till fängelse efter Diego Maradonas död",
+   "link": "https://www.svt.se/sport/fotboll/sex-personer-doms-till-fangelse-efter-diego-maradonas-dod"
   },
   {
-   "title": "Person genom isen på Storsjön – med isjakt",
-   "link": "https://www.svt.se/nyheter/lokalt/jamtland/person-genom-isen-pa-storsjon"
+   "title": "Tre män släppta efter ladugårdsbranden utanför Linköping",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/tre-man-slappta-efter-ladugardsbranden-utanfor-linkoping"
   },
   {
-   "title": "Två män döms efter dödsmisshandel på badplats i Mölnlycke",
-   "link": "https://www.svt.se/nyheter/lokalt/vast/tva-man-doms-efter-dodsmisshandel-pa-badplats-i-molnlycke"
+   "title": "Covidtester slutsålda inför jul – här är rådet till sjuka",
+   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/covidtester-slutsalda-infor-jul-har-ar-radet-till-sjuka"
   }
  ],
  "tech": {
@@ -125,12 +125,7 @@
   },
   "2026-12-23": {
    "url": "https://temadagar.se/23-december/",
-   "items": [
-    {
-     "name": "Drottningens födelsedag",
-     "link": "https://temadagar.se/drottningens-fodelsedag/"
-    }
-   ]
+   "items": []
   }
  }
 }
