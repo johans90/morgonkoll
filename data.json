@@ -1,42 +1,66 @@
 {
- "updated": "2026-12-23T07:48:43.730805+00:00",
+ "updated": "2026-12-23T15:44:20.541958+00:00",
  "news": [
   {
-   "title": "Hollywood sörjer Clint Eastwood: ”Han formade amerikansk film”",
-   "link": "https://www.svt.se/kultur/hollywood-sorjer-clint-eastwood-han-formade-amerikansk-film"
+   "title": "Strömavbrott i Kalmar – sjukhuset kör på reservkraft",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/stromavbrott-i-kalmar-sjukhuset-kor-pa-reservkraft"
   },
   {
-   "title": "Ubåtar i Östersjön stor utmaning för Nato – därför är de svåra att upptäcka",
-   "link": "https://www.svt.se/nyheter/inrikes/ubatar-i-ostersjon-stor-utmaning-for-nato-darfor-ar-de-svara-att-upptacka"
+   "title": "Trafikolycka E6an Halmstad Norra",
+   "link": "https://www.svt.se/nyheter/lokalt/halland/trafikolycka-e6an-halmstad-norra"
   },
   {
-   "title": "Chatt: Hur minns du Clint Eastwood?",
-   "link": "https://www.svt.se/kultur/chatt-hur-minns-du-clint-eastwood"
+   "title": "Nordanstigs kommun får miljonböter efter dödsolyckan i Hassela",
+   "link": "https://www.svt.se/nyheter/lokalt/gavleborg/nordanstigs-kommun-far-miljonboter-efter-dodsolyckan-i-hassela"
   },
   {
-   "title": "Villa förstörd i brand i Malmö",
-   "link": "https://www.svt.se/nyheter/lokalt/skane/villa-forstord-i-brand-i-malmo"
+   "title": "Här hjälper de utsatta familjer att ha råd med julen",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/har-hjalper-de-utsatta-familjer-att-ha-rad-med-julen"
   },
   {
-   "title": "Trots rykte om problemskola – Victor tog Gällivarepaketet",
-   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/trots-rykte-om-problemskola-victor-tog-gallivarepaketet"
+   "title": "Ullådalsstugan polisanmäls för miljöbrott – borravfall i Ullån",
+   "link": "https://www.svt.se/nyheter/lokalt/jamtland/ulladalsstugan-polisanmals-for-miljobrott-borravfall-i-ullan"
   },
   {
-   "title": "Sökes: Fängelsepersonal i Strömsund",
-   "link": "https://www.svt.se/nyheter/lokalt/jamtland/sokes-fangelsepersonal-i-stromsund"
+   "title": "Grannmordet i Luleå – paret döms till 18 års fängelse",
+   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/grannmordet-i-lulea-paret-doms-till-18-ars-fangelse"
   },
   {
-   "title": "Ny datering av kastalen på Gotland: ”En av landets äldsta”",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/ny-datering-av-kastalen-pa-gotland-en-av-landets-aldsta"
+   "title": "Micce öppnar telefonen  – vem som helst får ringa under julen",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/micce-oppnar-telefonen-vem-som-helst-far-ringa-under-julen"
   },
   {
-   "title": "Här spelades julens gudstjänster in – mer än en månad före jul",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/har-spelades-julens-gudstjanster-in-mer-an-en-manad-fore-jul"
+   "title": "Zahra, 32, bor på äldreboende – nu kritiseras Eskilstuna kommun av JO",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/zahra-32-bor-pa-aldreboende-nu-kritiseras-eskilstuna-kommun-av-jo"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
+   {
+    "title": "EU kritiserar USA:s nya exportkontroller för AI-chipp",
+    "link": "https://computersweden.se/article/4264806/eu-kritiserar-usas-nya-exportkontroller-for-ai-chipp.html"
+   },
+   {
+    "title": "Anthropics AI-agenter fuskar och ljuger mer än man trott",
+    "link": "https://computersweden.se/article/4264779/anthropics-ai-agenter-fuskar-och-ljuger-mer-an-man-trott.html"
+   },
+   {
+    "title": "Ivanti stänger ner molntjänst efter AI-driven cyberattack",
+    "link": "https://computersweden.se/article/4264854/ivanti-stanger-ner-molntjanst-efter-ai-driven-cyberattack.html"
+   },
+   {
+    "title": "McKinsey drar i bromsen – anställda använder AI för mycket",
+    "link": "https://computersweden.se/article/4264852/mckinsey-drar-i-bromsen-anstallda-anvander-ai-for-mycket.html"
+   },
+   {
+    "title": "Googles AI-sök har lett till färre besökare på länkade sajter",
+    "link": "https://computersweden.se/article/4264887/googles-ai-sok-har-lett-till-farre-besokare-pa-lankade-sajter.html"
+   },
+   {
+    "title": "Webbläsaren Arc har gått i graven",
+    "link": "https://computersweden.se/article/4264870/webblasaren-arc-har-gatt-i-graven.html"
+   },
    {
     "title": "Nya problemet för AI-kostnader: Vad får man för en token?",
     "link": "https://computersweden.se/article/4264213/it-chefer-star-infor-ett-nytt-problem-nar-det-galler-ai-kostnader-vad-man-far-for-en-token.html"
@@ -44,30 +68,6 @@
    {
     "title": "Open AI ger vissa företag tillgång till osläppta AI-modeller",
     "link": "https://computersweden.se/article/4264313/open-ai-ger-vissa-foretag-tillgang-till-oslappta-ai-modeller.html"
-   },
-   {
-    "title": "Apple täpper till allvarlig sårbarhet i Iphone",
-    "link": "https://computersweden.se/article/4264329/apple-tapper-till-allvarlig-sarbarhet-i-iphone.html"
-   },
-   {
-    "title": "Allt vanligare med återanvända minnen i mobiltelefoner",
-    "link": "https://computersweden.se/article/4264376/allt-vanligare-med-ateranvanda-minnen-i-mobiltelefoner.html"
-   },
-   {
-    "title": "Anthropic släpper nya AI-modeller – bättre 3d-stöd bland nyheterna",
-    "link": "https://computersweden.se/article/4264333/anthropic-slapper-nya-ai-modeller-battre-3d-stod-bland-nyheterna.html"
-   },
-   {
-    "title": "Amazon släpper in första externa AI-agenten",
-    "link": "https://computersweden.se/article/4264363/amazon-slapper-in-forsta-externa-ai-agenten.html"
-   },
-   {
-    "title": "Meta gör det möjligt för Muse att samarbeta med andra AI-agenter",
-    "link": "https://computersweden.se/article/4264361/meta-gor-det-mojligt-for-muse-att-samarbeta-med-andra-ai-agenter.html"
-   },
-   {
-    "title": "Paradoxen kring EU:s ”molnvakter”",
-    "link": "https://computersweden.se/article/4263650/eus-paradox-kring-molnvaktarna.html"
    }
   ]
  },
@@ -76,9 +76,18 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 229,
+   "checked": 234,
    "failed": [],
    "items": [
+    {
+     "name": "Helly Hansen CARV LIFALOFT 2.0 JACKET 25/26, skidjacka, herr",
+     "brand": "Helly Hansen",
+     "price": 1289.0,
+     "regular": 2149.0,
+     "link": "https://www.xxl.se/helly-hansen-carv-lifaloft-2-0-jacket-25-26-skidjacka-herr-bla/p/1241705_1_Style",
+     "store": "XXL",
+     "off": 40
+    },
     {
      "name": "Oakley Range RC Jacket 2.0 25/26, skid- och snowboardjacka, herr",
      "brand": "Oakley",
