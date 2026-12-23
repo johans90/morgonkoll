@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-22T20:48:26.243535+00:00",
+ "updated": "2026-12-23T01:16:51.507503+00:00",
  "news": [
+  {
+   "title": "30-tal arbetare fast i gruva",
+   "link": "https://www.svt.se/nyheter/utrikes/30-tal-arbetare-fast-i-gruva"
+  },
+  {
+   "title": "Uppgifter: Drönare bakom explosionerna i Serbien – Ryssland pekas ut",
+   "link": "https://www.svt.se/nyheter/utrikes/uppgifter-dronare-bakom-explosionerna-i-serbien-ryssland-pekas-ut"
+  },
+  {
+   "title": "Annika Sörenstam efter chockbeskedet om OS: Tagna på sängen",
+   "link": "https://www.svt.se/sport/golf/annika-sorenstam-efter-chockbeskedet-om-os-tagna-pa-sangen"
+  },
   {
    "title": "Hög sjukfrånvaro i vården – ansträngt läge i Västmanland",
    "link": "https://www.svt.se/nyheter/lokalt/vastmanland/hog-sjukfranvaro-i-varden-anstrangt-lage-i-vastmanland"
@@ -20,18 +32,6 @@
   {
    "title": "Flera unga män gripna i vågen av kryptorån",
    "link": "https://www.svt.se/nyheter/inrikes/flera-unga-man-gripna-i-vagen-av-kryptoran"
-  },
-  {
-   "title": "Sex personer döms till fängelse efter Diego Maradonas död",
-   "link": "https://www.svt.se/sport/fotboll/sex-personer-doms-till-fangelse-efter-diego-maradonas-dod"
-  },
-  {
-   "title": "Tre män släppta efter ladugårdsbranden utanför Linköping",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/tre-man-slappta-efter-ladugardsbranden-utanfor-linkoping"
-  },
-  {
-   "title": "Covidtester slutsålda inför jul – här är rådet till sjuka",
-   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/covidtester-slutsalda-infor-jul-har-ar-radet-till-sjuka"
   }
  ],
  "tech": {
@@ -119,13 +119,23 @@
   }
  ],
  "days": {
-  "2026-12-22": {
-   "url": "https://temadagar.se/22-december/",
-   "items": []
-  },
   "2026-12-23": {
    "url": "https://temadagar.se/23-december/",
-   "items": []
+   "items": [
+    {
+     "name": "Drottningens födelsedag",
+     "link": "https://temadagar.se/drottningens-fodelsedag/"
+    }
+   ]
+  },
+  "2026-12-24": {
+   "url": "https://temadagar.se/24-december/",
+   "items": [
+    {
+     "name": "Julafton",
+     "link": "https://temadagar.se/julafton/"
+    }
+   ]
   }
  }
 }
