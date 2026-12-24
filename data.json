@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-23T21:15:58.111892+00:00",
+ "updated": "2026-12-24T01:50:35.574232+00:00",
  "news": [
+  {
+   "title": "Umeåforskare ser lovande resultat för vaccin mot magsäckscancer",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/umeaforskare-ser-lovande-resultat-for-vaccin-mot-magsackscancer"
+  },
   {
    "title": "Så påverkar mörkret Kyjivborna: ”Att läsa gör ont i ögonen”",
    "link": "https://www.svt.se/nyheter/utrikes/sa-paverkar-morkret-kyjivborna-att-lasa-gor-ont-i-ogonen"
@@ -28,10 +32,6 @@
   {
    "title": "Här hjälper de utsatta familjer att ha råd med julen",
    "link": "https://www.svt.se/nyheter/lokalt/ost/har-hjalper-de-utsatta-familjer-att-ha-rad-med-julen"
-  },
-  {
-   "title": "Ullådalsstugan polisanmäls för miljöbrott – borravfall i Ullån",
-   "link": "https://www.svt.se/nyheter/lokalt/jamtland/ulladalsstugan-polisanmals-for-miljobrott-borravfall-i-ullan"
   }
  ],
  "tech": {
@@ -76,18 +76,9 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 234,
+   "checked": 233,
    "failed": [],
    "items": [
-    {
-     "name": "Helly Hansen CARV LIFALOFT 2.0 JACKET 25/26, skidjacka, herr",
-     "brand": "Helly Hansen",
-     "price": 1289.0,
-     "regular": 2149.0,
-     "link": "https://www.xxl.se/helly-hansen-carv-lifaloft-2-0-jacket-25-26-skidjacka-herr-bla/p/1241705_1_Style",
-     "store": "XXL",
-     "off": 40
-    },
     {
      "name": "Oakley Range RC Jacket 2.0 25/26, skid- och snowboardjacka, herr",
      "brand": "Oakley",
@@ -128,21 +119,21 @@
   }
  ],
  "days": {
-  "2026-12-23": {
-   "url": "https://temadagar.se/23-december/",
-   "items": [
-    {
-     "name": "Drottningens födelsedag",
-     "link": "https://temadagar.se/drottningens-fodelsedag/"
-    }
-   ]
-  },
   "2026-12-24": {
    "url": "https://temadagar.se/24-december/",
    "items": [
     {
      "name": "Julafton",
      "link": "https://temadagar.se/julafton/"
+    }
+   ]
+  },
+  "2026-12-25": {
+   "url": "https://temadagar.se/25-december/",
+   "items": [
+    {
+     "name": "Juldagen",
+     "link": "https://temadagar.se/juldagen/"
     }
    ]
   }
