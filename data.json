@@ -1,12 +1,16 @@
 {
- "updated": "2026-12-24T16:24:21.235008+00:00",
+ "updated": "2026-12-24T21:28:20.366809+00:00",
  "news": [
+  {
+   "title": "Person påkörd av spårvagn i Göteborg",
+   "link": "https://www.svt.se/nyheter/lokalt/vast/person-pakord-av-sparvagn-i-goteborg-lgfnes"
+  },
   {
    "title": "Så var julaftonstravet på Sundbyholm",
    "link": "https://www.svt.se/nyheter/lokalt/sormland/sa-var-julaftonstravet-pa-sundbyholm"
   },
   {
-   "title": "Kvinna hittad död i bostad i Västerås – polisen utreder misstänkt mord",
+   "title": "Kvinna hittad död i bostad – polisen utreder misstänkt mord i Västerås",
    "link": "https://www.svt.se/nyheter/lokalt/vastmanland/kvinna-hittad-dod-i-bostad-i-vasteras-polisen-utreder-misstankt-mord"
   },
   {
@@ -28,10 +32,6 @@
   {
    "title": "Flera politiker kritiserar dopp i grytan: ”Uppblött bröd”",
    "link": "https://www.svt.se/nyheter/inrikes/flera-politiker-kritiserar-dopp-i-grytan-uppblott-brod"
-  },
-  {
-   "title": "Nu har BB i Lycksele öppet på julen – första gången på sex år",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/nu-har-bb-i-lycksele-oppet-pa-julen-forsta-gangen-pa-sex-ar"
   }
  ],
  "tech": {
