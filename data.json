@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-24T01:50:35.574232+00:00",
+ "updated": "2026-12-24T08:44:06.808834+00:00",
  "news": [
+  {
+   "title": "Man anhållen efter misstänkt mordförsök i Kristianstad",
+   "link": "https://www.svt.se/nyheter/lokalt/skane/man-anhallen-efter-misstankt-mordforsok-i-kristianstad"
+  },
+  {
+   "title": "Polisen till Yle: Misstänkta drönaren i Finland hittad",
+   "link": "https://www.svt.se/nyheter/utrikes/polisen-till-yle-misstankta-dronaren-i-finland-hittad"
+  },
+  {
+   "title": "Flera politiker kritiserar dopp i grytan: ”Uppblött bröd”",
+   "link": "https://www.svt.se/nyheter/inrikes/flera-politiker-kritiserar-dopp-i-grytan-uppblott-brod"
+  },
+  {
+   "title": "Nu har BB i Lycksele öppet på julen – första gången på sex år",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/nu-har-bb-i-lycksele-oppet-pa-julen-forsta-gangen-pa-sex-ar"
+  },
+  {
+   "title": "Så här gör du om ditt barn sätter i halsen i jul",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/sa-har-gor-du-om-ditt-barn-satter-i-halsen-i-jul"
+  },
+  {
+   "title": "Recension av ”Tunna blå linjen: julspecial”",
+   "link": "https://www.svt.se/kultur/recension-tunna-bla-linjen-julspecial"
+  },
   {
    "title": "Umeåforskare ser lovande resultat för vaccin mot magsäckscancer",
    "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/umeaforskare-ser-lovande-resultat-for-vaccin-mot-magsackscancer"
@@ -8,35 +32,15 @@
   {
    "title": "Så påverkar mörkret Kyjivborna: ”Att läsa gör ont i ögonen”",
    "link": "https://www.svt.se/nyheter/utrikes/sa-paverkar-morkret-kyjivborna-att-lasa-gor-ont-i-ogonen"
-  },
-  {
-   "title": "E22 stängdes av vid Ronneby efter olycka",
-   "link": "https://www.svt.se/nyheter/lokalt/blekinge/e22-avstangd-vid-ronneby-efter-olycka-e3red0"
-  },
-  {
-   "title": "Charlie, 10, från Strängnäs spelar nisse i årets julkalender",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/charlie-10-fran-strangnas-spelar-nisse-i-arets-julkalender"
-  },
-  {
-   "title": "Strömmen tillbaka i Kalmar",
-   "link": "https://www.svt.se/nyheter/lokalt/smaland/stromavbrott-i-kalmar-sjukhuset-kor-pa-reservkraft"
-  },
-  {
-   "title": "Trafikolycka E6an Halmstad Norra",
-   "link": "https://www.svt.se/nyheter/lokalt/halland/trafikolycka-e6an-halmstad-norra"
-  },
-  {
-   "title": "Nordanstigs kommun får miljonböter efter dödsolyckan i Hassela",
-   "link": "https://www.svt.se/nyheter/lokalt/gavleborg/nordanstigs-kommun-far-miljonboter-efter-dodsolyckan-i-hassela"
-  },
-  {
-   "title": "Här hjälper de utsatta familjer att ha råd med julen",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/har-hjalper-de-utsatta-familjer-att-ha-rad-med-julen"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
+   {
+    "title": "Så förändras cio-rollen 2027",
+    "link": "https://computersweden.se/article/4263693/5-satt-pa-vilka-cio-rollen-kommer-att-utvidgas-ar-2027-och-vad-man-bor-delegera.html"
+   },
    {
     "title": "EU kritiserar USA:s nya exportkontroller för AI-chipp",
     "link": "https://computersweden.se/article/4264806/eu-kritiserar-usas-nya-exportkontroller-for-ai-chipp.html"
@@ -64,10 +68,6 @@
    {
     "title": "Nya problemet för AI-kostnader: Vad får man för en token?",
     "link": "https://computersweden.se/article/4264213/it-chefer-star-infor-ett-nytt-problem-nar-det-galler-ai-kostnader-vad-man-far-for-en-token.html"
-   },
-   {
-    "title": "Open AI ger vissa företag tillgång till osläppta AI-modeller",
-    "link": "https://computersweden.se/article/4264313/open-ai-ger-vissa-foretag-tillgang-till-oslappta-ai-modeller.html"
    }
   ]
  },
