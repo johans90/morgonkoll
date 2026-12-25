@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:28:20.366809+00:00",
+ "updated": "2026-12-25T01:44:52.004703+00:00",
  "news": [
   {
    "title": "Person påkörd av spårvagn i Göteborg",
@@ -119,23 +119,13 @@
   }
  ],
  "days": {
-  "2026-12-24": {
-   "url": "https://temadagar.se/24-december/",
-   "items": [
-    {
-     "name": "Julafton",
-     "link": "https://temadagar.se/julafton/"
-    }
-   ]
-  },
   "2026-12-25": {
    "url": "https://temadagar.se/25-december/",
-   "items": [
-    {
-     "name": "Juldagen",
-     "link": "https://temadagar.se/juldagen/"
-    }
-   ]
+   "items": []
+  },
+  "2026-12-26": {
+   "url": "https://temadagar.se/26-december/",
+   "items": []
   }
  }
 }
