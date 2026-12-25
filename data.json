@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-25T16:29:20.964687+00:00",
+ "updated": "2026-12-25T21:33:48.251752+00:00",
  "news": [
+  {
+   "title": "Finland: Rysk kränkning av luftrummet över Finska viken",
+   "link": "https://www.svt.se/nyheter/utrikes/finland-rysk-krankning-av-luftrummet-over-finska-viken"
+  },
+  {
+   "title": "De vinner På Spåret 2026",
+   "link": "https://www.svt.se/nyheter/inrikes/de-vinner-pa-sparet-2026"
+  },
+  {
+   "title": "Ex-topp i Assads regim gripen i Syrien",
+   "link": "https://www.svt.se/nyheter/utrikes/ex-topp-i-assads-regim-gripen-i-syrien"
+  },
+  {
+   "title": "En person misstänkt för hets mot folkgrupp i centrala Stockholm",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/en-person-gripen-for-hets-mot-folkgrupp"
+  },
+  {
+   "title": "Love Härenstam om straffläggningen i JVM mot Finland: ”Jag tittade ner i isen och hörde alla jubla”",
+   "link": "https://www.svt.se/sport/ishockey/love-harenstam-om-strafflaggningen-i-jvm-mot-finland-jag-tittade-ner-i-isen-och-horde-alla-jubla"
+  },
   {
    "title": "Experterna om nedskjutna ryska roboten: ”Väldigt allvarligt”",
    "link": "https://www.svt.se/nyheter/utrikes/experterna-om-nedskjutna-ryska-roboten-valdigt-allvarligt"
@@ -12,26 +32,6 @@
   {
    "title": "Allt fler firar jul på hotell – antalet bokade rum har nästan fördubblats",
    "link": "https://www.svt.se/nyheter/lokalt/vastmanland/allt-fler-firar-jul-pa-hotell-antalet-bokade-rum-har-nastan-fordubblats"
-  },
-  {
-   "title": "Här grips mannen vid knarkgömma i villakvarter i Umeå – döms till fängelse",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/har-grips-mannen-vid-knarkgomma-i-villakvarter-i-umea-doms-till-fangelse"
-  },
-  {
-   "title": "Se kungens årliga jultal – ”medkänsla och humanitet förenar oss”",
-   "link": "https://www.svt.se/nyheter/inrikes/se-kungens-arliga-jultal-medkansla-och-humanitet-forenar-oss"
-  },
-  {
-   "title": "Här är de hetaste talangerna i JVM: ”Bara hänt åtta gånger i historien”",
-   "link": "https://www.svt.se/sport/ishockey/har-ar-de-hetaste-talangerna-i-jvm-bara-hant-atta-ganger-i-historien"
-  },
-  {
-   "title": "När mikrofonen lockar mer än reporterns frågor",
-   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/nar-mikrofonen-lockar-mer-an-reporterns-fragor"
-  },
-  {
-   "title": "En person omhändertagen efter brand på en balkong i Oxelösund",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/en-person-omhandertagen-efter-brand-pa-en-balkong-i-oxelosund"
   }
  ],
  "tech": {
