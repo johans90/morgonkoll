@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-25T08:54:57.543153+00:00",
+ "updated": "2026-12-25T16:29:20.964687+00:00",
  "news": [
+  {
+   "title": "Experterna om nedskjutna ryska roboten: ”Väldigt allvarligt”",
+   "link": "https://www.svt.se/nyheter/utrikes/experterna-om-nedskjutna-ryska-roboten-valdigt-allvarligt"
+  },
+  {
+   "title": "Experterna om sina starkaste OS-minnen: ”Det som jag tyvärr kommer ihåg”",
+   "link": "https://www.svt.se/sport/alpint/experterna-om-sina-starkaste-os-minnen-det-som-jag-tyvarr-kommer-ihag"
+  },
+  {
+   "title": "Allt fler firar jul på hotell – antalet bokade rum har nästan fördubblats",
+   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/allt-fler-firar-jul-pa-hotell-antalet-bokade-rum-har-nastan-fordubblats"
+  },
+  {
+   "title": "Här grips mannen vid knarkgömma i villakvarter i Umeå – döms till fängelse",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/har-grips-mannen-vid-knarkgomma-i-villakvarter-i-umea-doms-till-fangelse"
+  },
+  {
+   "title": "Se kungens årliga jultal – ”medkänsla och humanitet förenar oss”",
+   "link": "https://www.svt.se/nyheter/inrikes/se-kungens-arliga-jultal-medkansla-och-humanitet-forenar-oss"
+  },
+  {
+   "title": "Här är de hetaste talangerna i JVM: ”Bara hänt åtta gånger i historien”",
+   "link": "https://www.svt.se/sport/ishockey/har-ar-de-hetaste-talangerna-i-jvm-bara-hant-atta-ganger-i-historien"
+  },
   {
    "title": "När mikrofonen lockar mer än reporterns frågor",
    "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/nar-mikrofonen-lockar-mer-an-reporterns-fragor"
@@ -8,30 +32,6 @@
   {
    "title": "En person omhändertagen efter brand på en balkong i Oxelösund",
    "link": "https://www.svt.se/nyheter/lokalt/sormland/en-person-omhandertagen-efter-brand-pa-en-balkong-i-oxelosund"
-  },
-  {
-   "title": "Fridolina Rolfö om missfallen – och kampen för att bli mamma",
-   "link": "https://www.svt.se/sport/fotboll/fridolina-rolfo-om-missfallen-och-kampen-for-att-bli-mamma"
-  },
-  {
-   "title": "Kulturnyheterna träffar de nya Harry Potter-skådespelarna",
-   "link": "https://www.svt.se/kultur/kulturnyheterna-traffar-de-nya-harry-potter-skadespelarna"
-  },
-  {
-   "title": "Detta hittar verkstan i din bil: ”Göm det bättre”",
-   "link": "https://www.svt.se/nyheter/lokalt/gavleborg/detta-hittar-verkstan-i-din-bil-gom-det-battre"
-  },
-  {
-   "title": "Blinda Ida i Strömsund får fri ledsagning: ”Kände mig inte välkommen”",
-   "link": "https://www.svt.se/nyheter/lokalt/jamtland/blinda-ida-i-stromsund-far-fri-ledsagning-kande-mig-inte-valkommen"
-  },
-  {
-   "title": "Umeåforskaren vill ge folk AI-skam: ”Ger mindre miljöpåverkan”",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/umeaforskaren-vill-ge-folk-ai-skam-ger-mindre-miljopaverkan"
-  },
-  {
-   "title": "Person påkörd av spårvagn i Göteborg",
-   "link": "https://www.svt.se/nyheter/lokalt/vast/person-pakord-av-sparvagn-i-goteborg-lgfnes"
   }
  ],
  "tech": {
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 233,
+   "checked": 232,
    "failed": [],
    "items": [
     {
@@ -121,11 +121,21 @@
  "days": {
   "2026-12-25": {
    "url": "https://temadagar.se/25-december/",
-   "items": []
+   "items": [
+    {
+     "name": "Juldagen",
+     "link": "https://temadagar.se/juldagen/"
+    }
+   ]
   },
   "2026-12-26": {
    "url": "https://temadagar.se/26-december/",
-   "items": []
+   "items": [
+    {
+     "name": "Annandag jul",
+     "link": "https://temadagar.se/annandag-jul/"
+    }
+   ]
   }
  }
 }
