@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-26T15:14:44.170936+00:00",
+ "updated": "2026-12-26T19:40:14.691463+00:00",
  "news": [
+  {
+   "title": "Svensk-amerikanska Jessica Meir kan bli första kvinnan på månen",
+   "link": "https://www.svt.se/nyheter/utrikes/svensk-amerikanska-jessica-meir-kan-bli-forsta-kvinnan-pa-manen"
+  },
+  {
+   "title": "Netanyahu uppmanar till nya protester mot regeringen",
+   "link": "https://www.svt.se/nyheter/utrikes/netanyahu-uppmanar-till-nya-protester-mot-regeringen"
+  },
+  {
+   "title": "Timmar efter vapenvilan: Dödliga attacker i Ukraina",
+   "link": "https://www.svt.se/nyheter/utrikes/timmar-efter-vapenvilan-dodliga-attacker-i-ukraina"
+  },
   {
    "title": "Per, 62, minns julen som hemlös: ”Folk sitter med två kronor i fickan”",
    "link": "https://www.svt.se/nyheter/lokalt/sormland/per-62-minns-julen-som-hemlos-folk-sitter-med-tva-kronor-i-fickan"
@@ -20,18 +32,6 @@
   {
    "title": "Modo-spelaren drabbades av allvarlig tarmsjukdom: ”Vem ska ta i mig?”",
    "link": "https://www.svt.se/sport/ishockey/modo-spelaren-drabbades-av-allvarlig-tarmsjukdom-vem-ska-ta-i-mig"
-  },
-  {
-   "title": "180 skadade om dagen – här halkar flest i Sverige",
-   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/180-skadade-om-dagen-har-halkar-flest-i-sverige"
-  },
-  {
-   "title": "Filmredaktören listar – årets elva bästa filmer",
-   "link": "https://www.svt.se/kultur/filmredaktoren-listar-arets-elva-basta-filmer"
-  },
-  {
-   "title": "Kolmårdens djurpark vill väcka liv i pausad viltrehabilitering",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/kolmardens-djurpark-vill-vacka-liv-i-pausad-viltrehabilitering"
   }
  ],
  "tech": {
