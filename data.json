@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-25T21:33:48.251752+00:00",
+ "updated": "2026-12-26T01:43:54.176349+00:00",
  "news": [
+  {
+   "title": "Gisslandrama på rättspsyk i Nederländerna",
+   "link": "https://www.svt.se/nyheter/utrikes/gisslandrama-pa-rattspsyk-i-nederlanderna"
+  },
   {
    "title": "Finland: Rysk kränkning av luftrummet över Finska viken",
    "link": "https://www.svt.se/nyheter/utrikes/finland-rysk-krankning-av-luftrummet-over-finska-viken"
@@ -28,10 +32,6 @@
   {
    "title": "Experterna om sina starkaste OS-minnen: ”Det som jag tyvärr kommer ihåg”",
    "link": "https://www.svt.se/sport/alpint/experterna-om-sina-starkaste-os-minnen-det-som-jag-tyvarr-kommer-ihag"
-  },
-  {
-   "title": "Allt fler firar jul på hotell – antalet bokade rum har nästan fördubblats",
-   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/allt-fler-firar-jul-pa-hotell-antalet-bokade-rum-har-nastan-fordubblats"
   }
  ],
  "tech": {
@@ -119,21 +119,21 @@
   }
  ],
  "days": {
-  "2026-12-25": {
-   "url": "https://temadagar.se/25-december/",
-   "items": [
-    {
-     "name": "Juldagen",
-     "link": "https://temadagar.se/juldagen/"
-    }
-   ]
-  },
   "2026-12-26": {
    "url": "https://temadagar.se/26-december/",
    "items": [
     {
      "name": "Annandag jul",
      "link": "https://temadagar.se/annandag-jul/"
+    }
+   ]
+  },
+  "2026-12-27": {
+   "url": "https://temadagar.se/27-december/",
+   "items": [
+    {
+     "name": "Nationella regifting-dagen",
+     "link": "https://temadagar.se/nationella-regifting-dagen/"
     }
    ]
   }
