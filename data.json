@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-26T23:37:04.359639+00:00",
+ "updated": "2026-12-27T02:51:35.665870+00:00",
  "news": [
+  {
+   "title": "Diesel på väg till Kuba beslagtagen",
+   "link": "https://www.svt.se/nyheter/utrikes/diesel-pa-vag-till-kuba-beslagtagen"
+  },
   {
    "title": "Protester stoppar flygtrafiken i Beirut",
    "link": "https://www.svt.se/nyheter/utrikes/protester-stoppar-flygtrafiken-i-beirut"
@@ -28,10 +32,6 @@
   {
    "title": "Svensk-amerikanska Jessica Meir kan bli första kvinnan på månen",
    "link": "https://www.svt.se/nyheter/utrikes/svensk-amerikanska-jessica-meir-kan-bli-forsta-kvinnan-pa-manen"
-  },
-  {
-   "title": "Netanyahu uppmanar till nya protester mot regeringen",
-   "link": "https://www.svt.se/nyheter/utrikes/netanyahu-uppmanar-till-nya-protester-mot-regeringen"
   }
  ],
  "tech": {
