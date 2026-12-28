@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:24:34.281982+00:00",
+ "updated": "2026-12-28T01:39:34.708247+00:00",
  "news": [
   {
    "title": "Studentlistan utropar seger i Serbiens presidentval",
@@ -119,21 +119,21 @@
   }
  ],
  "days": {
-  "2026-12-27": {
-   "url": "https://temadagar.se/27-december/",
-   "items": [
-    {
-     "name": "Nationella regifting-dagen",
-     "link": "https://temadagar.se/nationella-regifting-dagen/"
-    }
-   ]
-  },
   "2026-12-28": {
    "url": "https://temadagar.se/28-december/",
    "items": [
     {
      "name": "Värnlösa barns dag",
      "link": "https://temadagar.se/varnlosa-barns-dag/"
+    }
+   ]
+  },
+  "2026-12-29": {
+   "url": "https://temadagar.se/29-december/",
+   "items": [
+    {
+     "name": "Statisternas dag",
+     "link": "https://temadagar.se/statisternas-dag/"
     }
    ]
   }
