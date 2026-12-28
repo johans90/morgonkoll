@@ -1,42 +1,46 @@
 {
- "updated": "2026-12-28T01:39:34.708247+00:00",
+ "updated": "2026-12-28T09:41:20.995595+00:00",
  "news": [
   {
-   "title": "Studentlistan utropar seger i Serbiens presidentval",
+   "title": "Experten blixtrankar allsvenskan 2027: ”Det är helt tomt!”",
+   "link": "https://www.svt.se/sport/fotboll/experten-blixtrankar-allsvenskan-2027-det-ar-helt-tomt"
+  },
+  {
+   "title": "Datacenter kan driva upp  elpriserna – pappersfacket i Rottneros oroat",
+   "link": "https://www.svt.se/nyheter/lokalt/varmland/datacenter-kan-driva-upp-elpriserna-pappersfacket-i-rottneros-oroat"
+  },
+  {
+   "title": "Forskning från SLU: Därför smakar mjölken blåbär",
+   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/ny-forskning-fran-slu-darfor-smakar-mjolken-blabar"
+  },
+  {
+   "title": "Här tränar polisstudenter i Umeå med VR – skjuter elchockvapen",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/har-tranar-polisstudenter-i-umea-med-vr-skjuter-elchockvapen"
+  },
+  {
+   "title": "Industriarbetaren Jacob, 32, från Gullringen, gick i pension före sin mamma",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/industriarbetaren-jacob-32-gick-i-pension-fore-sin-egen-mamma"
+  },
+  {
+   "title": "Tipsen från 32-årige pensionären Jacob – så blir du rik",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/tipsen-fran-32-arige-pensionaren-jacob-sa-blir-du-rik"
+  },
+  {
+   "title": "Radomir Saicic storsegrare i Serbiens presidentval",
    "link": "https://www.svt.se/nyheter/utrikes/studentlistan-utropar-seger-i-serbiens-presidentval"
   },
   {
    "title": "Strömmer: ”Våld som inte har någon plats i vårt samhälle”",
    "link": "https://www.svt.se/nyheter/inrikes/strommer-vald-som-inte-har-nagon-plats-i-vart-samhalle"
-  },
-  {
-   "title": "Mats Knutson om politikåret 2026: ”Kommer diskuteras i åratal”",
-   "link": "https://www.svt.se/nyheter/inrikes/mats-knutson-om-politikaret-2026-kommer-diskuteras-i-aratal"
-  },
-  {
-   "title": "Sarah Sjöströms drömjul: ”Vår längsta tur hittills”",
-   "link": "https://www.svt.se/sport/simning/sarah-sjostroms-dromjul-var-langsta-tur-hittills"
-  },
-  {
-   "title": "Ryske ex-världsmästaren i tresteg död – blev 38 år",
-   "link": "https://www.svt.se/sport/friidrott/ryske-ex-varldsmastaren-i-tresteg-dod-blev-38-ar"
-  },
-  {
-   "title": "Brand spred sig till villa – misstänkt mordbrand i Rättvik",
-   "link": "https://www.svt.se/nyheter/lokalt/dalarna/brand-spred-sig-till-villa-misstankt-mordbrand-i-rattvik"
-  },
-  {
-   "title": "Fler unga blir sexuellt utpressade – ökning i norra Sverige: ”Stort mörkertal”",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/fler-unga-blir-sexuellt-utpressade-okning-i-norra-sverige-stort-morkertal"
-  },
-  {
-   "title": "Belgin i Härnösand fick besök av lodjur – se filmen här",
-   "link": "https://www.svt.se/nyheter/lokalt/vasternorrland/belgin-i-harnosand-fick-besok-av-lodjur-se-filmen-har"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
+   {
+    "title": "Västeuropeer och amerikaner är starkt skeptiska till AI",
+    "link": "https://computersweden.se/article/4265336/vasteuropeer-och-amerikaner-ar-starkt-skeptiska-till-ai.html"
+   },
    {
     "title": "Så förändras cio-rollen 2027",
     "link": "https://computersweden.se/article/4263693/5-satt-pa-vilka-cio-rollen-kommer-att-utvidgas-ar-2027-och-vad-man-bor-delegera.html"
@@ -64,10 +68,6 @@
    {
     "title": "Webbläsaren Arc har gått i graven",
     "link": "https://computersweden.se/article/4264870/webblasaren-arc-har-gatt-i-graven.html"
-   },
-   {
-    "title": "Nya problemet för AI-kostnader: Vad får man för en token?",
-    "link": "https://computersweden.se/article/4264213/it-chefer-star-infor-ett-nytt-problem-nar-det-galler-ai-kostnader-vad-man-far-for-en-token.html"
    }
   ]
  },
