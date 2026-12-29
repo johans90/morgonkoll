@@ -1,42 +1,66 @@
 {
- "updated": "2026-12-29T03:37:58.959499+00:00",
+ "updated": "2026-12-29T12:21:31.130286+00:00",
  "news": [
   {
-   "title": "Här är tre falska klipp som sprids om Kuba",
-   "link": "https://www.svt.se/nyheter/utrikes/har-ar-tre-falska-klipp-som-sprids-om-kuba"
+   "title": "Ny abortlag 2027 – så fungerar den",
+   "link": "https://www.svt.se/nyheter/lokalt/halland/ny-abortlag-2027-sa-fungerar-den"
   },
   {
-   "title": "Ung man gripen efter vårdslös trafikolycka i Malmö",
-   "link": "https://www.svt.se/nyheter/lokalt/skane/ung-man-gripen-efter-vardslos-trafikolycka-i-malmo"
+   "title": "Livstids fängelse efter branden på studentboendet i Karlstad",
+   "link": "https://www.svt.se/nyheter/lokalt/varmland/livstids-fangelse-efter-branden-pa-studentboendet-i-karlstad"
   },
   {
-   "title": "Internationella fördömanden mot USA:s attack",
-   "link": "https://www.svt.se/nyheter/utrikes/internationella-fordomanden-mot-usas-attack"
+   "title": "Hösten när allt förändrades i Fagersta",
+   "link": "https://www.svt.se/nyheter/inrikes/hosten-nar-allt-forandrades-i-fagersta"
   },
   {
-   "title": "Liftvajer lossnade i Härjedalen – man till sjukhus med hjärnblödning",
-   "link": "https://www.svt.se/nyheter/lokalt/jamtland/liftvajer-lossnade-i-harjedalen-man-till-sjukhus-med-hjarnblodning"
+   "title": "Konkursade adhd-kliniken gav miljonlån till godisfabrik",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/konkursade-adhd-kliniken-gav-miljonlan-till-godisfabrik"
   },
   {
-   "title": "Dataintrång hos it-leverantör till Nyköpings kommun",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/dataintrang-hos-it-leverantor-till-nykopings-kommun"
+   "title": "Edvin sökte ett 60-tal jobb – fick chansen efter fyra år",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/edvin-sokte-ett-60-tal-jobb-fick-chansen-efter-fyra-ar"
   },
   {
-   "title": "Kinda kommun drabbat av dataintrång",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/kinda-kommun-drabbat-av-dataintrang"
+   "title": "Experten om kommunens mest bötfällda parkering: ”Borde betala tillbaka”",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/experten-om-kommunens-mest-botfallda-parkering-borde-betala-tillbaka"
   },
   {
-   "title": "Man döms till fyra års fängelse för våldtäkt mot barn",
-   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/man-doms-till-fyra-ars-fangelse-for-valdtakt-mot-barn-u149wg"
+   "title": "Här är platserna där flest skadas på elsparkcykel i Västerås",
+   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/har-skadas-flest-pa-elsparkcykel-i-vasteras"
   },
   {
-   "title": "Man häktad efter balkongbrand i Oxelösund",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/man-haktad-efter-balkongbrand-i-oxelosund"
+   "title": "Poliserna räddade liv  – snart ska fler larmas vid hjärtstopp i Västerbotten",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/poliserna-raddade-liv-snart-ska-fler-larmas-vid-hjartstopp-i-vasterbotten"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
+   {
+    "title": "Veckonummer ställer till det för Iphone-användare",
+    "link": "https://computersweden.se/article/4265489/veckonummer-staller-till-det-for-iphone-anvandare.html"
+   },
+   {
+    "title": "Många teknikord på årets nyordslista",
+    "link": "https://computersweden.se/article/4111920/manga-teknikord-pa-arets-nyordslista.html"
+   },
+   {
+    "title": "Tio svenska kommuner drabbade av dataintrång",
+    "link": "https://computersweden.se/article/4265480/tio-svenska-kommuner-drabbade-av-dataintrang.html"
+   },
+   {
+    "title": "Studie: AI-chattbotar överger säkra medicinska råd om användaren säger emot",
+    "link": "https://computersweden.se/article/4265475/studie-ai-chattbotar-overger-sakra-medicinska-rad-om-anvandaren-sager-emot.html"
+   },
+   {
+    "title": "Brittisk finansmyndighet varnar för att dela bankuppgifter med AI-agenter",
+    "link": "https://computersweden.se/article/4265464/brittisk-finansmyndighet-varnar-for-att-dela-bankuppgifter-med-ai-agenter.html"
+   },
+   {
+    "title": "Anthropic tar bort dold skanner i Claude efter integritetslarm",
+    "link": "https://computersweden.se/article/4265455/anthropic-tar-bort-dold-skanner-i-claude-efter-integritetslarm.html"
+   },
    {
     "title": "Google slopar två populära funktioner i Gmail",
     "link": "https://computersweden.se/article/4265396/google-slopar-tva-populara-funktioner-i-gmail.html"
@@ -44,30 +68,6 @@
    {
     "title": "Coinbase bekräftar omfattande cyberattack",
     "link": "https://computersweden.se/article/4265383/coinbase-bekraftar-omfattande-cyberattack.html"
-   },
-   {
-    "title": "Senaste versionen av Kali Linux bjuder på 5 nya verktyg",
-    "link": "https://computersweden.se/article/4191501/senaste-versionen-av-kali-linux-bjuder-pa-nya-verktyg.html"
-   },
-   {
-    "title": "Trump vägrar skriva under ny lag om AI-chipp",
-    "link": "https://computersweden.se/article/4265364/trump-vagrar-skriva-under-ny-lag-om-ai-chipp.html"
-   },
-   {
-    "title": "Google börjar begränsar Gemini från att försvaga kryptografi",
-    "link": "https://computersweden.se/article/4265351/google-borjar-begransar-gemini-fran-att-forsvaga-kryptografi.html"
-   },
-   {
-    "title": "Västeuropeer och amerikaner är starkt skeptiska till AI",
-    "link": "https://computersweden.se/article/4265336/vasteuropeer-och-amerikaner-ar-starkt-skeptiska-till-ai.html"
-   },
-   {
-    "title": "Så förändras cio-rollen 2027",
-    "link": "https://computersweden.se/article/4263693/5-satt-pa-vilka-cio-rollen-kommer-att-utvidgas-ar-2027-och-vad-man-bor-delegera.html"
-   },
-   {
-    "title": "EU kritiserar USA:s nya exportkontroller för AI-chipp",
-    "link": "https://computersweden.se/article/4264806/eu-kritiserar-usas-nya-exportkontroller-for-ai-chipp.html"
    }
   ]
  },
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 230,
+   "checked": 231,
    "failed": [],
    "items": [
     {
