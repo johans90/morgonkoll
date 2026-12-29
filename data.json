@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:45:52.176412+00:00",
+ "updated": "2026-12-29T03:37:58.959499+00:00",
  "news": [
   {
    "title": "Här är tre falska klipp som sprids om Kuba",
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 232,
+   "checked": 230,
    "failed": [],
    "items": [
     {
@@ -119,15 +119,6 @@
   }
  ],
  "days": {
-  "2026-12-28": {
-   "url": "https://temadagar.se/28-december/",
-   "items": [
-    {
-     "name": "Värnlösa barns dag",
-     "link": "https://temadagar.se/varnlosa-barns-dag/"
-    }
-   ]
-  },
   "2026-12-29": {
    "url": "https://temadagar.se/29-december/",
    "items": [
@@ -136,6 +127,10 @@
      "link": "https://temadagar.se/statisternas-dag/"
     }
    ]
+  },
+  "2026-12-30": {
+   "url": "https://temadagar.se/30-december/",
+   "items": []
   }
  }
 }
