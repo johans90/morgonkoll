@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-29T20:25:57.991158+00:00",
+ "updated": "2026-12-30T01:33:38.432383+00:00",
  "news": [
+  {
+   "title": "Polischefen: De utför mord mot betalning – men ser aldrig röken av pengarna",
+   "link": "https://www.svt.se/nyheter/inrikes/polischefen-de-utfor-mord-mot-betalning-men-ser-aldrig-roken-av-pengarna"
+  },
   {
    "title": "Frontalkrock i Nässjö – en person till sjukhus",
    "link": "https://www.svt.se/nyheter/lokalt/jonkoping/trafikolycka-i-nassjo-en-person-till-sjukhus-i-ambulans"
@@ -28,10 +32,6 @@
   {
    "title": "Kubas påstådda drönarhot sågas: ”Kunde ha köpts på Ebay”",
    "link": "https://www.svt.se/nyheter/utrikes/kubas-pastadda-dronarhot-sagas-kunde-ha-kopts-pa-ebay"
-  },
-  {
-   "title": "Förfalskad honung såldes trots saluförbud",
-   "link": "https://www.svt.se/nyheter/lokalt/sodertalje/forfalskad-honung-saldes-trots-saluforbud"
   }
  ],
  "tech": {
@@ -119,18 +119,22 @@
   }
  ],
  "days": {
-  "2026-12-29": {
-   "url": "https://temadagar.se/29-december/",
-   "items": [
-    {
-     "name": "Statisternas dag",
-     "link": "https://temadagar.se/statisternas-dag/"
-    }
-   ]
-  },
   "2026-12-30": {
    "url": "https://temadagar.se/30-december/",
    "items": []
+  },
+  "2026-12-31": {
+   "url": "https://temadagar.se/31-december/",
+   "items": [
+    {
+     "name": "Internationella Expect a better tomorrow-dagen",
+     "link": "https://temadagar.se/internationella-expect-a-better-tomorrow-dagen/"
+    },
+    {
+     "name": "Nyårsafton",
+     "link": "https://temadagar.se/nyarsafton/"
+    }
+   ]
   }
  }
 }
