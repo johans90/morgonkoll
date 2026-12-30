@@ -1,42 +1,62 @@
 {
- "updated": "2026-12-30T08:37:02.867345+00:00",
+ "updated": "2026-12-30T16:32:11.455421+00:00",
  "news": [
   {
-   "title": "Noel, 12, sålde jultidningar för 70 000 kronor – ghostades av förlaget",
-   "link": "https://www.svt.se/nyheter/lokalt/smaland/noel-12-salde-jultidningar-for-70-000-kronor-ghostades-av-forlaget"
+   "title": "Marcus, 15, tog tomtejobb på julafton – känner sig lurad efter utebliven betalning",
+   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/marcus-15-tog-tomtejobb-pa-julafton-kanner-sig-lurad-efter-utebliven-betalning"
   },
   {
-   "title": "Dubbla stormöten efter USA:s attack mot Kuba",
-   "link": "https://www.svt.se/nyheter/utrikes/dubbla-stormoten-efter-usas-attack-mot-kuba"
+   "title": "Häktad för sabotageplan i Karlskoga frisläppt",
+   "link": "https://www.svt.se/nyheter/lokalt/orebro/haktad-for-sabotageplan-i-karlskrona-frislappt"
   },
   {
-   "title": "Korrespondenten bortkörd i livesändning: ”Stängt”",
-   "link": "https://www.svt.se/nyheter/utrikes/korrespondenten-bortkord-i-livesandning-stangt"
+   "title": "Tre till sjukhus efter olycka på E22 söder om Norrköping",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/stopp-pa-e22-efter-singelolycka-ainfah"
   },
   {
-   "title": "Nytt läkemedel kan förändra livet för narkolepsidrabbade: ”Genombrott”",
-   "link": "https://www.svt.se/nyheter/inrikes/nytt-lakemedel-kan-forandra-livet-for-narkolepsidrabbade-genombrott"
+   "title": "Folkhälsomyndigheten om smittspridningen just nu: Tillfällig nedgång – lär öka i januari",
+   "link": "https://www.svt.se/nyheter/inrikes/folkhalsomyndigheten-om-smittspridningen-just-nu-tillfallig-nedgang-lar-oka-i-januari"
   },
   {
-   "title": "Brand i lägenhet i Rinkeby",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/brand-i-lagenhet-i-rinkeby"
+   "title": "Mannen som sköts vid Kungliga slottet döms till rättspsykiatrisk vård",
+   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/manen-som-skots-vid-kungliga-slottet-doms-till-rattspsykiatrisk-vard"
   },
   {
-   "title": "Minst antal böcker per barn – så ska Flens bibliotek vända trenden",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/minst-antal-bocker-per-barn-sa-ska-flens-bibliotek-vanda-trenden"
+   "title": "Efter dataintrånget hos flera kommuner – polisens cyberutredare inkopplade",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/efter-dataintranget-hos-flera-kommuner-polisens-cyberutredare-inkopplade"
   },
   {
-   "title": "Svåra elsparksskador belastar vården – ortopeden: ”Benen sprängs”",
-   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/svara-elsparksskador-belastar-varden-ortopeden-benen-sprangs"
+   "title": "Här avslöjas knarkligans affärer – sex döms till fängelse",
+   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/har-avslojas-knarkligans-affarer-sex-doms-till-fangelse"
   },
   {
-   "title": "Mystiska sömnsjukan spårad till Vilhelmina: ”Väldigt oväntat”",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/mystiska-somnsjukan-sparad-till-vilhelmina-valdigt-ovantat"
+   "title": "Färdtjänstförare saknade körkort – KLT bryter inte samarbete",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/fardtjanstforare-saknade-korkort-klt-bryter-inte-samarbete"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
+   {
+    "title": "Microsoft skärper inloggningskraven för Exchange Online",
+    "link": "https://computersweden.se/article/4265699/microsoft-skarper-inloggningskraven-for-exchange-online.html"
+   },
+   {
+    "title": "Coinbase hävdar att kundernas konton inte är i fara efter cyberattacken",
+    "link": "https://computersweden.se/article/4265693/coinbase-havdar-att-kundernas-konton-inte-ar-i-fara-efter-cyberattacken.html"
+   },
+   {
+    "title": "Sårbarhet i Sonicwalls brandväggar utnyttjas av hackare",
+    "link": "https://computersweden.se/article/1293262/sarbarhet-i-sonicwalls-brandvaggar-kan-utnyttjas-av-hackare.html"
+   },
+   {
+    "title": "Metas AI-chef kallade människor för “dumma” – spår framtid där ingen arbetar",
+    "link": "https://computersweden.se/article/4265661/metas-ai-chef-kallade-manniskor-for-dumma-spar-framtid-dar-ingen-arbetar.html"
+   },
+   {
+    "title": "Techjättarnas chefer ska vittna om AI-säkerhet inför USA:s kongress",
+    "link": "https://computersweden.se/article/4265648/techjattarnas-chefer-ska-vittna-om-ai-sakerhet-infor-usas-kongress.html"
+   },
    {
     "title": "Hackare har stulit kod från Googles Gemini AI-modeller",
     "link": "https://computersweden.se/article/4265637/hackare-har-stulit-kod-fran-googles-gemini-ai-modeller.html"
@@ -48,26 +68,6 @@
    {
     "title": "Många teknikord på årets nyordslista",
     "link": "https://computersweden.se/article/4111920/manga-teknikord-pa-arets-nyordslista.html"
-   },
-   {
-    "title": "Tio svenska kommuner drabbade av dataintrång",
-    "link": "https://computersweden.se/article/4265480/tio-svenska-kommuner-drabbade-av-dataintrang.html"
-   },
-   {
-    "title": "Studie: AI-chattbotar överger säkra medicinska råd om användaren säger emot",
-    "link": "https://computersweden.se/article/4265475/studie-ai-chattbotar-overger-sakra-medicinska-rad-om-anvandaren-sager-emot.html"
-   },
-   {
-    "title": "Brittisk finansmyndighet varnar för att dela bankuppgifter med AI-agenter",
-    "link": "https://computersweden.se/article/4265464/brittisk-finansmyndighet-varnar-for-att-dela-bankuppgifter-med-ai-agenter.html"
-   },
-   {
-    "title": "Anthropic tar bort dold skanner i Claude efter integritetslarm",
-    "link": "https://computersweden.se/article/4265455/anthropic-tar-bort-dold-skanner-i-claude-efter-integritetslarm.html"
-   },
-   {
-    "title": "Google slopar två populära funktioner i Gmail",
-    "link": "https://computersweden.se/article/4265396/google-slopar-tva-populara-funktioner-i-gmail.html"
    }
   ]
  },
