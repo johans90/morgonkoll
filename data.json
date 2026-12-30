@@ -1,42 +1,46 @@
 {
- "updated": "2026-12-30T01:33:38.432383+00:00",
+ "updated": "2026-12-30T08:37:02.867345+00:00",
  "news": [
   {
-   "title": "Polischefen: De utför mord mot betalning – men ser aldrig röken av pengarna",
-   "link": "https://www.svt.se/nyheter/inrikes/polischefen-de-utfor-mord-mot-betalning-men-ser-aldrig-roken-av-pengarna"
+   "title": "Noel, 12, sålde jultidningar för 70 000 kronor – ghostades av förlaget",
+   "link": "https://www.svt.se/nyheter/lokalt/smaland/noel-12-salde-jultidningar-for-70-000-kronor-ghostades-av-forlaget"
   },
   {
-   "title": "Frontalkrock i Nässjö – en person till sjukhus",
-   "link": "https://www.svt.se/nyheter/lokalt/jonkoping/trafikolycka-i-nassjo-en-person-till-sjukhus-i-ambulans"
+   "title": "Dubbla stormöten efter USA:s attack mot Kuba",
+   "link": "https://www.svt.se/nyheter/utrikes/dubbla-stormoten-efter-usas-attack-mot-kuba"
   },
   {
-   "title": "Finlands president Stubb till SVT: Vår makt ligger i att förmedla budskap",
-   "link": "https://www.svt.se/nyheter/utrikes/finlands-president-stubb-till-svt-var-makt-ligger-i-att-formedla-budskap"
+   "title": "Korrespondenten bortkörd i livesändning: ”Stängt”",
+   "link": "https://www.svt.se/nyheter/utrikes/korrespondenten-bortkord-i-livesandning-stangt"
   },
   {
-   "title": "Hårt tryck på vården – Visby lasarett i stabsläge",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/hart-tryck-pa-varden-visby-lasarett-i-stabslage"
+   "title": "Nytt läkemedel kan förändra livet för narkolepsidrabbade: ”Genombrott”",
+   "link": "https://www.svt.se/nyheter/inrikes/nytt-lakemedel-kan-forandra-livet-for-narkolepsidrabbade-genombrott"
   },
   {
-   "title": "Trippelsmockan över i Region Stockholm: ”Stora toppen ligger bakom oss”",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/trippelsmockan-over-i-stockholm-stora-toppen-ligger-bakom-oss"
+   "title": "Brand i lägenhet i Rinkeby",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/brand-i-lagenhet-i-rinkeby"
   },
   {
-   "title": "Återstart av Ringhals 3 försenas ännu en gång",
-   "link": "https://www.svt.se/nyheter/lokalt/halland/aterstart-av-ringhals-3-forsenas-annu-en-gang"
+   "title": "Minst antal böcker per barn – så ska Flens bibliotek vända trenden",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/minst-antal-bocker-per-barn-sa-ska-flens-bibliotek-vanda-trenden"
   },
   {
-   "title": "Så ska polisen få ordning på nyårsfirandet i Eskilstuna – efter förra årets stök",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/sa-ska-polisen-fa-ordning-pa-nyarsfirandet-i-eskilstuna-efter-forra-arets-stok"
+   "title": "Svåra elsparksskador belastar vården – ortopeden: ”Benen sprängs”",
+   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/svara-elsparksskador-belastar-varden-ortopeden-benen-sprangs"
   },
   {
-   "title": "Kubas påstådda drönarhot sågas: ”Kunde ha köpts på Ebay”",
-   "link": "https://www.svt.se/nyheter/utrikes/kubas-pastadda-dronarhot-sagas-kunde-ha-kopts-pa-ebay"
+   "title": "Mystiska sömnsjukan spårad till Vilhelmina: ”Väldigt oväntat”",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/mystiska-somnsjukan-sparad-till-vilhelmina-valdigt-ovantat"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
+   {
+    "title": "Hackare har stulit kod från Googles Gemini AI-modeller",
+    "link": "https://computersweden.se/article/4265637/hackare-har-stulit-kod-fran-googles-gemini-ai-modeller.html"
+   },
    {
     "title": "Veckonummer ställer till det för Iphone-användare",
     "link": "https://computersweden.se/article/4265489/veckonummer-staller-till-det-for-iphone-anvandare.html"
@@ -64,10 +68,6 @@
    {
     "title": "Google slopar två populära funktioner i Gmail",
     "link": "https://computersweden.se/article/4265396/google-slopar-tva-populara-funktioner-i-gmail.html"
-   },
-   {
-    "title": "Coinbase bekräftar omfattande cyberattack",
-    "link": "https://computersweden.se/article/4265383/coinbase-bekraftar-omfattande-cyberattack.html"
    }
   ]
  },
@@ -76,7 +76,7 @@
   {
    "name": "Skidjacka herr",
    "maxPrice": 2500,
-   "checked": 230,
+   "checked": 231,
    "failed": [],
    "items": [
     {
