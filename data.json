@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:26:32.566560+00:00",
+ "updated": "2026-12-31T03:01:41.325792+00:00",
  "news": [
   {
    "title": "Brand i Löddeköpinge – äldreboende evakuerat",
@@ -119,10 +119,6 @@
   }
  ],
  "days": {
-  "2026-12-30": {
-   "url": "https://temadagar.se/30-december/",
-   "items": []
-  },
   "2026-12-31": {
    "url": "https://temadagar.se/31-december/",
    "items": [
@@ -133,6 +129,19 @@
     {
      "name": "Nyårsafton",
      "link": "https://temadagar.se/nyarsafton/"
+    }
+   ]
+  },
+  "2027-01-01": {
+   "url": "https://temadagar.se/1-januari/",
+   "items": [
+    {
+     "name": "Internationella pizzadagen",
+     "link": "https://temadagar.se/internationella-pizzadagen/"
+    },
+    {
+     "name": "Nyårsdagen",
+     "link": "https://temadagar.se/nyarsdagen/"
     }
    ]
   }
