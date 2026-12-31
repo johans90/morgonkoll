@@ -1,42 +1,46 @@
 {
- "updated": "2026-12-31T03:01:41.325792+00:00",
+ "updated": "2026-12-31T10:38:43.315688+00:00",
  "news": [
   {
-   "title": "Brand i Löddeköpinge – äldreboende evakuerat",
+   "title": "Ny spionmyndighet ska bli ”Sveriges MI6”",
+   "link": "https://www.svt.se/nyheter/inrikes/ny-spionmyndighet-ska-bli-sveriges-mi6"
+  },
+  {
+   "title": "Minst 60 befaras döda efter lavin i Indien",
+   "link": "https://www.svt.se/nyheter/utrikes/minst-60-befaras-doda-efter-lavin-i-indien"
+  },
+  {
+   "title": "Svenske NHL-målvakten Anton Forsbergs blunder: ”Vilket misstag”",
+   "link": "https://www.svt.se/sport/ishockey/svenskens-blunder-vilket-misstag"
+  },
+  {
+   "title": "Tjugotal döda i bussolycka i Turkiet",
+   "link": "https://www.svt.se/nyheter/utrikes/tjugotal-doda-i-bussolycka-i-turkiet"
+  },
+  {
+   "title": "Försäljning av fyrverkerier kopplas till gängkriminalitet",
+   "link": "https://www.svt.se/nyheter/lokalt/sodertalje/forsaljning-av-fyrverkerier-kopplas-till-gangkriminalitet"
+  },
+  {
+   "title": "Dj-torn höjdpunkt i Västerås storslagna nyårsfirande: ”Bygger showen kring det”",
+   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/dj-torn-hojdpunkt-i-vasteras-storslagna-nyarsfirande-bygger-showen-kring-det"
+  },
+  {
+   "title": "Se hur stjärnhimlen förändrats i norra Sverige – satelliter tar över: ”Chockad”",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/se-hur-stjarnhimlen-forandrats-i-norra-sverige-satelliter-tar-over-chockerande"
+  },
+  {
+   "title": "Brand i Löddeköpinge – äldreboende evakuerades",
    "link": "https://www.svt.se/nyheter/lokalt/skane/brand-i-loddekopinge-aldreboende-evakueras"
-  },
-  {
-   "title": "Uppgifter: Så vill USA förändra Kuba",
-   "link": "https://www.svt.se/nyheter/utrikes/uppgifter-sa-vill-usa-forandra-kuba"
-  },
-  {
-   "title": "Färre köper fyrverkerier till nyår – försäljaren Wiliam ville expandera: ”Ser mörkt ut”",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/farre-koper-fyrverkerier-till-nyar-forsaljaren-wiliam-ville-expandera-ser-morkt-ut"
-  },
-  {
-   "title": "Marcus, 15, tog tomtejobb på julafton – känner sig lurad efter utebliven betalning",
-   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/marcus-15-tog-tomtejobb-pa-julafton-kanner-sig-lurad-efter-utebliven-betalning"
-  },
-  {
-   "title": "Häktad för sabotageplan i Karlskoga frisläppt",
-   "link": "https://www.svt.se/nyheter/lokalt/orebro/haktad-for-sabotageplan-i-karlskrona-frislappt"
-  },
-  {
-   "title": "Kvinna död efter trafikolycka på E22 söder om Norrköping",
-   "link": "https://www.svt.se/nyheter/lokalt/ost/stopp-pa-e22-efter-singelolycka-ainfah"
-  },
-  {
-   "title": "Folkhälsomyndigheten om smittspridningen just nu: Tillfällig nedgång – lär öka i januari",
-   "link": "https://www.svt.se/nyheter/inrikes/folkhalsomyndigheten-om-smittspridningen-just-nu-tillfallig-nedgang-lar-oka-i-januari"
-  },
-  {
-   "title": "Mannen som sköts vid Kungliga slottet döms till rättspsykiatrisk vård",
-   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/manen-som-skots-vid-kungliga-slottet-doms-till-rattspsykiatrisk-vard"
   }
  ],
  "tech": {
   "source": "Computer Sweden",
   "items": [
+   {
+    "title": "Här är årets mest lästa artiklar",
+    "link": "https://computersweden.se/article/4263688/har-ar-arets-mest-lasta-artiklar-3.html"
+   },
    {
     "title": "Microsoft skärper inloggningskraven för Exchange Online",
     "link": "https://computersweden.se/article/4265699/microsoft-skarper-inloggningskraven-for-exchange-online.html"
@@ -64,10 +68,6 @@
    {
     "title": "Veckonummer ställer till det för Iphone-användare",
     "link": "https://computersweden.se/article/4265489/veckonummer-staller-till-det-for-iphone-anvandare.html"
-   },
-   {
-    "title": "Många teknikord på årets nyordslista",
-    "link": "https://computersweden.se/article/4111920/manga-teknikord-pa-arets-nyordslista.html"
    }
   ]
  },
@@ -121,29 +121,11 @@
  "days": {
   "2026-12-31": {
    "url": "https://temadagar.se/31-december/",
-   "items": [
-    {
-     "name": "Internationella Expect a better tomorrow-dagen",
-     "link": "https://temadagar.se/internationella-expect-a-better-tomorrow-dagen/"
-    },
-    {
-     "name": "Nyårsafton",
-     "link": "https://temadagar.se/nyarsafton/"
-    }
-   ]
+   "items": []
   },
   "2027-01-01": {
    "url": "https://temadagar.se/1-januari/",
-   "items": [
-    {
-     "name": "Internationella pizzadagen",
-     "link": "https://temadagar.se/internationella-pizzadagen/"
-    },
-    {
-     "name": "Nyårsdagen",
-     "link": "https://temadagar.se/nyarsdagen/"
-    }
-   ]
+   "items": []
   }
  }
 }
