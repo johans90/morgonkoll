@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-31T10:38:43.315688+00:00",
+ "updated": "2026-12-31T18:38:33.178479+00:00",
  "news": [
   {
-   "title": "Ny spionmyndighet ska bli ”Sveriges MI6”",
-   "link": "https://www.svt.se/nyheter/inrikes/ny-spionmyndighet-ska-bli-sveriges-mi6"
+   "title": "Två personer beskjutna med fyrverkerier i Helsingborg",
+   "link": "https://www.svt.se/nyheter/lokalt/helsingborg/personer-beskjutna-av-fyrverkerier-i-helsingborg"
   },
   {
-   "title": "Minst 60 befaras döda efter lavin i Indien",
-   "link": "https://www.svt.se/nyheter/utrikes/minst-60-befaras-doda-efter-lavin-i-indien"
+   "title": "Högt tryck på SOS Alarm under nyårsnatten",
+   "link": "https://www.svt.se/nyheter/inrikes/hogt-tryck-pa-sos-alarm-under-nyarsnatten"
   },
   {
-   "title": "Svenske NHL-målvakten Anton Forsbergs blunder: ”Vilket misstag”",
-   "link": "https://www.svt.se/sport/ishockey/svenskens-blunder-vilket-misstag"
+   "title": "Krock på E6 utanför Ängelholm",
+   "link": "https://www.svt.se/nyheter/lokalt/skane/kollision-pa-e6-utanfor-angelholm"
   },
   {
-   "title": "Tjugotal döda i bussolycka i Turkiet",
-   "link": "https://www.svt.se/nyheter/utrikes/tjugotal-doda-i-bussolycka-i-turkiet"
+   "title": "Frida Westman nära pallen i Garmisch-Partenkirchen",
+   "link": "https://www.svt.se/sport/backhoppning/frida-westman-nara-pallen-i-garmisch-partenkirchen"
   },
   {
-   "title": "Försäljning av fyrverkerier kopplas till gängkriminalitet",
-   "link": "https://www.svt.se/nyheter/lokalt/sodertalje/forsaljning-av-fyrverkerier-kopplas-till-gangkriminalitet"
+   "title": "Dagen efter storbranden i Löddeköpinge: ”Det var en jäkla smäll”",
+   "link": "https://www.svt.se/nyheter/lokalt/skane/dagen-efter-storbranden-i-loddekopinge-det-var-en-jakla-small"
   },
   {
-   "title": "Dj-torn höjdpunkt i Västerås storslagna nyårsfirande: ”Bygger showen kring det”",
-   "link": "https://www.svt.se/nyheter/lokalt/vastmanland/dj-torn-hojdpunkt-i-vasteras-storslagna-nyarsfirande-bygger-showen-kring-det"
+   "title": "Nytt forskningsprojekt: Kan AI hjälpa dig med nyårslöftet?",
+   "link": "https://www.svt.se/nyheter/inrikes/nytt-forskningsprojekt-kan-ai-hjalpa-dig-med-nyarsloftet"
   },
   {
-   "title": "Se hur stjärnhimlen förändrats i norra Sverige – satelliter tar över: ”Chockad”",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/se-hur-stjarnhimlen-forandrats-i-norra-sverige-satelliter-tar-over-chockerande"
+   "title": "Misstänkt mord i Övertorneå – man i 35-årsåldern anhållen",
+   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/misstankt-mord-i-overtornea"
   },
   {
-   "title": "Brand i Löddeköpinge – äldreboende evakuerades",
-   "link": "https://www.svt.se/nyheter/lokalt/skane/brand-i-loddekopinge-aldreboende-evakueras"
+   "title": "Här sätts Alvar Myhlback på prov – blindrankar Sveriges bästa längdskidåkare: ”Det är fult det här!”",
+   "link": "https://www.svt.se/sport/langdskidor/har-satts-alvar-myhlback-pa-prov-det-ar-fult-det-har"
   }
  ],
  "tech": {
@@ -121,11 +121,29 @@
  "days": {
   "2026-12-31": {
    "url": "https://temadagar.se/31-december/",
-   "items": []
+   "items": [
+    {
+     "name": "Internationella Expect a better tomorrow-dagen",
+     "link": "https://temadagar.se/internationella-expect-a-better-tomorrow-dagen/"
+    },
+    {
+     "name": "Nyårsafton",
+     "link": "https://temadagar.se/nyarsafton/"
+    }
+   ]
   },
   "2027-01-01": {
    "url": "https://temadagar.se/1-januari/",
-   "items": []
+   "items": [
+    {
+     "name": "Internationella pizzadagen",
+     "link": "https://temadagar.se/internationella-pizzadagen/"
+    },
+    {
+     "name": "Nyårsdagen",
+     "link": "https://temadagar.se/nyarsdagen/"
+    }
+   ]
   }
  }
 }
