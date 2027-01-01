@@ -1,6 +1,22 @@
 {
- "updated": "2027-01-01T00:21:12.644469+00:00",
+ "updated": "2027-01-01T07:35:55.200413+00:00",
  "news": [
+  {
+   "title": "Kraftig brand i radhuslänga i Trollhättan",
+   "link": "https://www.svt.se/nyheter/lokalt/vast/kraftig-brand-i-radhuslanga-i-trollhattan"
+  },
+  {
+   "title": "Karols initiativ har skapat schackboom i Oxelösund",
+   "link": "https://www.svt.se/nyheter/lokalt/sormland/karols-initiativ-har-skapat-schackboom-i-oxelosund"
+  },
+  {
+   "title": "Så funkar nya sopsorteringen – ny lag från årsskiftet",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/sa-funkar-nya-sopsorteringen-ny-lag-fran-arsskiftet"
+  },
+  {
+   "title": "Flera skadade i explosion vid nyårsfirande i Frankrike",
+   "link": "https://www.svt.se/nyheter/utrikes/flera-skadade-i-explosion-vid-nyarsfirande-i-frankrike"
+  },
   {
    "title": "Här ringdes 2027 in",
    "link": "https://www.svt.se/nyheter/inrikes/har-ringdes-2027-in"
@@ -16,22 +32,6 @@
   {
    "title": "Högt tryck på SOS Alarm under nyårsnatten",
    "link": "https://www.svt.se/nyheter/inrikes/hogt-tryck-pa-sos-alarm-under-nyarsnatten"
-  },
-  {
-   "title": "Krock på E6 utanför Ängelholm",
-   "link": "https://www.svt.se/nyheter/lokalt/skane/kollision-pa-e6-utanfor-angelholm"
-  },
-  {
-   "title": "Frida Westman nära pallen i Garmisch-Partenkirchen",
-   "link": "https://www.svt.se/sport/backhoppning/frida-westman-nara-pallen-i-garmisch-partenkirchen"
-  },
-  {
-   "title": "Dagen efter storbranden i Löddeköpinge: ”Det var en jäkla smäll”",
-   "link": "https://www.svt.se/nyheter/lokalt/skane/dagen-efter-storbranden-i-loddekopinge-det-var-en-jakla-small"
-  },
-  {
-   "title": "Nytt forskningsprojekt: Kan AI hjälpa dig med nyårslöftet?",
-   "link": "https://www.svt.se/nyheter/inrikes/nytt-forskningsprojekt-kan-ai-hjalpa-dig-med-nyarsloftet"
   }
  ],
  "tech": {
@@ -76,11 +76,11 @@
    "event": "Snöfall",
    "level": "YELLOW",
    "levelText": "Gul",
-   "area": "Delar av Svealand samt Gästrikland och nordligaste Östergötland",
+   "area": "Delar av Svealand och Gästrikland samt nordligaste Östergötland",
    "what": "Snöfall",
    "start": "2027-01-01T04:00:00.550Z",
-   "end": "2027-01-01T16:00:00.030Z",
-   "text": "Ett snöfallsområde med osäker placering rör sig in söderifrån under fredag morgon och sprider sig under dagen sakta norrut över området. Alla områden lär inte drabbas, men där snöfallet blir lite kraftigare kan det fram till fredag eftermiddag eller kväll komma 7-15 cm snö, lokalt möjligen ännu mer. Inslag av regn kan förekomma främst i den södra och östra delen av området, och gränsen mellan snö "
+   "end": "2027-01-01T17:00:00.030Z",
+   "text": "Ett snöfallsområde rör sig in söderifrån under fredag morgon och sprider sig under dagen sakta norrut över området. Vissa osäkerheter kvarstår, så hela området drabbas troligtvis inte, men på många håll kan det fram till fredag eftermiddag eller kväll komma 7-15 cm snö, lokalt möjligen ännu mer. Inslag av regn kan förekomma främst i den södra och östra delen av området, och gränsen mellan snö och "
   }
  ],
  "deals": [
