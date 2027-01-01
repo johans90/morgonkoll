@@ -1,6 +1,18 @@
 {
- "updated": "2027-01-01T07:35:55.200413+00:00",
+ "updated": "2027-01-01T16:04:01.881442+00:00",
  "news": [
+  {
+   "title": "”2027 handlar först och främst om överlevnad”",
+   "link": "https://www.svt.se/nyheter/utrikes/2027-handlar-forst-och-framst-om-overlevnad"
+  },
+  {
+   "title": "Johanna Hagström i tårar – ramlade i sprintkvalet",
+   "link": "https://www.svt.se/sport/langdskidor/johanna-hagstrom-i-tarar-ramlade-i-sprintkvalet"
+  },
+  {
+   "title": "Nyårsnatten i Östergötland – mordförsök, misshandel och fylleri",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/nyarsnatten-i-ostergotland-mordforsok-misshandel-och-fylleri"
+  },
   {
    "title": "Kraftig brand i radhuslänga i Trollhättan",
    "link": "https://www.svt.se/nyheter/lokalt/vast/kraftig-brand-i-radhuslanga-i-trollhattan"
@@ -20,18 +32,6 @@
   {
    "title": "Här ringdes 2027 in",
    "link": "https://www.svt.se/nyheter/inrikes/har-ringdes-2027-in"
-  },
-  {
-   "title": "Kvinna knivhuggen i Upplands Väsby",
-   "link": "https://www.svt.se/nyheter/lokalt/stockholm/kvinna-knivhuggen-i-upplands-vasby"
-  },
-  {
-   "title": "Två personer beskjutna med fyrverkerier i Helsingborg",
-   "link": "https://www.svt.se/nyheter/lokalt/helsingborg/personer-beskjutna-av-fyrverkerier-i-helsingborg"
-  },
-  {
-   "title": "Högt tryck på SOS Alarm under nyårsnatten",
-   "link": "https://www.svt.se/nyheter/inrikes/hogt-tryck-pa-sos-alarm-under-nyarsnatten"
   }
  ],
  "tech": {
@@ -71,18 +71,7 @@
    }
   ]
  },
- "warnings": [
-  {
-   "event": "Snöfall",
-   "level": "YELLOW",
-   "levelText": "Gul",
-   "area": "Delar av Svealand och Gästrikland samt nordligaste Östergötland",
-   "what": "Snöfall",
-   "start": "2027-01-01T04:00:00.550Z",
-   "end": "2027-01-01T17:00:00.030Z",
-   "text": "Ett snöfallsområde rör sig in söderifrån under fredag morgon och sprider sig under dagen sakta norrut över området. Vissa osäkerheter kvarstår, så hela området drabbas troligtvis inte, men på många håll kan det fram till fredag eftermiddag eller kväll komma 7-15 cm snö, lokalt möjligen ännu mer. Inslag av regn kan förekomma främst i den södra och östra delen av området, och gränsen mellan snö och "
-  }
- ],
+ "warnings": [],
  "deals": [
   {
    "name": "Skidjacka herr",
