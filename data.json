@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-31T18:38:33.178479+00:00",
+ "updated": "2027-01-01T00:21:12.644469+00:00",
  "news": [
+  {
+   "title": "Här ringdes 2027 in",
+   "link": "https://www.svt.se/nyheter/inrikes/har-ringdes-2027-in"
+  },
+  {
+   "title": "Kvinna knivhuggen i Upplands Väsby",
+   "link": "https://www.svt.se/nyheter/lokalt/stockholm/kvinna-knivhuggen-i-upplands-vasby"
+  },
   {
    "title": "Två personer beskjutna med fyrverkerier i Helsingborg",
    "link": "https://www.svt.se/nyheter/lokalt/helsingborg/personer-beskjutna-av-fyrverkerier-i-helsingborg"
@@ -24,14 +32,6 @@
   {
    "title": "Nytt forskningsprojekt: Kan AI hjälpa dig med nyårslöftet?",
    "link": "https://www.svt.se/nyheter/inrikes/nytt-forskningsprojekt-kan-ai-hjalpa-dig-med-nyarsloftet"
-  },
-  {
-   "title": "Misstänkt mord i Övertorneå – man i 35-årsåldern anhållen",
-   "link": "https://www.svt.se/nyheter/lokalt/norrbotten/misstankt-mord-i-overtornea"
-  },
-  {
-   "title": "Här sätts Alvar Myhlback på prov – blindrankar Sveriges bästa längdskidåkare: ”Det är fult det här!”",
-   "link": "https://www.svt.se/sport/langdskidor/har-satts-alvar-myhlback-pa-prov-det-ar-fult-det-har"
   }
  ],
  "tech": {
@@ -71,7 +71,18 @@
    }
   ]
  },
- "warnings": [],
+ "warnings": [
+  {
+   "event": "Snöfall",
+   "level": "YELLOW",
+   "levelText": "Gul",
+   "area": "Delar av Svealand samt Gästrikland och nordligaste Östergötland",
+   "what": "Snöfall",
+   "start": "2027-01-01T04:00:00.550Z",
+   "end": "2027-01-01T16:00:00.030Z",
+   "text": "Ett snöfallsområde med osäker placering rör sig in söderifrån under fredag morgon och sprider sig under dagen sakta norrut över området. Alla områden lär inte drabbas, men där snöfallet blir lite kraftigare kan det fram till fredag eftermiddag eller kväll komma 7-15 cm snö, lokalt möjligen ännu mer. Inslag av regn kan förekomma främst i den södra och östra delen av området, och gränsen mellan snö "
+  }
+ ],
  "deals": [
   {
    "name": "Skidjacka herr",
@@ -119,19 +130,6 @@
   }
  ],
  "days": {
-  "2026-12-31": {
-   "url": "https://temadagar.se/31-december/",
-   "items": [
-    {
-     "name": "Internationella Expect a better tomorrow-dagen",
-     "link": "https://temadagar.se/internationella-expect-a-better-tomorrow-dagen/"
-    },
-    {
-     "name": "Nyårsafton",
-     "link": "https://temadagar.se/nyarsafton/"
-    }
-   ]
-  },
   "2027-01-01": {
    "url": "https://temadagar.se/1-januari/",
    "items": [
@@ -142,6 +140,15 @@
     {
      "name": "Nyårsdagen",
      "link": "https://temadagar.se/nyarsdagen/"
+    }
+   ]
+  },
+  "2027-01-02": {
+   "url": "https://temadagar.se/2-januari/",
+   "items": [
+    {
+     "name": "Världsdagen för introverta",
+     "link": "https://temadagar.se/varldsdagen-for-introverta/"
     }
    ]
   }
