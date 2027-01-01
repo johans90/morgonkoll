@@ -1,6 +1,22 @@
 {
- "updated": "2027-01-01T16:04:01.881442+00:00",
+ "updated": "2027-01-01T22:12:32.748732+00:00",
  "news": [
+  {
+   "title": "Fullt utvecklad brand i lada söder om Linköping",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/fullt-utvecklad-brand-i-lada-soder-om-linkoping"
+  },
+  {
+   "title": "Här plockar Rickie Fowler upp en orm – och blir biten",
+   "link": "https://www.svt.se/sport/golf/har-plockar-rickie-fowler-upp-en-orm-och-blir-biten"
+  },
+  {
+   "title": "E4:an öppen igen efter olycka utanför Linköping",
+   "link": "https://www.svt.se/nyheter/lokalt/ost/e4an-avstangd-utanfor-linkoping-trafikolycka-med-flera-fordon"
+  },
+  {
+   "title": "Polis utreder skottlossning mot villa i Svedala",
+   "link": "https://www.svt.se/nyheter/lokalt/skane/polis-utreder-misstankt-skottlossning-mot-villa-i-svedala"
+  },
   {
    "title": "”2027 handlar först och främst om överlevnad”",
    "link": "https://www.svt.se/nyheter/utrikes/2027-handlar-forst-och-framst-om-overlevnad"
@@ -16,22 +32,6 @@
   {
    "title": "Kraftig brand i radhuslänga i Trollhättan",
    "link": "https://www.svt.se/nyheter/lokalt/vast/kraftig-brand-i-radhuslanga-i-trollhattan"
-  },
-  {
-   "title": "Karols initiativ har skapat schackboom i Oxelösund",
-   "link": "https://www.svt.se/nyheter/lokalt/sormland/karols-initiativ-har-skapat-schackboom-i-oxelosund"
-  },
-  {
-   "title": "Så funkar nya sopsorteringen – ny lag från årsskiftet",
-   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/sa-funkar-nya-sopsorteringen-ny-lag-fran-arsskiftet"
-  },
-  {
-   "title": "Flera skadade i explosion vid nyårsfirande i Frankrike",
-   "link": "https://www.svt.se/nyheter/utrikes/flera-skadade-i-explosion-vid-nyarsfirande-i-frankrike"
-  },
-  {
-   "title": "Här ringdes 2027 in",
-   "link": "https://www.svt.se/nyheter/inrikes/har-ringdes-2027-in"
   }
  ],
  "tech": {
