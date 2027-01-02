@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:12:32.748732+00:00",
+ "updated": "2027-01-02T02:54:03.068126+00:00",
  "news": [
   {
    "title": "Fullt utvecklad brand i lada söder om Linköping",
@@ -119,25 +119,21 @@
   }
  ],
  "days": {
-  "2027-01-01": {
-   "url": "https://temadagar.se/1-januari/",
-   "items": [
-    {
-     "name": "Internationella pizzadagen",
-     "link": "https://temadagar.se/internationella-pizzadagen/"
-    },
-    {
-     "name": "Nyårsdagen",
-     "link": "https://temadagar.se/nyarsdagen/"
-    }
-   ]
-  },
   "2027-01-02": {
    "url": "https://temadagar.se/2-januari/",
    "items": [
     {
      "name": "Världsdagen för introverta",
      "link": "https://temadagar.se/varldsdagen-for-introverta/"
+    }
+   ]
+  },
+  "2027-01-03": {
+   "url": "https://temadagar.se/3-januari/",
+   "items": [
+    {
+     "name": "Internationella JRR Tolkien-dagen",
+     "link": "https://temadagar.se/internationella-jrr-tolkien-dagen/"
     }
    ]
   }
